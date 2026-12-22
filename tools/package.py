@@ -12,6 +12,8 @@ if not re.fullmatch(r'\d+\.\d+\.\d+', version) or not (root/'Запуск.txt').
 archive = out/'Tochki-win-x64.zip'
 items = {'Tochki.exe','Tochki.deps.json','Tochki.runtimeconfig.json','Запуск.txt',
          'LICENSE','THIRD_PARTY_NOTICES.md','Silero-LICENSE.txt','course.json','voice/index.json'}
+# Game declares win-x64. Passing -r globally would also change Core's lock graph.
+subprocess.run(['dotnet','restore','Game','--locked-mode','-p:SelfContained=true'],cwd=root,check=True)
 with tempfile.TemporaryDirectory(prefix='Tochki-') as tmp:
     stage = Path(tmp)
     subprocess.run(['dotnet','publish','Game','--no-restore','-c','Release','-r','win-x64',

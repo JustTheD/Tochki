@@ -12,7 +12,7 @@
 - Контент — `python tools/course.py`, затем `.venv\Scripts\python tools/voice.py` и `python tools/voice.py --check`. Окружение создаёт tools/Generate-Voice.ps1 с CPU PyTorch 2.8.0.
 - Проверка произношения в .venv — после listen.py запустите `python tools/acoustic.py` и `python tools/check_audio.py`.
 - Изолированные проверки — `dotnet run --project Checks -c Release -- drills`, затем с аргументами `drill-exe` и `synthetic`. Замеры — `dotnet run --project tools/Ladder -c Release -- voice` и `voice filled`.
-- Сборка и SHA-256 — `python tools/release.py`. После restore публикация без повторного восстановления во временную папку, self-contained, win-x64, без trimming.
+- Сборка и SHA-256 — `python tools/release.py`. Отдельный locked restore для среды Windows, публикация во временную папку, self-contained, win-x64, без trimming.
 - Приёмка ZIP — `python tools/verify.py`. Ещё сценарии — `dotnet run --project Checks -c Release -- coach`, затем с аргументами `coach-exe`, `alerts` и `upgrade путь-к-прежнему-ZIP`. Для compat нужна уже изолированная копия.
 - Стратегия — `dotnet run --project tools/Ladder -c Release -- strategy`. Дополнительные аргументы по отдельности — `control`, `large`, `time`, `time dense`.
 - Тесты профилей используют временные каталоги. Для распознавания нужны vosk и .tools/vosk-model-small-ru-0.22, запуск `.venv\Scripts\python tools/listen.py`.
@@ -59,3 +59,4 @@
 - У размена горизонт два полухода. Для жертвы и ловушки доступен условный показ при отказе робота. В свободном бою тематический отбор ограничен 150 точками.
 - Проверка речи автоматическая, без оценки интонации на слух.
 - Windows проверена при 96 DPI, остальной масштаб смоделирован. A10 и REG-13 не завершены.
+
