@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "coordinates": "zero-based [x,y], inclusive bounds, y down",
+  "positions": [
+    {"id":"move","cells":[6,6],"red":[[3,3]],"blue":[],"turn":"blue","goal":"anyLegalMove","sample":[2,3]},
+    {"id":"loop","cells":[6,6],"red":[[3,3]],"blue":[[2,3],[3,2],[4,3]],"turn":"blue","goal":"captureNow","sample":[3,4]},
+    {"id":"save","cells":[12,8],"red":[[5,4],[6,3],[7,4],[9,5]],"blue":[[6,4],[4,2],[8,6],[3,5]],"turn":"blue","goal":"preventImmediateCapture","target":[6,4],"sample":[6,5]},
+    {"id":"trap","cells":[8,6],"red":[[3,3],[5,3]],"blue":[[3,2],[3,4],[5,2],[5,4]],"turn":"blue","goal":"forceCaptureNextTurn","sample":[4,3],"continuations":[{"red":[2,3],"blue":[6,3]},{"red":[6,3],"blue":[2,3]}]},
+    {"id":"check","cells":[8,6],"red":[[3,3],[5,3]],"blue":[[3,2],[3,4],[5,2],[5,4],[2,3],[6,3]],"turn":"blue","goal":"captureTwoNow","sample":[4,3]}
+  ]
+}

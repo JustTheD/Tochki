@@ -1,0 +1,3854 @@
+{
+  "move.ask": {
+    "text": "Найди место, где пересекаются две линии. Поставь там синюю точку.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "move.ask.wav",
+    "ms": 4325,
+    "signature": "3720b7264d517b577bf27efde01060f420a84a87bd7b79de528efc366d1646fc",
+    "sha256": "96bbae1234b090a943d4c38b366bc5160a6dbc6930d2c4f9554cad61a175af38"
+  },
+  "loop.ask": {
+    "text": "Красная точка почти в ловушке. Где замкнуть синий контур?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "loop.ask.wav",
+    "ms": 3975,
+    "signature": "836f50c22986e461f69b49aa9d190167125e4326e4404d4075687d98eb5b0f3f",
+    "sha256": "49573f92168c1eb27ce9b59a24de08568278bde2a0be7dd612a0b1e27facdc33"
+  },
+  "loop.show": {
+    "text": "Смотри, как линия соединяет точки. Теперь контур замкнут!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "loop.show.wav",
+    "ms": 4050,
+    "signature": "bcffe57c016973e9ca1de04c6add1a481b5c6ac987f49a1364ca17eed0eeacb6",
+    "sha256": "d673b57435c2e307a5340d0d90da536d5493a50f925c6c01603af93d4eba7416"
+  },
+  "save.ask": {
+    "text": "Посмотри на точку в кольце. Красные уже рядом с трёх сторон. Где остался выход?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "save.ask.wav",
+    "ms": 5462,
+    "signature": "366189e818e313ce38881c332d7d05b7fd89ae26b4c20b880aa7493abb6e1641",
+    "sha256": "3c65eea3fe3df76123c1d97e1f45e9974b9f434b03f135d610deeb1ed077bbe0"
+  },
+  "save.hint": {
+    "text": "Представь, что сейчас ходят красные. Куда они поставят точку?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "save.hint.wav",
+    "ms": 3975,
+    "signature": "69c93a9fa9579c1ee87624951a770dc24992d43ce3046bff74b65d2cd61d84f7",
+    "sha256": "191eb960abf35b320732e1cb06ff1713c521c7efd575660368799c8a0876dd93"
+  },
+  "save.ok": {
+    "text": "Отлично! Ты оставил путь для своих точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "save.ok.wav",
+    "ms": 2888,
+    "signature": "1d286315c303b68bf39900844cb323919fce4db802fb6baa95f896d7628b8564",
+    "sha256": "1f1a34074d390be47bc61284996f3f40d43e783e86971a638589e57e40c5f976"
+  },
+  "trap.ask": {
+    "text": "Найди ход, который создаст сразу две угрозы.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "trap.ask.wav",
+    "ms": 2750,
+    "signature": "e8b0f67f62a6a84081dec2ee2155f60c5e5a53ce98ecb325115c57e8ad097de1",
+    "sha256": "cf94bd74c5984febaebaa28c189346697a8e33e21d9afb2797dfd5ebf6d626e9"
+  },
+  "trap.hint": {
+    "text": "Поищи место между двумя красными точками.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "trap.hint.wav",
+    "ms": 2650,
+    "signature": "17452b9ee8f8f5e88cca384d19aebbac10a30c5c145f1ecab1bbef9756e9d093",
+    "sha256": "2d8057d2dd9cf50ae3d8a9bd4c1dea791e389287f6d64f004819a2fb029c692b"
+  },
+  "check.ask": {
+    "text": "Сможешь поймать обе красные точки одним ходом?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "check.ask.wav",
+    "ms": 2988,
+    "signature": "8ea7355a1802124080bff28b12714516b0e73dbb9ec929e5071fc13fd55c5096",
+    "sha256": "0516635b20503a4c72312d78c3ab4a8e584cf1060d63f8e210e0dbc7f4545da4"
+  },
+  "review.retry": {
+    "text": "Попробуем другой ход? Вернёмся немного назад.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.retry.wav",
+    "ms": 3325,
+    "signature": "f81251a43a0f90b1225515cb0914b584a40d12ee1cbfd2c3232d1ecc807910c1",
+    "sha256": "e69e10af1ceb62a1e26ab75accd2ddfe44d20d5bc18c83055de788ff0b35668e"
+  },
+  "hello": {
+    "text": "Привет! Я сова Соня. Давай научимся играть в точки!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "hello.wav",
+    "ms": 4688,
+    "signature": "860968476e158a90bea1275346938337f0416a870822eec82f6f507e9dd71f1c",
+    "sha256": "f6fe5b6fce5fa48ef911f6efd6904ad57d277446e2cc1c7c6fd8f136a583a3e4"
+  },
+  "show": {
+    "text": "Сначала я покажу, как это работает. Следи за синей точкой.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "show.wav",
+    "ms": 3925,
+    "signature": "076c920c9fc8221e2de78475933ad0c8a01e2e1469d8cb7986a25a08f1f16880",
+    "sha256": "644657fb6e9ef926f400143ec0d123504f6b3b2f1e43018047639b204aca1902"
+  },
+  "try": {
+    "text": "Твой ход! Попробуй теперь самостоятельно.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "try.wav",
+    "ms": 2675,
+    "signature": "94a5c8efd45e32cd98f1e0270c3fc4d67bc39efef7c0c3e911307fd6463836ce",
+    "sha256": "a49aac3ae0d44b9fbd7eabeb1ea99e4088676044a6f488c6bde22af22dd09f0e"
+  },
+  "retry": {
+    "text": "Давай посмотрим, что случится после этого хода.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "retry.wav",
+    "ms": 2750,
+    "signature": "e1b02bb4662e34d973f7329d310bb1935f2bccce4b6d9d05a0ac389ff86bd471",
+    "sha256": "1b53c4f4122833301cf7e6c645a31efc1acc353b001ccbe46791c16ce3bef8df"
+  },
+  "again": {
+    "text": "Попробуем ещё раз? Я верну точки на место.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "again.wav",
+    "ms": 3912,
+    "signature": "f8b95ce1034340fb0abcf4f9c2d79f5b0f43ccf1232109d2a91849622b1917a5",
+    "sha256": "3198efcf0a1849dbe9de7d48058b3b3e5746648aaa78198973c87a13b4d41af6"
+  },
+  "ok": {
+    "text": "Здорово! Ты нашёл решение!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ok.wav",
+    "ms": 2288,
+    "signature": "bf1804c2551dcc6d90adec3d2e77d8ef6d9675f89514f0e6d4af02ad6ff65106",
+    "sha256": "e74d080bed4a294551d4b2aa4f7f0014615468f9535bca84680d6e1027233a5e"
+  },
+  "ok.next": {
+    "text": "Получилось! Давай попробуем задачку посложнее.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ok.next.wav",
+    "ms": 3138,
+    "signature": "820d651f7956c62dc94513fbb7dcebbb837792fca9cc7699339acccaaeab500e",
+    "sha256": "3cd7ce49c9329706623b42862982a336bd0a840a649481ae1b5701a60377422f"
+  },
+  "defend": {
+    "text": "Проверь, смогут ли красные окружить тебя следующим ходом.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "defend.wav",
+    "ms": 3225,
+    "signature": "95f98d966f17f58eee035e3aabc7425ce550bd8b8bf5fe97aa5fe202a20f5740",
+    "sha256": "8b8c089e337218e365857731f2bc247afe70a955eea57f57307cacbf40bc1b37"
+  },
+  "attack": {
+    "text": "Прежде чем защищаться, проверь, можешь ли ты сам кого-нибудь поймать.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "attack.wav",
+    "ms": 4038,
+    "signature": "77b2b6f22cda694caeadbec5bf16d2dc0e69e91afbbe3979eb7b231bb2d3b4be",
+    "sha256": "4c346da59af40bfe4292ffa6144db5de6af249e98d6dff353a0c755297a20c7f"
+  },
+  "edge": {
+    "text": "Край листа не соединяет точки. Нужна замкнутая линия.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "edge.wav",
+    "ms": 3775,
+    "signature": "b2eb913cbb1c57c37c1710c2b9262742f62223dc5f3de1abcb64349d44699bae",
+    "sha256": "d5ce15345e8c9d10c235c314b60f9ff059a80c71784453923a183e42bf265b17"
+  },
+  "diagonal": {
+    "text": "Смотри, точки по диагонали тоже могут соединяться.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "diagonal.wav",
+    "ms": 3275,
+    "signature": "3b604bbcbd50e59a4b17f445704fca922f88a42ef1bd33bb11a1923da936cc6c",
+    "sha256": "1e35b4126621ea7fc5334cbc0fe2991a1706c22c6112260fa3332c18e6ba270c"
+  },
+  "house": {
+    "text": "Пока внутри нет соперника, это просто домик.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "house.wav",
+    "ms": 2862,
+    "signature": "61947bf375392f65ba3b7dcd0e75d33139b62c991f509f3e44b1d265afd4f4aa",
+    "sha256": "49806d9798221bbb94e67787130be694e07e985cabfa60d2c83e0c3c4e5eb0ed"
+  },
+  "trap.show": {
+    "text": "Красные могут спасти только одну точку. Какую ты теперь поймаешь?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "trap.show.wav",
+    "ms": 4038,
+    "signature": "065a6180cb81f500965dbac825caee888e83ea1158001623e9c09f7b77e0e378",
+    "sha256": "663aac767a4429f05ce867643cbe5ee0d93556833b573e0947d8f5577615fbbd"
+  },
+  "double": {
+    "text": "Вот это ход! Сразу два захвата!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "double.wav",
+    "ms": 2538,
+    "signature": "06078cbb85e3426655efceeb346a01db8186e797e84c31fadb412b361a442653",
+    "sha256": "a884dd78765ac1df9dc856872546b8ee99923d5d15ac1acbf28306dc8d6fbb6e"
+  },
+  "review.good": {
+    "text": "Посмотри, как удачно ты здесь сыграл!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.good.wav",
+    "ms": 2288,
+    "signature": "02884e58016fc3ce77e27497cfcd0f34890daaa9930416659ff26d695acdd84f",
+    "sha256": "28315a244b96575f81ebc172105fd9cef1cc0c4f8e4f33393bfe30aabcecbb57"
+  },
+  "review.ask": {
+    "text": "Что бы ты сделал, если бы снова оказался в этой позиции?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.ask.wav",
+    "ms": 3538,
+    "signature": "fab844f53ad603af53ea40c30886662fb78aef25cc801a9867c4fc10c0d7865d",
+    "sha256": "54c841cc51202f60359f357fe430357f8340b13273d1f7b31418d977544e2506"
+  },
+  "review.compare": {
+    "text": "Давай сравним два продолжения.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.compare.wav",
+    "ms": 1938,
+    "signature": "f84ffb557b520c5e2ad9d4af60b2d760876a7cd7173c3ee60dce1ee0b9125063",
+    "sha256": "7bd12c41c36119d709c887941192548d31f78fb2b151aaaac66b4e7217081dc9"
+  },
+  "award.star": {
+    "text": "У тебя новая звезда!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "award.star.wav",
+    "ms": 1388,
+    "signature": "f647a45e0631c5f5fe0e61b5a89842000b7079a5fe9ebf9acb0d5bfc3f82a09e",
+    "sha256": "6c446f2a7dbb338b449e80bd35c76eccd1fc98f19615a3612e6a5790fd231e9a"
+  },
+  "award.cup": {
+    "text": "Поздравляю! Ты заработал кубок!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "award.cup.wav",
+    "ms": 2462,
+    "signature": "2992462c03b27c1d4eb145a48a08cad37e8c037af8626570e2769fba752923fb",
+    "sha256": "b89aad1087f0f8d0bb5784b5147406055c6c94176c3071da485442cee3006a84"
+  },
+  "finish": {
+    "text": "На сегодня можно закончить. Твои успехи сохранены.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "finish.wav",
+    "ms": 3325,
+    "signature": "94db469388de4d8e8724e84464f90a173794bf292e39f9e280b1d4062d257709",
+    "sha256": "43e8278b3b639d310e6dc3a45b086c93cd42d744102709bca2d2483f2140c772"
+  },
+  "move.hint": {
+    "text": "Выбери пустой крестик рядом с красной точкой.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "move.hint.wav",
+    "ms": 2762,
+    "signature": "2318f375e9b5510dc9625f06e5c0d7b48e8f37017f0e18071d4bfadd4a441fb6",
+    "sha256": "601258ebbdd6eec0f9c40a8c1e9218d9d52df66bde4c14499336783b2d4d1901"
+  },
+  "move.explain": {
+    "text": "Я ставлю точку на пересечение. Теперь ходят красные.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "move.explain.wav",
+    "ms": 3538,
+    "signature": "e0e3cab3c6116de4b4e629bb9cc640eef9484da98ace3cc14b5f7da295d9f279",
+    "sha256": "69a6ab2512630674cc2fc87c14d0ff0ac03dd50cf765c87999df21751a2f7a35"
+  },
+  "loop.hint": {
+    "text": "У ромба не хватает нижней вершины.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "loop.hint.wav",
+    "ms": 2138,
+    "signature": "b1825c73d50c685dd4f2a265776b948c1d0cf27af6cafb2fd4efab3b09434265",
+    "sha256": "186bf03edcf59c0d952b5b8d9d7a86c498fe52836fe1b5a908c501f3f3fa69d9"
+  },
+  "loop.explain": {
+    "text": "Соединяю нижнюю точку с боковыми. Внутри одна красная, это одно очко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "loop.explain.wav",
+    "ms": 4650,
+    "signature": "83a08cf77b8fa3bc2921476a6a808f3af0c4ec56a7b254ad225f4ab02ad6ded2",
+    "sha256": "eee234f32548bab37875222cafcfa2cdd310fb292282a3a964c9b12b31aecf30"
+  },
+  "save.explain": {
+    "text": "Занимаю выход снизу. Красные уже не могут поставить здесь точку.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "save.explain.wav",
+    "ms": 4062,
+    "signature": "bb88081fb7378a145341940a7f97d1f589784129d0d43b573237908f49ed2bec",
+    "sha256": "4651b770ae702d6134e40fa274da0b7fc97f44dd22e93851cfa09831b9d30687"
+  },
+  "trap.explain": {
+    "text": "Ставлю между целями. Если красные закроют один выход, я займу другой.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "trap.explain.wav",
+    "ms": 5212,
+    "signature": "068d9f4b61c637e111311c9e7ff9842905539eac786105f024929553ef1ff2ef",
+    "sha256": "a70f4c7691bb2b3eadbc6a02712b8c98be2dbf5b91716381e1cfa361c0a549d4"
+  },
+  "check.hint": {
+    "text": "У двух ромбов одна общая вершина.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "check.hint.wav",
+    "ms": 2275,
+    "signature": "1247917a6105986e41b9f20a084d27d5f3ba2ba75dd4a5ed405da30e4e7a249e",
+    "sha256": "ddb0ef9cb813fa5d472b9e2e94b182009349bcb60d7e2eab963f89e6df7ed899"
+  },
+  "check.explain": {
+    "text": "Середина закрывает оба ромба. Каждая пойманная точка даёт очко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "check.explain.wav",
+    "ms": 4150,
+    "signature": "922fbd506d04a36b7d018c1730da5587d1337d4ba9efa36e81d089b703096f07",
+    "sha256": "ecb84793f4af0ab610a2b24406052da27811b96a47d86e74f5ff776bca224a2e"
+  },
+  "school06.ask": {
+    "text": "Спаси синюю точку рядом с углом.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school06.ask.wav",
+    "ms": 2188,
+    "signature": "a4888fd45c68c6d7fbf39c715b2b7fdd1dffbc8fca7ed632fecb00dd0f24be83",
+    "sha256": "eb27d8055e1680a981a7bce0ca49014082caad21d0e6c1d81766b83d2da43f88"
+  },
+  "school06.hint": {
+    "text": "Сравни соседей слева и справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school06.hint.wav",
+    "ms": 2038,
+    "signature": "8f35eee6218bae65f6b4cdfede32c71d868607d828d438b69cdc8005ffb0700d",
+    "sha256": "4776356194b936d41f3249a1f196c866d2f06b9f836e399bfcc1d2a240132cd7"
+  },
+  "school06.explain": {
+    "text": "Ставлю слева. Для красного ромба теперь нет места.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school06.explain.wav",
+    "ms": 3338,
+    "signature": "219aefcecec5c86658119add4ddbe2e410146ee293a015e79c2ab078cf877974",
+    "sha256": "6c28b5c63d7f36cabc0f96a062ca62ff089dedbff13e3c8de244ca50d0ddc827"
+  },
+  "school07.ask": {
+    "text": "Как защитить двух соседей сразу?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school07.ask.wav",
+    "ms": 2125,
+    "signature": "7a2d045a6b17d13b789e71c096cdd47fc1f14fe04741cf8c133aed67f1127c61",
+    "sha256": "784eea0647cbb6b10e2c2d4978c7421a88c86e7be61bf906a2e396d6b922a98d"
+  },
+  "school07.hint": {
+    "text": "Обойди красную стенку вокруг пары.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school07.hint.wav",
+    "ms": 2212,
+    "signature": "ca08c2616471a695cdbcadf94138f7724cb287cd18cc51426bb9ebb51cc55c0e",
+    "sha256": "24f1b4d85cbd97b6af0867b6689d1acc0b61389a5c972c9e1d57df06ab36ed58"
+  },
+  "school07.explain": {
+    "text": "Выход справа общий для двух точек. Закрываю его синим цветом.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school07.explain.wav",
+    "ms": 3988,
+    "signature": "f85d332276d4fd8f5d1ee71651af3a1fc71768d3302caeadef169e12cc916356",
+    "sha256": "a0a415142cd2104a0a4f6b11bdf31e7bf19379e01d1518bca1d29ff84526cc7d"
+  },
+  "school08.ask": {
+    "text": "Не дай окружить синюю точку в центре.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school08.ask.wav",
+    "ms": 2300,
+    "signature": "9cba9d6c0c5774981bab3392a62fa1d8d9a22aa69270559a0bd53442dbd98e66",
+    "sha256": "6e97f89e53d54a2e4b395a7095f2b92e289fb975674040b4c6384e7e2a1eb059"
+  },
+  "school08.hint": {
+    "text": "Не отвлекайся на синюю пару внизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school08.hint.wav",
+    "ms": 2100,
+    "signature": "ed90aadf755b9b3fd745a671fcd8c48d0a6a5f797616423378e9e97650eb5a7a",
+    "sha256": "e26f4f0cb30a2cb89b09e76ba6e43d9ea6503eef31e99696a2be0d8e14bc063f"
+  },
+  "school08.explain": {
+    "text": "Занимаю узел над целью. Диагональные красные не заменят эту вершину.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school08.explain.wav",
+    "ms": 4488,
+    "signature": "470462005c96eddb3b1bad072f8859896e45d16e2766da313a08a42c52d9fc14",
+    "sha256": "2b1c01d62203d4cfc2426676b7a103abbedc33d723e101c0773f89b7c0538962"
+  },
+  "school09.ask": {
+    "text": "Защити две синие точки у левого края.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school09.ask.wav",
+    "ms": 2462,
+    "signature": "0679b0a66e02315946551ea1d1afc66ef2703cf9229e22432e2d4a30dfe55e8c",
+    "sha256": "fc0083d46911865c4cf30f88bb17b7e41e932b63355b6bdb9cec426c9001c33e"
+  },
+  "school09.hint": {
+    "text": "Красным нужна замкнутая цепочка. Ищи разрыв сверху.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school09.hint.wav",
+    "ms": 3638,
+    "signature": "56c18fe3a81b02a54480b9a2d446a708e4e60cca9c01a52a64a59deea35cbb5d",
+    "sha256": "1e1d00a77227ad6e9810c00d95b9722ef5a5830c576a28d4fda9fab270750cd1"
+  },
+  "school09.explain": {
+    "text": "Ход над парой мешает замкнуть длинный контур.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school09.explain.wav",
+    "ms": 2525,
+    "signature": "9b2c20f2ec9f9000714b77123109c0b3c5adf729afe1b563d597da85b1edbefe",
+    "sha256": "9b7645ef92ac1d09048568f8a25e389bb54f21e57661e2b1b7a5216246b3521c"
+  },
+  "school10.ask": {
+    "text": "Найди общий выход для трёх синих точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school10.ask.wav",
+    "ms": 2500,
+    "signature": "4255d2b81524ad4771d0975fc26f5bf701cd767220fa00e7ca467e5063deb020",
+    "sha256": "78dc21702a883e57a3e92d20e495e8387d2cbbdda76b159e52bedbafb6ad9d65"
+  },
+  "school10.hint": {
+    "text": "Проследи изгиб красной цепочки возле нижней пары.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school10.hint.wav",
+    "ms": 2938,
+    "signature": "dbc02aa6f4f8aca70780f7a340e34f910e6e29090f9589a51db81d06e7c0e6f6",
+    "sha256": "510dc9ca2870a4a373939676b4e94b70890fc53882784910cb25776236e126ae"
+  },
+  "school10.explain": {
+    "text": "Ставлю справа от нижней пары. Все три точки остаются в игре.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school10.explain.wav",
+    "ms": 3888,
+    "signature": "005dd70e1da8c580fc139b1df0915e7917d8837871950abc9be1f09febcdcf13",
+    "sha256": "3cb0fd43d941268693266c0072610858196a285ad2ddf150020bc1bba2af15fb"
+  },
+  "school11.ask": {
+    "text": "Как не потерять целый столбик?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school11.ask.wav",
+    "ms": 1925,
+    "signature": "ede700bbc0007cf0ec0509e13826af94fd072c0937e106309b0a242638df7535",
+    "sha256": "3802585259a2001104ceb81cff3d9f7ef45f9a39570caa6c0dce31947a953f80"
+  },
+  "school11.hint": {
+    "text": "Слева тоже есть цепочка, но ей не хватает двух звеньев.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school11.hint.wav",
+    "ms": 3450,
+    "signature": "8385d11e499561632bb554ee9b84a99d2a8ca6a4a0539730c39fc385e3a28850",
+    "sha256": "995a6154924dfe393d1ceb3ef713c28ff6b30673eb20e25672ece0f481833144"
+  },
+  "school11.explain": {
+    "text": "Спасаю верхний конец столбика. Слева пока нет немедленной угрозы.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school11.explain.wav",
+    "ms": 4250,
+    "signature": "64350ff3fdba8ce9dc0c14eacdec5da1adf325d7eaa2e324ef04cdcb04493cd0",
+    "sha256": "bff3f7cfc1f83954a8e701389fb13197d16d0e99d488dd51b7916eaac4de0d58"
+  },
+  "school12.ask": {
+    "text": "Соедини две синие точки по диагонали и поймай красную.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school12.ask.wav",
+    "ms": 3488,
+    "signature": "30b1a07ada4b85a57f1607aa70fa3474cb9002b49775e79e0ed71a82d4a5e52c",
+    "sha256": "c0bf44ea6a48553e0a74fe510c737688ff537f7b6789579d7101f8b6edf750c6"
+  },
+  "school12.hint": {
+    "text": "Нужная вершина справа от цели.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school12.hint.wav",
+    "ms": 2100,
+    "signature": "f7f914d2eef6c407d03f7bea7dc15976972d8ca48167c3a500a2ab5acd13fe0b",
+    "sha256": "f87e0f0448bff1e699da7d0db7b12ecfa71ef7dfa8074fb399f360f189550268"
+  },
+  "school12.explain": {
+    "text": "Две наклонные стороны достраивают ромб.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school12.explain.wav",
+    "ms": 2338,
+    "signature": "8dad5f7014f9d659f9d46f04f26a4c175574543086612f99fdaf3bf75ce9418d",
+    "sha256": "391956e92074f2555d5e6f1d80a06760deabf744321af7144ba6dd61d3df3ec5"
+  },
+  "school13.ask": {
+    "text": "Построй мостик над двумя красными.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school13.ask.wav",
+    "ms": 2100,
+    "signature": "0e5251756760264472759e29d6d9503c8e016a952578a7cd7fe7cd59c6329ff9",
+    "sha256": "da9e749ce133fbb39c483811159b04c91d6ea3ea4e349d0e5db7342d2b69887b"
+  },
+  "school13.hint": {
+    "text": "Ищи пропуск в верхнем ряду.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school13.hint.wav",
+    "ms": 1788,
+    "signature": "b459ea71f4e0f1db1a277e5174cd951fde265acb3e17028b03b89dfbe9b9b604",
+    "sha256": "4795aab33f56f21cf6fcee8ce1c4010a4720be42d76e4f7597dea6a8d7e65b74"
+  },
+  "school13.explain": {
+    "text": "Одно звено соединяет прямую сторону с наклонной. Внутри две точки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school13.explain.wav",
+    "ms": 4138,
+    "signature": "74ec72edb9540517e4ea1dc27de44642fdd16c8ab2d9a1cf7c044c4a5e3c8798",
+    "sha256": "0c3360e02e7873444e232a4a33aae7a8f40a63adbac86aa5c4e455df9efb3507"
+  },
+  "school14.ask": {
+    "text": "Замкни цепь вокруг красного уголка.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school14.ask.wav",
+    "ms": 2188,
+    "signature": "388338a06137e4bbc1d0247621908b041e3c98a16cbc264895326f7726aac5b0",
+    "sha256": "929c79ef06b2f0547f1013c47c87b55791bc5ac438c3fb5cf4b9ac799969bc15"
+  },
+  "school14.hint": {
+    "text": "Посмотри на внешнюю сторону поворота.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school14.hint.wav",
+    "ms": 2175,
+    "signature": "ff47d4072032302f6cca06c4f1501fcef7a6793427c35f2d9db4a535eeb86446",
+    "sha256": "9a213f803b39adf45c427739bca6421afba0949067b90ab62e0c632acd46d3f4"
+  },
+  "school14.explain": {
+    "text": "Справа внизу соединяю два косых звена вокруг трёх точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school14.explain.wav",
+    "ms": 3338,
+    "signature": "e7440ffca1f05e54ad176c3d7ed4d6f828354830867e5b8d35d97d41f76d1f39",
+    "sha256": "3b5b5034e6910fd63d57696f8695e59bfe71d426f39e17dd0c7f3df990cb6397"
+  },
+  "school15.ask": {
+    "text": "Окружи две цели на концах пустого коридора.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school15.ask.wav",
+    "ms": 2600,
+    "signature": "622dd1f67252db4a69660bb74afe4c0baf7588e5971f1ccc9c939d65450067d3",
+    "sha256": "0acef1a0f1fa57d85dd63c69ab1e6b95425c14f5f006c3d88ca8e5cd85b1f45b"
+  },
+  "school15.hint": {
+    "text": "Соедини верхние края коридора.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school15.hint.wav",
+    "ms": 2025,
+    "signature": "502d8b6e7c2672efd941abcfe1fada0f36c1aef7237635197e04a682f92afa91",
+    "sha256": "b365d99c2c5cd9b541a152c72b453cfda05f1fa1866a2f6b83306284f6130928"
+  },
+  "school15.explain": {
+    "text": "Пустые места тоже закрылись, но очки дают только две красные точки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school15.explain.wav",
+    "ms": 4050,
+    "signature": "977737f3232f59179082e7ba4ada72641bae9e5785596df6f8b122f63d15a730",
+    "sha256": "966231965f19037b2e0a3410769506592f3e768c5cea3105347913673aceb635"
+  },
+  "school16.ask": {
+    "text": "Окружи красный крест.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school16.ask.wav",
+    "ms": 1575,
+    "signature": "76cb654e061ceb84bb90708e20d110f3f0c8c63189878ec743fc3a74c2ec2529",
+    "sha256": "5f8c10ab77523ec869364b607c002280c0dadf9196259afcbd788caf99e9360b"
+  },
+  "school16.hint": {
+    "text": "Проверь нижнюю левую сторону.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school16.hint.wav",
+    "ms": 1912,
+    "signature": "6476785a784d8aea38052aac7a85b7f94173a10c86b6ebdce0c20fb7e31f30a9",
+    "sha256": "b06b58379155bbcc9cfa0caf1ccaa92ff5a1e81b90f570e773adf58e34657e8e"
+  },
+  "school16.explain": {
+    "text": "Продолжаю диагональ до нижнего звена. Весь крест внутри.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school16.explain.wav",
+    "ms": 3675,
+    "signature": "b070dd935b755f9acfd72c6267de2d9b6b050f1324627726b6b6170304fec228",
+    "sha256": "3ea8b772d80bf8b0a6c3f29c4b8b2521f4f91f404bf69de3ebad0d97859f1c60"
+  },
+  "school17.ask": {
+    "text": "Как поймать две красные точки сразу?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school17.ask.wav",
+    "ms": 2438,
+    "signature": "1679184d5c1f61430bd52e183987e12a0368187a0096d110bea2c1967db7b3bb",
+    "sha256": "33b542a050f80757239a199b70aa9df471595e742666dd8949d1c0ec080de398"
+  },
+  "school17.hint": {
+    "text": "Узкий мост между целями замкнёт сразу два контура.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school17.hint.wav",
+    "ms": 3025,
+    "signature": "f604f1d023ca1c4e60213f14ab98ec7ad06b6e6c3f26027b8b8ab44324ec6214",
+    "sha256": "a409ae182ff272587b11e2177560930770de5765b3041b629fd49c48c56b077b"
+  },
+  "school17.explain": {
+    "text": "Боковые вершины уже стоят. В центре получаются два отдельных захвата.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school17.explain.wav",
+    "ms": 4425,
+    "signature": "b99b02924e3942b9ec4ba1d9e0a351e0afd14020ccb78feb3bed60dd1ccc4edf",
+    "sha256": "8fcfc7ac71f5604f900457ed248764580d2f8c277d99b6f5a1ec3ce27eb44f9b"
+  },
+  "school18.ask": {
+    "text": "Подготовь две угрозы с выходами в разные стороны.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school18.ask.wav",
+    "ms": 2738,
+    "signature": "c9c1c280f3f5b1f5e696128c5bfa18238d531b40a939473c10a228e5156e7462",
+    "sha256": "05ede1535df21941d2e95102e90a1fa491f48acec4c3970dbbebee6eb830d447"
+  },
+  "school18.hint": {
+    "text": "Ищи общую вершину между целями.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school18.hint.wav",
+    "ms": 2262,
+    "signature": "a58fb98667b8e2c5c11cca7784ba164156ae7eff2f8fe950d6237503bc0487b4",
+    "sha256": "2df6cc8a35e50991bf58ee3dd26e5104de8898173c0e83f11f6bfed31f9bd3fa"
+  },
+  "school18.explain": {
+    "text": "Теперь одну петлю можно закрыть снизу, другую сверху.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school18.explain.wav",
+    "ms": 3225,
+    "signature": "a4dcaff5d5cbff6d21fcd73371e089a105f994710c633dc2baecf6c89520004a",
+    "sha256": "28a4b34bde325926f079146eb19a2f0bdc5f8dcd931150b2867bcba3a4235abd"
+  },
+  "school19.ask": {
+    "text": "Создай вилку между парой и одиночной точкой.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school19.ask.wav",
+    "ms": 2912,
+    "signature": "e7b469cfa5ceba4a6a7b057da9f02fb06c6750332950b60d74385ab661c875d3",
+    "sha256": "4a2a00e205692171e22a30d7831297912622e7b9b9c18aa2eedcc836d538cad3"
+  },
+  "school19.hint": {
+    "text": "Сравни правый край пары и левый край одиночки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school19.hint.wav",
+    "ms": 2988,
+    "signature": "c46224e04a6951050f01f720f2417e2fa0f030500a4a477a93df924de4c153c8",
+    "sha256": "88b27fad455da59ebbad6dd806d3c4a15a4b0fee947a8a2a8dd2ff04caec515b"
+  },
+  "school19.explain": {
+    "text": "После хода между группами опасны два крайних узла.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school19.explain.wav",
+    "ms": 2938,
+    "signature": "eaf39dac4083af865765ff6a0bd2c68a8811362400db110331d4954a34aabbc9",
+    "sha256": "41e37df689664abdedc3bfe269d9b4c692a0380211a9faa92f307820a80d9518"
+  },
+  "school20.ask": {
+    "text": "Где связать две угрозы по вертикали?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school20.ask.wav",
+    "ms": 2350,
+    "signature": "f169150f5b6ba1e8d86f0ac76cd97463674b4320ebf06431457e890539b7d817",
+    "sha256": "a77583ed62404d166424038bea74118c22df29624b34817a23c1ce9da3f5e8d1"
+  },
+  "school20.hint": {
+    "text": "Между столбиками есть пустое пересечение.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school20.hint.wav",
+    "ms": 2650,
+    "signature": "53c52a6a9055987b8e0aec1c056468b8d77be70310acddc37b87c7b772e29470",
+    "sha256": "b3a9ef4535f49f23e028bfc3961f6a7a795f4fe2201039e15d0d1fef338d2611"
+  },
+  "school20.explain": {
+    "text": "Середина нужна обеим цепочкам. Выходы остались по разным бокам.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school20.explain.wav",
+    "ms": 4025,
+    "signature": "978d36f244f40d33adfe41ec181786af57a2ae44ca625aceeae12d4f72037a6b",
+    "sha256": "1df33ee24a4190b98128ca724d971b1a7e85a9c2a95570153304a10704899d12"
+  },
+  "school21.ask": {
+    "text": "Построй вилку для двух целей по диагонали.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school21.ask.wav",
+    "ms": 2425,
+    "signature": "f4effbc12374dc9b7f0e3783638a0fc7b06ec5951541fdf763e75707518faff5",
+    "sha256": "59582a1aa3d0eee8c1d706c03e40e54f9bc0cf579310b9cd6cdc25825637fd8f"
+  },
+  "school21.hint": {
+    "text": "Одна общая вершина уже синяя. Найди вторую.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school21.hint.wav",
+    "ms": 3312,
+    "signature": "6c62ac374bc2bc00f1d4ec688930d7f8f849cd2d44f563c4f4c2bbd7bc8303ea",
+    "sha256": "83970ed2b883483e6d5643d8a82ee5171c010d52adac4196b869e16541aaf6aa"
+  },
+  "school21.explain": {
+    "text": "Нижний угол слева даёт каждой цели свою угрозу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school21.explain.wav",
+    "ms": 3012,
+    "signature": "c948f229dc73015e03059ba20f52df250a3618f2bf2345a22ab6777ed03f76ca",
+    "sha256": "64fecfb2ca14dfd7da8f7c1d713504981003ff16a68d47e1e88b51d23f64fea0"
+  },
+  "school22.ask": {
+    "text": "Как пригрозить и у края, и в центре?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school22.ask.wav",
+    "ms": 2625,
+    "signature": "ebd2cb602e2a8cf74489cb6b5fc0187396b9232f55fb39f08f8fe3c379811053",
+    "sha256": "7cd88d4b9195b42bf592da3f3dca83db04a16335c2742b291ac43b48b6b92ac9"
+  },
+  "school22.hint": {
+    "text": "Крайняя точка тоже требует полного ромба.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school22.hint.wav",
+    "ms": 2612,
+    "signature": "84ea735d199474ccdbbb4bd5b22550b1fa72ee63a713eed69dfbb771ae7ff42c",
+    "sha256": "33a8fa3a18dc624f7605f9142ef475512a5d5d493e5a9c55edd8fea068309fb0"
+  },
+  "school22.explain": {
+    "text": "Ход между целями оставляет один выход на границе листа и один в центре.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school22.explain.wav",
+    "ms": 4112,
+    "signature": "b5e40652fe5ac799a37a0af8c160e4842cee2fd6103e6fb955fb34117d715d05",
+    "sha256": "9726cc1c8bf0176219f2df5de445ad79373e61e4608b341de8fe42106d79e6f4"
+  },
+  "school23.ask": {
+    "text": "Создай две угрозы у изгиба.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school23.ask.wav",
+    "ms": 1875,
+    "signature": "40488fd60a19b78970fb0cda482c36248d597164459acb411b3bf4d0f4a77460",
+    "sha256": "606ece4f0f34ab5d93a9bff29b049cea2b7b14ba01c02c51f583cac097a34cee"
+  },
+  "school23.hint": {
+    "text": "Смотри на концы групп в одном ряду.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school23.hint.wav",
+    "ms": 2075,
+    "signature": "eef567e0a0da5218f115ab286751ad9ae6d6f1b21851725e07a684252836d216",
+    "sha256": "87454876e410469d33ce801afbf0010311e6d4f280f00f74cece4b9b2b414a94"
+  },
+  "school23.explain": {
+    "text": "Соединяю цепочки между концами. Поймать можно уголок или пару.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school23.explain.wav",
+    "ms": 4300,
+    "signature": "26d39e87137fb302d726b1d5cf9d2752aae3ce8d1c4aab386446a81152918d47",
+    "sha256": "742b2779df8a55f67d23b4806284419166727c78f117faaab79e9bcea24a6b4f"
+  },
+  "school24.ask": {
+    "text": "Какая вилка сработает рядом с неполной цепью?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school24.ask.wav",
+    "ms": 3050,
+    "signature": "ce82e395e6a75f34d01a1c91bfd3d72a51844ed4f21be4a86c4057be1307c33a",
+    "sha256": "2d557b9197415e5fd66dccb3dafe646419c8bfec0631576afb7bb5ebdc6f0366"
+  },
+  "school24.hint": {
+    "text": "Третья цель слева слишком далеко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school24.hint.wav",
+    "ms": 2062,
+    "signature": "0a001a5c25f6cac23367a19a774bc2120990f37de3d8b8514032e70408c8f967",
+    "sha256": "468bd99a4489ee84ac34ef6b4a567e41560e9715ff470dce6f85b7c00546dc09"
+  },
+  "school24.explain": {
+    "text": "Между верхней и нижней целями возникают два разных продолжения.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school24.explain.wav",
+    "ms": 3788,
+    "signature": "35e3c654d0ce4f6d78793bd3d179f0565b661c76e7d1c68ad6e82551e977cd93",
+    "sha256": "5ce52e93c194f43cd631d2098618ff574472f7bb44aa86df983ae0b6dc28302e"
+  },
+  "school25.ask": {
+    "text": "Подготовь захват целого крыла.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school25.ask.wav",
+    "ms": 1862,
+    "signature": "e3ecd624314a3b9d5b1d89f97cddfbd58ba6a8f3a4262da6d4ab11d05529f610",
+    "sha256": "d717f6026a6318b21b206e6f55e044369e1df5f8429f021e7b09a7a9535ce837"
+  },
+  "school25.hint": {
+    "text": "Найди узел на одной линии со всеми красными.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school25.hint.wav",
+    "ms": 2688,
+    "signature": "02aa0893e4c873d65abfccb83fb46ebbd7761e847a00044f110ef9248da9f539",
+    "sha256": "92f765063b4b6fac72bc2c59cf4719e8bf862b086fe92a15984db258f504ca5e"
+  },
+  "school25.explain": {
+    "text": "Середина ряда соединяет обе атаки. Один выход сверху, другой снизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school25.explain.wav",
+    "ms": 4700,
+    "signature": "ac6b49f9dc421735650c68fa573b4667d02554ccc78df9e1d6e8bc2f884a8af4",
+    "sha256": "100e8ee80618bafd9d24bb50556b9a9789da297a5baed2c8d72d7024dde856d6"
+  },
+  "school26.ask": {
+    "text": "Дострой ступеньку вокруг четырёх красных.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school26.ask.wav",
+    "ms": 2412,
+    "signature": "131c8ebc67fcbe3bd0b1cec3411f6d3cfcedc6b708d84a4e242614458184f197",
+    "sha256": "b16653def34242305deb92ba2aed55a6a1ee291fb31c838e47b42308682070a9"
+  },
+  "school26.hint": {
+    "text": "Ищи конец нижнего ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school26.hint.wav",
+    "ms": 1725,
+    "signature": "4cc3a9903ecb102be83da7965b8eee1e77bee6b6f587e39a40b27b0f645ae843",
+    "sha256": "840110d2f9bb2784d5d63a3ddb81ecb59f6c88c3f93699a243ff11a6aef1e94d"
+  },
+  "school26.explain": {
+    "text": "Продлеваю ряд вправо. Цепь обходит ступеньку с двух сторон.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school26.explain.wav",
+    "ms": 3588,
+    "signature": "8371cbb339d4bd0c6fdf78567f76dee8613ce5c1084f4aa17fd452b7ab1d57cb",
+    "sha256": "4089d773ddbe974166e0f7d8b5d3e3cd7c6c2502652bae51db49d7d546c2e1c4"
+  },
+  "school27.ask": {
+    "text": "Как завершить лестницу наверху?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school27.ask.wav",
+    "ms": 2025,
+    "signature": "c97af608e027f410853fe9fc63b6fe5fe993af5571009b49f9857d416f968238",
+    "sha256": "c13a0fd725c38cad2aedb264669d42f36c7d8b751ec0fce6c558dff4162d20e0"
+  },
+  "school27.hint": {
+    "text": "Проследи путь от нижнего конца наверх.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school27.hint.wav",
+    "ms": 2238,
+    "signature": "1df68b8cb1a02193dbbf3c67c65399b15cefc17661ff5996dd154d1304ad27b1",
+    "sha256": "7c24061454008ad8eef3affd254af3a794bb2caaf2d7802a9c19073d5ca9bac6"
+  },
+  "school27.explain": {
+    "text": "Над последней ступенькой соединяются две диагонали.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school27.explain.wav",
+    "ms": 2850,
+    "signature": "114f2e4529b22f2c68a1a7f60a7d1af19d5f827231379bd8052be0d5ffa45d3e",
+    "sha256": "d9caa454271b02021b63ebf48c8997c445378ceb763494e5de89a61f0e9ceda8"
+  },
+  "school28.ask": {
+    "text": "Где спасти синюю лесенку?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school28.ask.wav",
+    "ms": 2050,
+    "signature": "fac5adb710e0ebb0dbc8ccbc079741dabef471d4bc161a3d71e7a9ae5349cb52",
+    "sha256": "df795a7f9f9e1d5a10dc229f1be64b0396dd59ce8d4bc948cd824ab9108c2948"
+  },
+  "school28.hint": {
+    "text": "Смотри под последней ступенькой.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school28.hint.wav",
+    "ms": 1925,
+    "signature": "2abad6c1a519f2511e89e1eeb6fffbc5f626132061ee9674031bde7e901a5bb8",
+    "sha256": "b94a551c113ec9856c238df0403baf813d1e09e4c435834d1393be9c85cfeee8"
+  },
+  "school28.explain": {
+    "text": "Ставлю точку внизу. Теперь красные не могут завершить обход.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school28.explain.wav",
+    "ms": 3850,
+    "signature": "f311ee679235a98f88bd32df03b0fece5feafee58fb58979b8a6736059361e7d",
+    "sha256": "bd35293ca9177e38048dd3bcbcaebd23094bb8ae6e1103ea18d63dd09689f39a"
+  },
+  "school29.ask": {
+    "text": "Окружи шесть точек на широких ступенях.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school29.ask.wav",
+    "ms": 2438,
+    "signature": "379238f320ecccffca2de79438d9074c1e491afe47e4fd9d0a9b6eed582be99e",
+    "sha256": "4ca5e2f3b8c48bd037f495204c5a2ae4aab084468d22e33e86db03e00829e53e"
+  },
+  "school29.hint": {
+    "text": "Над верхней площадкой есть разрыв.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school29.hint.wav",
+    "ms": 2125,
+    "signature": "1d688cb2a0d60c087df8eb237b66464986dbb3c0094b137800783df52ac178ef",
+    "sha256": "2f86838384a827507cb58e71674c0cd020397b0b8b1ae65045b81cc26ba5c7cf"
+  },
+  "school29.explain": {
+    "text": "Соединяю верхний ряд. Обе площадки попадают внутрь.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school29.explain.wav",
+    "ms": 3600,
+    "signature": "6734c142430c6fd6c83ae51e983d69830d8f97073e10b5ed255d5385f422c0e1",
+    "sha256": "96a3372f669b592943b417e02a72ea14390b071161770fe3520bcdba66feef21"
+  },
+  "school30.ask": {
+    "text": "Поймай три красные точки с пустыми ступеньками.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school30.ask.wav",
+    "ms": 2825,
+    "signature": "a6d8f6010a2a3e359bb74a4a96c1a2da0bd45b451b2cae14139f194340100839",
+    "sha256": "d868aa36cf9b958811f55559bc5143a24f71f9573e46608d4341bb5acaef58ec"
+  },
+  "school30.hint": {
+    "text": "Ищи конец лестницы справа внизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school30.hint.wav",
+    "ms": 2200,
+    "signature": "c55a3a3e05497bed64bdd860fa1abeb2a2869cdc945d3bed9f15af02338e681d",
+    "sha256": "4e9e0feaaed23df844f34a294c69f5cca52a60a7443ab67303b74ae365887629"
+  },
+  "school30.explain": {
+    "text": "Ставлю справа. Два пустых шага внутри не добавляют очков.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school30.explain.wav",
+    "ms": 3838,
+    "signature": "4ab0b5a103654c71fb72acc87e2e2e041b0b3e87badcfd0faf257970e1164806",
+    "sha256": "ed835aad4767aaebdd7f9725ba15b07c6f7c1f6c6525937f99a44e3981739ecd"
+  },
+  "school31.ask": {
+    "text": "Как защитить семь синих точек на спуске?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school31.ask.wav",
+    "ms": 2625,
+    "signature": "adc0b37501c61fb6c51a6abc7ac451b1393f1b9473ae7c54ae7498066e104756",
+    "sha256": "a4c77c048388c7d7d9715ca56f73a614e00a2fb81c1410fecc0924c8317cbf05"
+  },
+  "school31.hint": {
+    "text": "Проверь, есть ли выход на самом краю.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school31.hint.wav",
+    "ms": 2400,
+    "signature": "bba56f2413157358e486d2bcc781340f8813437e963e3d4b60cd91c3e405a883",
+    "sha256": "4afb2afae294b6442c9e34858f9da0573998c468c8dbef25a6b1eda4db842620"
+  },
+  "school31.explain": {
+    "text": "Занимаю крайний узел слева от начала лесенки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school31.explain.wav",
+    "ms": 2975,
+    "signature": "8ddd9f97e7ad134b2ceabb3f8cc041060eb375290399fca1718c6f8b8ebe53a8",
+    "sha256": "3f9fd66ef8f9e733c0eeafec05ed8d84f1ac390bde2faf500fb2bf23a1105469"
+  },
+  "school32.ask": {
+    "text": "Где завершить обход двух поворотов?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school32.ask.wav",
+    "ms": 2225,
+    "signature": "d7b8f43b990295c71fc02de39d4698ae1eb6ca75e66f1874f1c5dc534d166fd8",
+    "sha256": "a590ab0217ae8acd7c1573065fdc0da6aa322aeaea55eaeb71b5c9e58fa39d2b"
+  },
+  "school32.hint": {
+    "text": "Начни с верхней площадки и проверь её правый угол.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school32.hint.wav",
+    "ms": 3150,
+    "signature": "250a9c92288c121620a274787dad0343ef0d1afc122750b1533e7470c7f030d5",
+    "sha256": "5b71792cc8da080bfea730d57cb482db826310506fc9cbc3920ee84323dfb8f0"
+  },
+  "school32.explain": {
+    "text": "Соединяю цепь над правым поворотом. Оба склона внутри.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school32.explain.wav",
+    "ms": 3575,
+    "signature": "45e73cbe62f218951f482d70b99d6dd971f688aaa1952d519fca7e65fc7ecd52",
+    "sha256": "0224037c194c008df91794524d1abe0d74df5cb6b2218bb3cef7960fef9a4dc1"
+  },
+  "school33.ask": {
+    "text": "Как поймать все девять точек на длинной лестнице?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school33.ask.wav",
+    "ms": 2875,
+    "signature": "9f0055ec8408d68ac4092d3c7c7b09314c4d1f1c1230563c3455839d7dc3e024",
+    "sha256": "e43a4487eb1970f2584c568de0af9dd9e665c2fe3ae142a12604cae98c4dc75a"
+  },
+  "school33.hint": {
+    "text": "Проверь правый край самой верхней ступени.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school33.hint.wav",
+    "ms": 2475,
+    "signature": "eae66930cfe687095f17352c5bcc3ee1142127e94f2073b75c626c4198ed180b",
+    "sha256": "d0265c8651ba4f65c4e85df3ab698ce90a33aaffbc417a2a01ee636fdaea0822"
+  },
+  "school33.explain": {
+    "text": "Замыкаю верхний конец. Одна непрерывная граница окружает весь марш.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school33.explain.wav",
+    "ms": 4400,
+    "signature": "ffc0cef15972be95ba4c05633439d598477c6cb7c341b45f7c11f8b6efab93a8",
+    "sha256": "eae2088b1d8e360ed1dc54902c4c96763afc61a9ced426ca112d965a2ff6615b"
+  },
+  "school34.ask": {
+    "text": "Можно ли поймать красную внутри её домика?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school34.ask.wav",
+    "ms": 2738,
+    "signature": "dd59a9cbb5d70d8024299565ebf26e4938482364808b3d1f7116fe1bebde56f4",
+    "sha256": "34757635695e755c6d500f2bb6a4fce7d82834027397b1abd38bda6f96b4b10a"
+  },
+  "school34.hint": {
+    "text": "Проверь ромб над пустым центром.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school34.hint.wav",
+    "ms": 1988,
+    "signature": "a6c4c7e103887c02f11333674621d185b355282cb688927c92642b1e25398d29",
+    "sha256": "b7c20a26a406ff75e2780aadde7c28bb07ed0e73bb3618b03512040e4ab9e959"
+  },
+  "school34.explain": {
+    "text": "Вхожу в центр и сразу ловлю верхнюю точку. Мой захват происходит первым.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school34.explain.wav",
+    "ms": 4700,
+    "signature": "f37b51b65bac81b6e158dc323767d1e799e9acf05e4dfc6e6837f0dfdddf0c43",
+    "sha256": "678a38fdd1336bc6225eba877a9fd0d95d7acc19afe68ed3a51734309294708e"
+  },
+  "school35.ask": {
+    "text": "Синяя в опасности. Найди встречный захват.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school35.ask.wav",
+    "ms": 3000,
+    "signature": "00a92c2ac479e9bab51b6325adcebac408072eb7c8a8ee6cdc8d5ec4c1edede4",
+    "sha256": "b370950060d23c54502df96c4ce4813cab73a4e28a7fffc03673b1ce684ddb8f"
+  },
+  "school35.hint": {
+    "text": "Осмотри одиночную красную справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school35.hint.wav",
+    "ms": 2238,
+    "signature": "035b1d0a936b4308c9d62cc3ea224e9a6717e02e1b9161e1d1ae486399551f97",
+    "sha256": "d2f242f3d718a6f4bb251805b378aebf84878de74a1a4ac658a12caf34f9c299"
+  },
+  "school35.explain": {
+    "text": "Замыкаю ромб справа. Если красные ответят слева, мы обменяемся очками.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school35.explain.wav",
+    "ms": 4950,
+    "signature": "ac8c079f1a7b88263f2f948286bbf36b4d054dad03ff693c6414ba1b0da4ea89",
+    "sha256": "6ab60d9d3cb0ce3a54cff458d5abb192bd7a7e6844ff72dd4c9bcd6050bfcadf"
+  },
+  "school36.ask": {
+    "text": "Синяя в опасности. Где поймать две красные точки?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school36.ask.wav",
+    "ms": 3612,
+    "signature": "02a2d46f57f251256f3cad97a198f6c7c4e7df0dc0ef642f447ae228c7011cc0",
+    "sha256": "c167f65922845d5b20aa66ca0ba04b2eafdc7dff84fa60b19cbd4f5e2d61ac40"
+  },
+  "school36.hint": {
+    "text": "Справа есть пара красных точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school36.hint.wav",
+    "ms": 2088,
+    "signature": "d9af67b1582524976da006e1e3cc79e2fed40365638292cebf256fba7a04b087",
+    "sha256": "c5d0592124754b69d161d65e4727c0ce12d757d6897bd64ac2415165630903f7"
+  },
+  "school36.explain": {
+    "text": "Закрываю правый край. Даже если соперник возьмёт одну, мы возьмём две.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school36.explain.wav",
+    "ms": 4325,
+    "signature": "950c36a1d245242d25879c8780434149eb8d7bf6691660b772a3a8dc7ca89efb",
+    "sha256": "ac6324148ed63f0d0a975843d69fc78b8259105874e8ab9f5f6242009bbf43b5"
+  },
+  "school37.ask": {
+    "text": "Защити центр от красных. Попробуй сделать это захватом.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school37.ask.wav",
+    "ms": 3638,
+    "signature": "0683273c9593937be670180cb429e42d7b7440f3db4f8e27b0321da5ce4bf571",
+    "sha256": "c6b4d5f517636eae1bf490ac6c2639f0e2b6d1d9e815cdb0fe59b969786db452"
+  },
+  "school37.hint": {
+    "text": "Посмотри на левую красную вершину.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school37.hint.wav",
+    "ms": 2212,
+    "signature": "21b090ed0ef4bd07d321955854dda6cea718e38b71300ed1036498fc56c6c4bb",
+    "sha256": "4410d55fff481ae6917357675f021a34034217f43afd1bad4ebd070e3a1d74d2"
+  },
+  "school37.explain": {
+    "text": "Я ловлю точку слева от центра. Красным теперь не хватает двух звеньев.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school37.explain.wav",
+    "ms": 4312,
+    "signature": "5bb1a8f82f0e3dd16c1c1452f1c95dbce8abc4f273a35c90b01045bd4985909b",
+    "sha256": "05cc9dfe29fd062f8dadeaf1bb6a5886cb1c4a83abcb99d54a60289c35b56f43"
+  },
+  "school38.ask": {
+    "text": "Не попади в домик. Поймай пару.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school38.ask.wav",
+    "ms": 2312,
+    "signature": "78e0cb392741cd381b4f66042c2de985f0c833442d4c6beba7f842f616b63b63",
+    "sha256": "4903c4ff7ccc3aa66e0ea6ec7591ae16d189ddeb16ac831ae014707142781b8d"
+  },
+  "school38.hint": {
+    "text": "Слева внутри пусто. Справа ищи выход снизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school38.hint.wav",
+    "ms": 3150,
+    "signature": "888fd8a9db6e2214a2229933a12a98920d0cdff2c1a5d9fef6338c293b462235",
+    "sha256": "bb9eeaf3e5a894a190b50c5ca6af1189bef2ff25d4fd54e627c6f40df6b2201a"
+  },
+  "school38.explain": {
+    "text": "Обхожу пустой домик и закрываю нижнюю сторону пары.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school38.explain.wav",
+    "ms": 3138,
+    "signature": "9f35b317765d4e8a2fed73fd7575069061d48bc1f6c44813f67aa1c2a742a1f7",
+    "sha256": "06c05efd53304407e745d6b2647f8de989d78bb16165622608ea5e04225d88cf"
+  },
+  "school39.ask": {
+    "text": "Прорвись в домик и возьми две красные.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school39.ask.wav",
+    "ms": 2262,
+    "signature": "580553b92c897c37f9ee5d98178d3cf44ecef8db4cd572b649da267183f1e940",
+    "sha256": "401b43f7577712814a5bf4762a77be91bc3e2fe2a8a89904805fd0ccccd8fead"
+  },
+  "school39.hint": {
+    "text": "Посмотри, как обойти пару над центром.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school39.hint.wav",
+    "ms": 2438,
+    "signature": "9e200503ecdd48893d14a9f7cacc2de845b7c7ca275cb1254a9cdb8caeff3508",
+    "sha256": "709cedfb9639f43b5814a4bf39dd3058f04c72379b88d86a506e2679b021cb6e"
+  },
+  "school39.explain": {
+    "text": "Ставлю в центре. Захват двух верхних точек разрушает стену домика.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school39.explain.wav",
+    "ms": 4312,
+    "signature": "bca495840fc9acd3d35b18beb3457fdd4afd59e262d852f5006e3f92ef7cd4ca",
+    "sha256": "60db1a611739fd76913c7a4fdb47c4d3228ec74e26b2faed969475b8b8eaa189"
+  },
+  "school40.ask": {
+    "text": "Выбери захват на два очка вместо одного.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school40.ask.wav",
+    "ms": 2312,
+    "signature": "d019167f4d7dfb6546c562a746f4eaf2d18a8e6c596371f75f46cb63c63eed7e",
+    "sha256": "8ec7a1cb14c89a82552a33b1d2d2c79b73ea12efb3c458c83230424d433308d1"
+  },
+  "school40.hint": {
+    "text": "Сравни число красных внутри двух цепочек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school40.hint.wav",
+    "ms": 2625,
+    "signature": "d5fb9255606017f7cf82d107c0ee29b666fb8020555f4f057b470474c20ae29e",
+    "sha256": "6e42feb870f7a5896580c6e7d85b952ce83fba3f92b004eb55196eef05114397"
+  },
+  "school40.explain": {
+    "text": "Беру соседнюю пару слева. Справа за одну точку дали бы одно очко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school40.explain.wav",
+    "ms": 4100,
+    "signature": "9e33dfb6c64e7589779ae446e9bafa09acea4a25b594eac5bce0295336da200a",
+    "sha256": "8d27156d692a5540114e658470938aabbb354653b8bcebc85efb8f57fb3f6b78"
+  },
+  "school41.ask": {
+    "text": "Как сохранить три точки вместо погони за одной?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school41.ask.wav",
+    "ms": 2938,
+    "signature": "097cdde6625ed584f760f8a65fa3da5b5277b1ca155b63435566426d048f55ac",
+    "sha256": "f61f528a03b0d8187d65f2002a26d44ece9f019f03328b2580a1478ef8f7b9e7"
+  },
+  "school41.hint": {
+    "text": "Проверь угрозу правому столбику.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school41.hint.wav",
+    "ms": 1988,
+    "signature": "2df5c59e1ba7b1c125f404939d38d10e5375e6c8106aa60a3c92fef87d5d8fc7",
+    "sha256": "f9dd7458fb230d5d229c2eea634b92762ba954e03f4d9d73296b2b9e30fc4a2a"
+  },
+  "school41.explain": {
+    "text": "Ставлю возле нижнего конца. Теперь можно думать об атаке слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school41.explain.wav",
+    "ms": 3975,
+    "signature": "3a96045092070546c63d1af18c44e3bb9d6caae0b7852258f0350195713cdd89",
+    "sha256": "ee42bc859dc8fada67c398f6730d1b50a38e9077524d351d7b94ab73fb71e712"
+  },
+  "school42.ask": {
+    "text": "Окружи три цели на повороте длинного пути.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school42.ask.wav",
+    "ms": 2450,
+    "signature": "5fc36cc42a69827b575773914c8af3f27c86f989942485d21bb28041fd4cdd20",
+    "sha256": "05fbeb52ec4bb9e682ef32aecae891092017c73d3d14eb43154603e932c595de"
+  },
+  "school42.hint": {
+    "text": "Дойди до правого конца нижнего ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school42.hint.wav",
+    "ms": 2200,
+    "signature": "468fe46d8613f44e8495f8144baef4e8ca1306cd60a676e092b371db7b25af99",
+    "sha256": "b15292a1cab5e138ff64bf665908e30c92425553ed5c008a37d33dea20c1c8fb"
+  },
+  "school42.explain": {
+    "text": "Закрываю путь снизу. Пустые узлы вдоль него становятся недоступны.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school42.explain.wav",
+    "ms": 4100,
+    "signature": "1f5e2e73ab1be856127c0d2211b656d6a7c1b7abe52b9780f1acd1cc7f5d1d11",
+    "sha256": "1f9d2f080c3e00811f12a2d6375295787a0156b6ea3569e207b4ea3ca0b22bfb"
+  },
+  "school43.ask": {
+    "text": "Как создать угрозы сразу на двух фронтах?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school43.ask.wav",
+    "ms": 2638,
+    "signature": "697910067d982d11a9e349d4f80295472ccc17a55a49f107fb25c4bb848e0af4",
+    "sha256": "79ab5efea0fddcb3dc55b4295ff2bb2881ff6527177cb23665ed035ae319969c"
+  },
+  "school43.hint": {
+    "text": "Между уголками не хватает перемычки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school43.hint.wav",
+    "ms": 2275,
+    "signature": "1c885d92597153d7286d274573c1c13c608dc5c7bfc53297fd715e6bcc6aab2d",
+    "sha256": "9a7d047fdd2c855f1228e74c746ffcd0acb7a9e50f1c1c837c4b5d1907063075"
+  },
+  "school43.explain": {
+    "text": "Ставлю перемычку. Если один фланг закроют, останется второй.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school43.explain.wav",
+    "ms": 4238,
+    "signature": "aa745f6471caef13dc368665cf0bddb48e080ede4d0e9f8d9a3894ac392a399f",
+    "sha256": "ec1632993ca259e71b86da51fb560113279ee704589d441fe3f2b60eab6a833b"
+  },
+  "school44.ask": {
+    "text": "Как удержать синий центр из четырёх точек?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school44.ask.wav",
+    "ms": 2750,
+    "signature": "0e57ef5e8095b6abc56ae3fb46e83054bfa40ab68687488f9eaaf151ee97e1f8",
+    "sha256": "e99ebacc2217aa1ed8da6195408cc02d1c160336e429bc7b7a3cbc6a391a8597"
+  },
+  "school44.hint": {
+    "text": "Найди пробел справа от ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school44.hint.wav",
+    "ms": 1800,
+    "signature": "08ed4a1ab7e56fe2b81cb149fa469ecf18f3a41463549b855faa0c6d4bed324f",
+    "sha256": "596af9907cea847aa3e61c3bcf54475c27d79cd5d38416f4083551b583f7de97"
+  },
+  "school44.explain": {
+    "text": "Ставлю справа от ряда. Теперь цепочка красных разомкнута.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school44.explain.wav",
+    "ms": 3788,
+    "signature": "f90e74fb748647f2d983c846e5c470eb846ac8bf0acdc39dd928a7ae55d33c3c",
+    "sha256": "45055ad139a907085fb2e047604dbc6214f20297f1ee410a9425b54de862c6be"
+  },
+  "school45.ask": {
+    "text": "Замкни большую петлю с одной целью.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school45.ask.wav",
+    "ms": 2288,
+    "signature": "66bec3c738ba5e33053d47061c50173eb2042a737b9e6f81c20b4d0716d63919",
+    "sha256": "8b9fa408f0afc7e9b1ac79618364402e62946a56cc2a0ef959a0309c856223cd"
+  },
+  "school45.hint": {
+    "text": "Ищи пробел сверху справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school45.hint.wav",
+    "ms": 1800,
+    "signature": "5e4ff7dd335976408aa098a9dbf68a382cddef2851fc7417e11da4678ed11c56",
+    "sha256": "93a19096a8f53264b622c89209e541589d412f3f9c1b0503775672b95bedd298"
+  },
+  "school45.explain": {
+    "text": "Ставлю сверху справа. Внутри много пустых узлов, а очко только одно.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school45.explain.wav",
+    "ms": 4900,
+    "signature": "c3044663e20253f282612c28b91f816964610cfe9b8964114d336a84caf9b70f",
+    "sha256": "34111d66ce6d8631ea0a46eb350d8100ca2f333f8581b06df544ce0a3ec44899"
+  },
+  "school46.ask": {
+    "text": "Найди узел для трёх захватов сразу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school46.ask.wav",
+    "ms": 2262,
+    "signature": "0d279f7d041a6fd67ff8f9e5ae806a782ac4be5a0e37f87294d12ad681e9984e",
+    "sha256": "b19da4e298a609087c0560e498c78168d4f04ba267542ba77f79f251f7ab4840"
+  },
+  "school46.hint": {
+    "text": "Сравни три неполных ромба вокруг центра.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school46.hint.wav",
+    "ms": 2462,
+    "signature": "9a2285c565753396c51f6623748a965c3c7140f44e92c8bb9899b6c32c8d3886",
+    "sha256": "badfd915447349a00fe2d3394066736daf8bd709e0bcbd69638e260ffa2d7f32"
+  },
+  "school46.explain": {
+    "text": "Общая вершина замыкает три контура за один ход.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school46.explain.wav",
+    "ms": 2962,
+    "signature": "ba31bd2f77eb3a6e0d50342d5521872646365b00c9701781b1fe6b647d121ea1",
+    "sha256": "2fcb8ba7b17d21fc4c60c4cf1b2388dfb6abc43d96a8de85b75b35c8fff429a1"
+  },
+  "school47.ask": {
+    "text": "Как защитить всю дугу из синих точек?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school47.ask.wav",
+    "ms": 2462,
+    "signature": "488b388afbd1eaa0d8ffeff1900e053951f390161e2ae7415b9a4a5d956362ab",
+    "sha256": "b699e39e22b3d82727b643e2288685ad65be33428d4d8556e199c314aa2f81db"
+  },
+  "school47.hint": {
+    "text": "Справа над дугой есть выход.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school47.hint.wav",
+    "ms": 1788,
+    "signature": "db5554e061ee4430be1e5a5421b252a9b7acca3f9012bbbb1fd439a6c690f618",
+    "sha256": "b505ac393a63ca9bab93ba7efde1d4a1cea6dd97f341562eb474bfd45e7ef06c"
+  },
+  "school47.explain": {
+    "text": "Выход сверху ломает обход всей дуги.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school47.explain.wav",
+    "ms": 2275,
+    "signature": "195b357a23bb1b8b354cb8ba6ec9661d44b9c9fab6cc09a919e6744418364461",
+    "sha256": "506145ec3466cb0726b827de24d85abf766a5576ed3c6d8591bd375e1d4fb7a0"
+  },
+  "school48.ask": {
+    "text": "В первом раунде поймай ряд из трёх точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school48.ask.wav",
+    "ms": 2425,
+    "signature": "1a900c7ffb744bdf9b9ef712c4023f71f688b9329e31f51b7f8993601fe07aef",
+    "sha256": "57c21663006ea168de56223459126eaf2ec3929549741f899e28e3c62d5ecd70"
+  },
+  "school48.hint": {
+    "text": "Ищи свободный конец ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school48.hint.wav",
+    "ms": 1800,
+    "signature": "d77075630b52f40f20955c17aca55b930881bf9b68022b37d963127239b124b7",
+    "sha256": "8fbb7be1f41f8f335ca168e331593e573b73c01487dde96978fa7aba45557da6"
+  },
+  "school48.explain": {
+    "text": "Закрываю ряд справа и получаю три очка.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school48.explain.wav",
+    "ms": 2575,
+    "signature": "4b25efc7d589c8180aa59ce7a5b55270d3a1f7b5e06a1f2d3d677ec695e1d0b8",
+    "sha256": "180289978470c487919fb0964aac57131cd3e9f600ea417bad6274eadc91e158"
+  },
+  "school49.ask": {
+    "text": "Спаси ломаную синюю цепочку из пяти точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school49.ask.wav",
+    "ms": 2875,
+    "signature": "e5b75710bd7f7ef22c7de9c4e9ac8952db61c758961eaab750eea735184303dc",
+    "sha256": "c9246f8b5e341cb1686e52efa8f813dfae3ce6c151f33814d77eaf7f354c99e3"
+  },
+  "school49.hint": {
+    "text": "Ищи угол справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school49.hint.wav",
+    "ms": 1362,
+    "signature": "ca6d7f6e44a7f577ecac411ce9b4c9f003287129337ece69d3b0381abd2b2f94",
+    "sha256": "3ebc9f8fbe5a0e1d152a4410fc194e728d5c92886f21590ef83237830719bdde"
+  },
+  "school49.explain": {
+    "text": "Ставлю справа от изгиба. Все пять синих остаются активны.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school49.explain.wav",
+    "ms": 3862,
+    "signature": "1c872c2ece2ee53032bc1dbb7431b2ef0de312e0c85a034d58c264cafaa64e60",
+    "sha256": "a283903f1dd837cd2672f2e849b84dbf48baf2156dfd00fbc5f40b397d6d0e2b"
+  },
+  "school50.ask": {
+    "text": "Поставь вилку между двумя башнями.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school50.ask.wav",
+    "ms": 2150,
+    "signature": "911ade43e8a7759980c888f8efc43ddd4d138f611d5149d93abedbbd103f7c50",
+    "sha256": "973589fbfc5d179141225053b97c14026a9eed11e830953290bdbc6742452eaa"
+  },
+  "school50.hint": {
+    "text": "Сравни середины столбиков.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school50.hint.wav",
+    "ms": 1850,
+    "signature": "4b8b6213f89e89775e148e16880c384327ba6efc4bc813fd4fbd4c8621b0916c",
+    "sha256": "07c4fe1291be1c1e5cf5f6557f1d9e72c83bf2dbb26ff2a65aa9c99669bebfc2"
+  },
+  "school50.explain": {
+    "text": "Одним ходом угрожаю тройке слева и тройке справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school50.explain.wav",
+    "ms": 3050,
+    "signature": "21a29cfd08fa3c42a9b2756eafb462d5dac08d84e46482fa36d141f2e78b1be9",
+    "sha256": "0283cf84e0ec45b74a0ce5f3a62a5cf12da5e5fcef1089fc3997636811c4a8b1"
+  },
+  "school51.ask": {
+    "text": "Поймай пять красных в двух группах.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school51.ask.wav",
+    "ms": 2112,
+    "signature": "519b46541a50e462aa6cce0945c13ad08a2d6b2412c3d005b99b478f91d32731",
+    "sha256": "4e22601a012b713c509a3bd8f48e9ffb6255ff1d4aebf0edc927f93646e7890c"
+  },
+  "school51.hint": {
+    "text": "Две цепочки сходятся в промежутке между группами.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school51.hint.wav",
+    "ms": 2850,
+    "signature": "4de60145033ec752a83a189510fc01a5a983d04648b1b0d923182083d22369bd",
+    "sha256": "eb3698debd5f5dcbd06eb96fa4b283106485453b1db232fba4fd975873769e24"
+  },
+  "school51.explain": {
+    "text": "Одной перемычкой беру пару и тройку.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school51.explain.wav",
+    "ms": 2350,
+    "signature": "534e246a616dc2a8ae407408db36590468d28f833d3da9e620362c6f9299f01e",
+    "sha256": "3f0303c862e460c66fa27317624bad13c33e1463b5a432eaf8e2b6b711bf3c10"
+  },
+  "school52.ask": {
+    "text": "Финал! Где получить сразу четыре очка?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school52.ask.wav",
+    "ms": 2900,
+    "signature": "f50125d2597b10bc8cf5820e28a03660fdff40877a3dc7d51a8046b83655bba2",
+    "sha256": "5da0390785ea21ae90e427b10b564d6ed9d9c3d60c559e420d1f559759c0792c"
+  },
+  "school52.hint": {
+    "text": "Справа можно взять только одну точку. Проверь центр.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school52.hint.wav",
+    "ms": 3275,
+    "signature": "0c6b8fabf125774b26adb862aca4cfc2647fc16a28e4cf082085f12ba262c90c",
+    "sha256": "941f1e91bb7a92e46e4c1f0c8280da3cf8b21e71011eb6c71cc397a9a2b3a8f6"
+  },
+  "school52.explain": {
+    "text": "Четыре ромба сходятся в центре. Все четыре захвата засчитаны!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school52.explain.wav",
+    "ms": 3975,
+    "signature": "edd2d63801adf57bef83aeba3a1ac9ab4f160f51c5b087c4a73e842d1eddd28a",
+    "sha256": "cffd647359c3deca38428ae549d6dea461851bf62a99c59ef78c173860103717"
+  },
+  "err.move": {
+    "text": "Выбирай свободное пересечение.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "err.move.wav",
+    "ms": 2025,
+    "signature": "1cca277f1186777d59fd4f17de0a9dbcc1565f5672cf171471e1c81785d39594",
+    "sha256": "953db54082de9d9310f9328f6c466ee9325f08ca2388a74718799c456880c245"
+  },
+  "err.save": {
+    "text": "Красные могут закрыть выход. Посмотри, какие точки окажутся внутри.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "err.save.wav",
+    "ms": 4238,
+    "signature": "25ae8733f8c48fa8e2997d190a703f5fbf536909fd5a319d7afb751701aba185",
+    "sha256": "300816802140484637a12d5ac379e570ff6e443affcd63cdff8298b5b2fef63a"
+  },
+  "err.take": {
+    "text": "Проверь счёт. Хватило ли пойманных точек? Вернись к разрыву в цепочке.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "err.take.wav",
+    "ms": 4812,
+    "signature": "4fa27dcfbc77e76ad4671ce48bd1ffa0556710f615659c4e2519479386e08b73",
+    "sha256": "45d414bc3c7d377b8bdc16379fdb88024069300c73e6dd8fb23275c1b82107ce"
+  },
+  "err.fork": {
+    "text": "Красные нашли ответ без немедленного захвата. Нужны две разные угрозы.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "err.fork.wav",
+    "ms": 4388,
+    "signature": "0abefaffa8cc51d236de10e3224466383ed8c7ee16380a3bd2d02349d3553645",
+    "sha256": "453e3e6d5e99efd50c9eb2f522098e8c77d540e9f7db0dca18458d84d0aee924"
+  },
+  "review.take": {
+    "text": "Где сейчас можно получить очко за окружение?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.take.wav",
+    "ms": 2775,
+    "signature": "975579bf81bca483e78d65b99fb3077a1f308681cbead5cc550ce713a413d471",
+    "sha256": "bfc7029e0edc2e8729b9c6b451d930899269f891d9cac2328f23fadddfb1f255"
+  },
+  "review.save": {
+    "text": "Соперник может взять точку. Как помешать этому захвату?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.save.wav",
+    "ms": 3638,
+    "signature": "3ecf04cc71b3fb8176e7965c4e0b5adbe44cacf28e37817fac85531546298eb6",
+    "sha256": "8f971a91108fdf83acbb5225d6a187323793b447f150225df673d0f50cd3b011"
+  },
+  "review.hint": {
+    "text": "Найди разрыв в цепочке вокруг цели в кольце.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.hint.wav",
+    "ms": 2525,
+    "signature": "9986b2ef025be96a27accc02d5959d68a86a6aa57ce743c1106ebc69e94b0874",
+    "sha256": "3a012709caaeb835e457d5b794966ad445e6dde27edb8a87e0e63cff4bbeeeff"
+  },
+  "review.close": {
+    "text": "Здесь последняя вершина закрывает контур вокруг соперника.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.close.wav",
+    "ms": 3300,
+    "signature": "9e6748109d535cf4d0b291668812552a48ac7633905ba250ccb6037502382537",
+    "sha256": "35c2a00aa68cfa673ed9ac1b31848504312938c4af2fb8ab37a5e8afd506bd82"
+  },
+  "review.block": {
+    "text": "Так мы мешаем сопернику завершить окружение.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.block.wav",
+    "ms": 2638,
+    "signature": "d2d6bf17b20fa87dbdf37fabfe7d8a1d2668209086916ecad55203392c4f94f3",
+    "sha256": "f174f995d70968235e14fbce196b88407536520658951da4274783c556c41fcd"
+  },
+  "review.miss": {
+    "text": "Этот ход оставляет возможность захвата. Попробуй ещё раз.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.miss.wav",
+    "ms": 3562,
+    "signature": "41672a56cb0411d3a9faf62570e9d1cb5900976a80ca199237dde4805350798d",
+    "sha256": "aa3cb40d6e7f25b45c31db508a566eea153528dae81832cb24ce22fee027307d"
+  },
+  "review.no": {
+    "text": "На этом ходу захвата нет. Поищи другое пересечение.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.no.wav",
+    "ms": 3588,
+    "signature": "1b1db5c4e0892a96926ebed298d7c87fe2d0b2ed31ff381ea39c5ef95cccfac4",
+    "sha256": "b18e00ee73cb48cab10217680087b4d78e088795138ed7eda78c19bd6b7c4bb2"
+  },
+  "fork.next": {
+    "text": "Теперь соперник закрыл один выход. Заверши второй захват.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "fork.next.wav",
+    "ms": 3638,
+    "signature": "29a1abb6585f1ccb4f7aaf2c9fe433f8c36c00f4bcd10640b3cddaa29bf32df6",
+    "sha256": "dda2409eed57486f3302424f69ab3acf4108e5f20214ffe34a2770d5e028f057"
+  },
+  "fork.win": {
+    "text": "Вторая угроза сработала. Ты поймал соперника!",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "fork.win.wav",
+    "ms": 3238,
+    "signature": "bbe9a8c950629d911b41f0b508e23d4e29add21cec4574f8554c111f867c8354",
+    "sha256": "ef3662cc31a56f80055630d515c3766692e1b101c7b19c2199edee30d5f5b626"
+  },
+  "fork.fail": {
+    "text": "В контуре остался разрыв. Найди последнюю вершину.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "fork.fail.wav",
+    "ms": 3412,
+    "signature": "8faf48722723cc0dae6d4401d48e140ec0510ff7e5587b212b5467da184d2aa7",
+    "sha256": "953f43b548811f59f2fb0c629ef11f6f115fd2a4962c354519c3bac9a836dc32"
+  },
+  "bot.warn": {
+    "text": "Внимание! На следующем ходу я могу окружить твои точки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "bot.warn.wav",
+    "ms": 3575,
+    "signature": "18207e7cedbc1eadea0fd0ae64ab6edb7ad29dcdcd1705b874f2f669139d7afc",
+    "sha256": "a26fc8e691b95da7de80c8db0566428b4a76cdf4d525860257456261b9e5cdb6"
+  },
+  "err.house": {
+    "text": "Твоя точка попала в домик. Сначала проверь, замкнута ли чужая цепь.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "err.house.wav",
+    "ms": 4488,
+    "signature": "0bc39194a5b5f48ab05ef641021aaa8716571fc8e3490225a78712d080a398ce",
+    "sha256": "e83f4d88980258823e70c793fbdf3fd51c68fe47c72796a1957133d6e8b7f337"
+  },
+  "school06.hint.mirror": {
+    "text": "Сравни соседей справа и слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school06.hint.mirror.wav",
+    "ms": 2112,
+    "signature": "370e3833ad6e6ed00e3a21b7b8f7fd24d5a846059b76d4ca65aa59827fc6169d",
+    "sha256": "9ca6cfc14db0f20c568840e7b8ad2d51a3d98448b65894c9b1492b7e5158ca0f"
+  },
+  "school06.explain.mirror": {
+    "text": "Ставлю справа. Для красного ромба теперь нет места.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school06.explain.mirror.wav",
+    "ms": 3362,
+    "signature": "455a7cb1914a2684055fd57a88c02d2523f7bc7d6c5dd09320aa474ee66db642",
+    "sha256": "99284519d1a3f3052e8082e82141053670669e76b5a130eb73612eec8757aae0"
+  },
+  "school07.explain.mirror": {
+    "text": "Выход слева общий для двух точек. Закрываю его синим цветом.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school07.explain.mirror.wav",
+    "ms": 4038,
+    "signature": "751129c775b77f8cb0d784eb4d10735adf68c03aa28bcbb05db7d91cac606a3b",
+    "sha256": "575416b85a9b2997c902662413196521ccd84172846aa62bf7b42cfe06f6dfc6"
+  },
+  "school09.ask.mirror": {
+    "text": "Защити две синие точки у правого края.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school09.ask.mirror.wav",
+    "ms": 2488,
+    "signature": "6005cdfcac9198f8ac3a9278df9ac0e86912ac272a6368d4cbd18884c08e3ce2",
+    "sha256": "94b807f62d647fbce3e4542785564884584e393421bae080484b7fb1cb192464"
+  },
+  "school10.explain.mirror": {
+    "text": "Ставлю слева от нижней пары. Все три точки остаются в игре.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school10.explain.mirror.wav",
+    "ms": 3850,
+    "signature": "936be6cad7f9b6694b08d39a1f67f68c58f9e4e8934912c845c7a4dd01ac4d74",
+    "sha256": "606275c04377685e71a9a878b4779c8a991126a4e083032ca7d6b20381c7f263"
+  },
+  "school11.hint.mirror": {
+    "text": "Справа тоже есть цепочка, но ей не хватает двух звеньев.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school11.hint.mirror.wav",
+    "ms": 3438,
+    "signature": "b41b7034d859efc102eceaeff8d66bd40db6f251d926387eb9dd8773e4ee3a70",
+    "sha256": "2b9b3a4dd51db5317c99c8c9eaad375e1da2c0d98892651c9663b65096a0e95c"
+  },
+  "school11.explain.mirror": {
+    "text": "Спасаю верхний конец столбика. Справа пока нет немедленной угрозы.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school11.explain.mirror.wav",
+    "ms": 4212,
+    "signature": "2b403bd8c8ab2d8291d8cd3814108a3191e4f70d793942534a2a5ffbaa8d2ad1",
+    "sha256": "7d41a09be19cfa47d1eb0c78dc4b7438deff69598246887125b8265729a4bc1e"
+  },
+  "school12.hint.mirror": {
+    "text": "Нужная вершина слева от цели.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school12.hint.mirror.wav",
+    "ms": 2112,
+    "signature": "a61c61b534c12e853e1370dcc10ded0695eaae86c5b914efed399d57c493de7d",
+    "sha256": "d20eb5236cbea3cf16fdbebf41466a56b049c9acd224e72700cd1c11176aa798"
+  },
+  "school14.explain.mirror": {
+    "text": "Слева внизу соединяю два косых звена вокруг трёх точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school14.explain.mirror.wav",
+    "ms": 3325,
+    "signature": "478bd6fe11a3935a1512953d9a82df92599cd5d2bcae922ca1fc7f6c7e5cfca9",
+    "sha256": "e973f80ce1d0706c4ee76d5efa578126123f4f06538c89104f5c0cd98ec5c258"
+  },
+  "school16.hint.mirror": {
+    "text": "Проверь нижнюю правую сторону.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school16.hint.mirror.wav",
+    "ms": 1862,
+    "signature": "9f207eaea4b26d119458cb24b1a3044a4d30c5595970edf2432ba607929dabdf",
+    "sha256": "5ed37c1f5eada47fd6426c98c12ba85a9f5a6ed8b6e3b34ef22907bcecbed8c7"
+  },
+  "school19.hint.mirror": {
+    "text": "Сравни левый край пары и правый край одиночки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school19.hint.mirror.wav",
+    "ms": 2912,
+    "signature": "a806726b52ee31aaef685d0d23504735044b2c241f458a0ff2c3a0b4e5dcb79b",
+    "sha256": "c664a73b11d172e9fab22b8464322a91b275a1a26ff951825e59b48149937215"
+  },
+  "school21.explain.mirror": {
+    "text": "Нижний угол справа даёт каждой цели свою угрозу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school21.explain.mirror.wav",
+    "ms": 3050,
+    "signature": "3d477dac23c9254ec153abc64cf468ea04664d145229a4c7335b1ec48c24dea6",
+    "sha256": "506e47e167516af5925222dc0b5e9b9379d023815319f75c1e50066edfd413b1"
+  },
+  "school24.hint.mirror": {
+    "text": "Третья цель справа слишком далеко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school24.hint.mirror.wav",
+    "ms": 2062,
+    "signature": "5fe0d7f7cf8fc960b2054143c1e4bd7bf4f3840ac0dae63b1022ba0c0d629a31",
+    "sha256": "37152de454b2df8946535c1fe75777d5ecc4a041f6b0eb329e2ce26b037f4d6d"
+  },
+  "school26.explain.mirror": {
+    "text": "Продлеваю ряд влево. Цепь обходит ступеньку с двух сторон.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school26.explain.mirror.wav",
+    "ms": 3550,
+    "signature": "91259c47e8e57f7d947d196af826e8b4c99e7e5635936088f9b142c71470d993",
+    "sha256": "e66775c75022b097229b2dcee143669895ce15991bbc07ab07ea2e6214d4abc1"
+  },
+  "school30.hint.mirror": {
+    "text": "Ищи конец лестницы слева внизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school30.hint.mirror.wav",
+    "ms": 2200,
+    "signature": "c763ffe1dc8bdd98c3062ae4deb8a805bbb4fee934788c6685638b58d0464d94",
+    "sha256": "fdc28d1795d1327c303b906e221af4e7c39f2cdcfff36509ebf107780bb46c9b"
+  },
+  "school30.explain.mirror": {
+    "text": "Ставлю слева. Два пустых шага внутри не добавляют очков.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school30.explain.mirror.wav",
+    "ms": 3800,
+    "signature": "f817c3a7538223eb74b089c953ea0906d0ca28eb5ea5bdcae3be09b722d49fe3",
+    "sha256": "bf6fd5ee0e76547c0aa475a31995007a4d7a1602d5cc30a1da822d8df0d2ca0e"
+  },
+  "school31.explain.mirror": {
+    "text": "Занимаю крайний узел справа от начала лесенки.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school31.explain.mirror.wav",
+    "ms": 3000,
+    "signature": "adde41b462920633eea890f54d58f1bf6c5129306036fdd932ea7f0a81a13915",
+    "sha256": "db82a082e6f82766d389309d9a662c465780422955b9f0ec5b10e2e74a7bf2ef"
+  },
+  "school32.hint.mirror": {
+    "text": "Начни с верхней площадки и проверь её левый угол.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school32.hint.mirror.wav",
+    "ms": 3188,
+    "signature": "87ca1d9c0bc4728d435ddd9e4e68d039d91e2f9c8001fd474a8a9f6a4f73637c",
+    "sha256": "b445834aa96a00d027270dc538bf5fe7678c9b8c2fce5a164a8ab147e0e3dc72"
+  },
+  "school32.explain.mirror": {
+    "text": "Соединяю цепь над левым поворотом. Оба склона внутри.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school32.explain.mirror.wav",
+    "ms": 3562,
+    "signature": "319843fbf8e5fcce3d4f1efbba540e56828b9cbc8cc0812bd1c52f89ce6ec722",
+    "sha256": "4df5067b8f88254acb9bfc2835642f3d289c96f430ecc46675f8303ae7096870"
+  },
+  "school33.hint.mirror": {
+    "text": "Проверь левый край самой верхней ступени.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school33.hint.mirror.wav",
+    "ms": 2462,
+    "signature": "6993313ac5f2b1a086ff47241513b47cde121f4f74ae077d3167853608d28b2e",
+    "sha256": "1f3470b5d5a83f5ef22b2254123e06e50ed43181bb3c7469ff0da1f54e2859bd"
+  },
+  "school35.hint.mirror": {
+    "text": "Осмотри одиночную красную слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school35.hint.mirror.wav",
+    "ms": 2262,
+    "signature": "f7bf90e82ab1c00e64b4c9d42ee1dda10377c554663c78cde2b31655e154bbcb",
+    "sha256": "c5be3c9b20f2b846114e108e8fed260b6310df1dc4bec42e923a4382dc0aa829"
+  },
+  "school35.explain.mirror": {
+    "text": "Замыкаю ромб слева. Если красные ответят справа, мы обменяемся очками.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school35.explain.mirror.wav",
+    "ms": 4938,
+    "signature": "615e01f55ea2d49e09d32a98692d5e08079725c378ed5829d388271eaaefa21e",
+    "sha256": "e5614d542aa190ca76d0a3bab16962deafbf282e6dc5a320867a38a250a5f8e6"
+  },
+  "school36.hint.mirror": {
+    "text": "Слева есть пара красных точек.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school36.hint.mirror.wav",
+    "ms": 2088,
+    "signature": "7cf988380dd304daee3e5c8a0b8941ac269dd1200ccfc13447972a1a819ef4b0",
+    "sha256": "486480108cb5636bec0a50699cfcfec9f8c525b2a16adb81b714d3f041c95802"
+  },
+  "school36.explain.mirror": {
+    "text": "Закрываю левый край. Даже если соперник возьмёт одну, мы возьмём две.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school36.explain.mirror.wav",
+    "ms": 4400,
+    "signature": "abb2ad42b288e06fb9aacb12af783175d40d4c84fa4ee055fd77a6e9b2919049",
+    "sha256": "334aae8d2e0db7480b7328d7ed8473ad97e61565274ea6a27d5896baedc05912"
+  },
+  "school37.hint.mirror": {
+    "text": "Посмотри на правую красную вершину.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school37.hint.mirror.wav",
+    "ms": 2212,
+    "signature": "ca73f1fab13a4684d4b232fd9c5a1d9d56f0dbce2842ebb5f230a17f6da6dc09",
+    "sha256": "e571ec642470c56650e0eb099fb4ab49aece0a5bcbf323c6998977ab17753915"
+  },
+  "school37.explain.mirror": {
+    "text": "Я ловлю точку справа от центра. Красным теперь не хватает двух звеньев.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school37.explain.mirror.wav",
+    "ms": 4325,
+    "signature": "83c84f3e815a8cc329bd2c067f1650252c9afe713713d71e26904a24171d4c4f",
+    "sha256": "fa6de70ec7707a19d0555dd8b155d4c81e730187c712181aefa16f23bee6bbaf"
+  },
+  "school38.hint.mirror": {
+    "text": "Справа внутри пусто. Слева ищи выход снизу.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school38.hint.mirror.wav",
+    "ms": 3225,
+    "signature": "848b037631ddfba90b9eca6bccdebc9c0a2848db4114150b29548476ea95341e",
+    "sha256": "a864899addf3322a1d59231c5d7d32b44e0977e85a2b961fad1738ea300ac512"
+  },
+  "school40.explain.mirror": {
+    "text": "Беру соседнюю пару справа. Слева за одну точку дали бы одно очко.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school40.explain.mirror.wav",
+    "ms": 4138,
+    "signature": "a5ea58cdad910353161baf29a1c9816e2cda1434df7bfc8e64f92970ac1a6ac4",
+    "sha256": "525b4bc45beb215b453b83087a9a25a88d26c7f4c6373ecbcc256c4073e2c288"
+  },
+  "school41.hint.mirror": {
+    "text": "Проверь угрозу левому столбику.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school41.hint.mirror.wav",
+    "ms": 2012,
+    "signature": "4f7d619131e58a9d61410e525d50a873364cad461e6bf36b01044a47aeeedf89",
+    "sha256": "ea7bd68bac3d2d4d4ffc14621a01e848ac5f727e618a3c9fadb2aa462e5d8154"
+  },
+  "school41.explain.mirror": {
+    "text": "Ставлю возле нижнего конца. Теперь можно думать об атаке справа.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school41.explain.mirror.wav",
+    "ms": 3975,
+    "signature": "55ffd9f0d046208a4f08a947d1f069ac997962e978a3e18039e9e3561eb2fcf8",
+    "sha256": "7de33fb227f574b764e5adfa008805551740354de74f259c3da56557a1abbb48"
+  },
+  "school42.hint.mirror": {
+    "text": "Дойди до левого конца нижнего ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school42.hint.mirror.wav",
+    "ms": 2200,
+    "signature": "bb11c631046b22826ec56059f845b63e454b1e2bc831d810da3c6f0c3fbe9ac7",
+    "sha256": "cf26a1385522188c33f2b3a0f6c0de70227c686c49913d515ce0b72caf66faf0"
+  },
+  "school44.hint.mirror": {
+    "text": "Найди пробел слева от ряда.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school44.hint.mirror.wav",
+    "ms": 1825,
+    "signature": "9c3226111accf7eb46fa65a266c361ac5ea858b88fd26b6956dac9bb06d877fb",
+    "sha256": "6606a4fe3db0d3df1b5da53a5a2d79fc494c212c1587e4f74a117e2303c86223"
+  },
+  "school44.explain.mirror": {
+    "text": "Ставлю слева от ряда. Теперь цепочка красных разомкнута.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school44.explain.mirror.wav",
+    "ms": 3775,
+    "signature": "62c23c85a79bba9040d963c05300d946d7a3ef474416e56c5c97191141c3df52",
+    "sha256": "01d994ba907b62461618bd567924e91525c53afd4f98610b03541b1f1fff24b6"
+  },
+  "school45.hint.mirror": {
+    "text": "Ищи пробел сверху слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school45.hint.mirror.wav",
+    "ms": 1788,
+    "signature": "f487d77980e391554f2ee3cd2ced8d06fea07a04fa9bd43f95bf4e268d4f13f6",
+    "sha256": "1c71cfe6a3469583d7b022aaff563d56c20b7d3a8f7d35d18cfb6e38786619e6"
+  },
+  "school45.explain.mirror": {
+    "text": "Ставлю сверху слева. Внутри много пустых узлов, а очко только одно.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school45.explain.mirror.wav",
+    "ms": 4912,
+    "signature": "13a695221cfd7698a3c707623d424e6c2ec614c80fe644772572aaad63fbd1e4",
+    "sha256": "30a4f6394d859205631e2bb131bf77df4e68aed68a9b0769321d801afc3f7b65"
+  },
+  "school47.hint.mirror": {
+    "text": "Слева над дугой есть выход.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school47.hint.mirror.wav",
+    "ms": 1762,
+    "signature": "2078a42741d124e179428c001d81d4730452d00cdecb1610669a105ad18b6ba3",
+    "sha256": "116f27d30de9f64f3c6d25c1a24b4155decd33d99993c759fece4066382be570"
+  },
+  "school48.explain.mirror": {
+    "text": "Закрываю ряд слева и получаю три очка.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school48.explain.mirror.wav",
+    "ms": 2575,
+    "signature": "e5fa4f2db34defcf88869ddc876b9aa4bb22b52c05d6c35bc618cae657b26efb",
+    "sha256": "f8a80e7e052e17a6bebdb91587b6af40d9c17f788219c2b4f5fca019852bb509"
+  },
+  "school49.hint.mirror": {
+    "text": "Ищи угол слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school49.hint.mirror.wav",
+    "ms": 1362,
+    "signature": "ee3bb60a9cb3372e8fae18fc8efd789f96aa6880526970170e4ad011ab8470c1",
+    "sha256": "f199a2c514932847af277d2894d9971333d9c83ba6db27d427ea5c5b50b70fca"
+  },
+  "school49.explain.mirror": {
+    "text": "Ставлю слева от изгиба. Все пять синих остаются активны.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school49.explain.mirror.wav",
+    "ms": 3850,
+    "signature": "12e15f58eb89ab31754334c1783a0895a4616539f26694b13c0941a0fe9a3012",
+    "sha256": "1803401cc4bd78eb6333fca0d292cb5e969db8abc58ae5d43ea09d8c876fb654"
+  },
+  "school50.explain.mirror": {
+    "text": "Одним ходом угрожаю тройке справа и тройке слева.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school50.explain.mirror.wav",
+    "ms": 3050,
+    "signature": "87d1d542e34cd4e91ea57098d4cec4cecd142eb1848e4c2853b438d60a2642c6",
+    "sha256": "8034d4937c4bf14649356a5cf8f370a501bc7662d058af5b37ab548674b71a99"
+  },
+  "school52.hint.mirror": {
+    "text": "Слева можно взять только одну точку. Проверь центр.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "school52.hint.mirror.wav",
+    "ms": 3300,
+    "signature": "e3fcb25bae1c456d91188f64708c6b40e5d60b2a93f74683590286e471f067d0",
+    "sha256": "9b979add4dd50ade97acb18560d7ade11f138e6689c1399bc4ef38240c3aef03"
+  },
+  "ladder.push": {
+    "text": "Я закрываю один выход. Теперь у красных остался только один путь.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.push.wav",
+    "ms": 4012,
+    "signature": "4afe3ba9d98e760990608f3ca8dbfe3d18066698acf0d927c453f69c0ff56a8d",
+    "sha256": "7fb4ed7ff3ac776bd2ef555c401105b129f95b9b906bf95f7a07b5c46981695a"
+  },
+  "ladder.run": {
+    "text": "Красные продлевают цепочку. Посмотри, как получается следующая ступенька.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.run.wav",
+    "ms": 4575,
+    "signature": "1d7615338b6589faf033849099040e501ab47b00471c38e4b6a8254eefec3ae9",
+    "sha256": "eba826c4c57467d02a40582ce3705eb0bf666da20f4a24d81b8b6ad83812099e"
+  },
+  "ladder.escape": {
+    "text": "Я вывожу синие точки через единственный разрыв в стенке.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.escape.wav",
+    "ms": 3212,
+    "signature": "c8f8e16cbef965168e0e3533dd2c20aa3559f46e947627b36b440cd0a5f5f212",
+    "sha256": "448962b628794257076ccbddb0127428e8280bc64d9771e30b7688fa7626ddaf"
+  },
+  "ladder.chase": {
+    "text": "Красные снова преградили путь. Ищи, где теперь можно выйти.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.chase.wav",
+    "ms": 3988,
+    "signature": "82ac3ee3f2de9b7e3a08de1015c2d618f037e53b328358358e8fef4c334c04e8",
+    "sha256": "73c28c5f36a5690f52446cb2c909bf7a91467698d12077c52f20d2547514489e"
+  },
+  "ladder.gap": {
+    "text": "Смотри на пустые ступеньки между красными. Внутри контура могут остаться и свободные места.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.gap.wav",
+    "ms": 5312,
+    "signature": "504045713c24b53c06e2dac03f19a00e3211d37ee90a6c33edc9865b4b408f4e",
+    "sha256": "6a6c11e7fd11bd2d938b1318cc2cb059cc0c258cedd13b1e3d6fa1223193d0a1"
+  },
+  "review.actual": {
+    "text": "Вот как было в партии. Проследи за точкой в кольце.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.actual.wav",
+    "ms": 3250,
+    "signature": "4ddc08a54165af98c2131fc0818a3f4d9535f84c5378391d9466f818853445a3",
+    "sha256": "020a5510313f25a26fd61b169b25ba1d455593df17d420ff2391a8ba56795b9a"
+  },
+  "review.loss": {
+    "text": "Теперь соперник замыкает контур. Найди ход, который помешает ему это сделать.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.loss.wav",
+    "ms": 4800,
+    "signature": "a2c19f9df26505d64c0f36defd36c4b1262bce0cdee37710ba36eb43d9e74e99",
+    "sha256": "b76729664ebc58423251bc9fac5dd35f30b990290aa7b2d290d200dc3e476f94"
+  },
+  "review.choice": {
+    "text": "В партии был другой ход. Можно ли было сразу поймать соперника?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.choice.wav",
+    "ms": 4150,
+    "signature": "0f3d4bd7c00ce5dd21b1ad560a0ff3290f685c5047385cecf03665ed651c9a10",
+    "sha256": "384804c6c2c41c01df619646b50d3ba702b162ed3360eb3157226ba5d3a9cdf9"
+  },
+  "review.protect": {
+    "text": "Выход закрыт для атаки. Сравни, что изменилось после твоего хода.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.protect.wav",
+    "ms": 4200,
+    "signature": "14b2d4ab01d2fa439d3a636edf4f9e0e87001077d2e86b8f4525c54b05b2d403",
+    "sha256": "17e20275fa52f35a27dfface3b04899bbb2965171707508da2eb61a8abf2035d"
+  },
+  "review.hint.take": {
+    "text": "Обойди цель в кольце. Какой вершины не хватает для захвата?",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.hint.take.wav",
+    "ms": 3875,
+    "signature": "4a8267950684d9a2a6ef2d0bb9d458efa1d6e05c56190bcdffe9f9efa62da5b2",
+    "sha256": "495e42190cda774e999015258a1396581fb76696715d380aaa89f33d92936a99"
+  },
+  "review.hint.save": {
+    "text": "Представь ход соперника. Попробуй занять это место первым.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "review.hint.save.wav",
+    "ms": 3588,
+    "signature": "2fca58d6113cc030d63f2ba337bbac6fd6c134eacb8cdbc214c97bb2ea49eb97",
+    "sha256": "7b54fc58fe8a19cdfc7def3ec58206000ebdf792240b4f6eb9adc0a3d81e1d31"
+  },
+  "trade": {
+    "text": "Соперник забирает одну синюю точку. Сравни, сколько очков получил каждый.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "trade.wav",
+    "ms": 4712,
+    "signature": "ec5176836bbcc65ee5a466890627960244238d3c60e1c241fdac83f4c0ab2792",
+    "sha256": "f1c5f053647fc0a30c7478868864a04e8a9fd00f9796ca5d0448fb9a826d77c9"
+  },
+  "v14.threat.single.01": {
+    "text": "Внимание! Следующим ходом я могу захватить твою точку.",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.01.wav",
+    "ms": 4262,
+    "signature": "4be374fef5739166c9ab8f88e6106e53eed1911b16e30f95835cfe16136df2f1",
+    "sha256": "927ddd10d9fa84c2e10e84b09a5eab721aa672e6364ca7c429dfa5fb99e14cf2"
+  },
+  "v14.threat.single.02": {
+    "text": "Я почти окружил одну твою точку.",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.02.wav",
+    "ms": 2525,
+    "signature": "5a7686e396625eb9ae5db75188eb89b769b313e5485e3c395b415864c8655636",
+    "sha256": "045494038b38ccd332bacee9dd9f9a84e38bf3a28cd5bd5e8135a720ecff909f"
+  },
+  "v14.threat.single.03": {
+    "text": "Мне остался один ход до захвата. Помешаешь мне?",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.03.wav",
+    "ms": 3512,
+    "signature": "2d2b4a3ea9139549c87a4671c748ab3512829ad6f6410c066724cc3c88cd70dc",
+    "sha256": "27e5fdd82a259e4e3b6a591b13fade296251f5d16a5e91633e21da7015c017b4"
+  },
+  "v14.threat.single.04": {
+    "text": "Посмотри, какую точку я могу поймать.",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.04.wav",
+    "ms": 2800,
+    "signature": "614e4fc6aefcf998a693ab1b49cc1c7cbfa447f3bdac262c02a65af7c6759c43",
+    "sha256": "4c1cfb46cdcbeed124a7ae6501283111cb374065500104012b1e1bd62ad1efee"
+  },
+  "v14.threat.single.05": {
+    "text": "Я вижу захват. А ты его замечаешь?",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.05.wav",
+    "ms": 3362,
+    "signature": "3e915313ef60d09de3c38bc29ab77d6e615ddb5553203a9286f5ec6bd5b0a1d3",
+    "sha256": "a9d569dcad50f1ccabda7bc8ef86da65d9f4cb428ad511ef381bad0e76aa877e"
+  },
+  "v14.threat.single.06": {
+    "text": "Осторожно! Одна твоя точка в опасности.",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.06.wav",
+    "ms": 3362,
+    "signature": "19a964103cb0d05c960a4726176bfa3dfd95da68de00efcb334d36b0c3b37e8d",
+    "sha256": "59fd882ce0f2981f3cf9e3e4abdd9f28974e15eaa626255bcc6e98fdf2c5225e"
+  },
+  "v14.threat.single.07": {
+    "text": "В моём контуре остался просвет. Найдёшь его?",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.07.wav",
+    "ms": 3488,
+    "signature": "11781712e2c4b383112f82d9e8560a94078881202de41cbe707d6c6f333c9637",
+    "sha256": "dfdb37af1e21034df32c0ff85eb4b766d232a64e65df2e37fc83df843a3dce8d"
+  },
+  "v14.threat.single.08": {
+    "text": "Сейчас ты ещё можешь спасти свою точку.",
+    "speaker": "aidar",
+    "event": "threat.single",
+    "file": "v14.threat.single.08.wav",
+    "ms": 2825,
+    "signature": "a87e9982e60e0585de781542441da15e412fdacc064de6bd5385834a7c81fd3a",
+    "sha256": "17322367aa9d4334b615aa93d18be7f13c9d458268e57c867f88152ac26174e5"
+  },
+  "v14.threat.group.01": {
+    "text": "Осторожно! Я могу окружить сразу несколько точек.",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.01.wav",
+    "ms": 4312,
+    "signature": "85ba6b50332cfdfbba61cd9dcca6495849a9c71c8831221dafb23078cf0ae602",
+    "sha256": "81ba7e1b5526efc781ba8f001da22c99af7c68707e412268355b3cf1c84adcc8"
+  },
+  "v14.threat.group.02": {
+    "text": "Целая группа в опасности. Найдёшь выход?",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.02.wav",
+    "ms": 3175,
+    "signature": "eb7aaada9f13546114f10bb0e43355d852d9aa5741728422848936be5956806e",
+    "sha256": "ce1c76ac047487e2eed22436c86e40e21fd9cc09db6932c6faa8fa62e6f40ec1"
+  },
+  "v14.threat.group.03": {
+    "text": "Посмотри, какие точки я почти окружил.",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.03.wav",
+    "ms": 2962,
+    "signature": "c310cb7dd2b8c7462aceedc03971a2a73950dc85d123c371b7b8fe9902c23232",
+    "sha256": "3f98bfaf87e0d53aa326fb338a239e8eb058013f9dd7758708e988e183356fff"
+  },
+  "v14.threat.group.04": {
+    "text": "У меня есть ход, чтобы поймать целую группу.",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.04.wav",
+    "ms": 2962,
+    "signature": "2772ebad8c6dcf66b3345fd7944c24844c08a207bbb1de711ee83d21f6059982",
+    "sha256": "8ad0f8ae638e7245a5cebb31c4afcbc3b498704f190b65a2b2e6e19df4b8ac4a"
+  },
+  "v14.threat.group.05": {
+    "text": "Проверь, где я могу замкнуть кольцо вокруг твоих точек.",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.05.wav",
+    "ms": 3575,
+    "signature": "db284c7f8d1d45f3d6ead4c01198dcc77da908511aebc78f55850d72ce34de22",
+    "sha256": "fa21fd4e815f715f744a0a771455b958991629eb769261836bd8f067622f8f6a"
+  },
+  "v14.threat.group.06": {
+    "text": "Есть шанс спасти сразу несколько точек!",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.06.wav",
+    "ms": 2762,
+    "signature": "ec404822af2cbea342dff187d0a09a631d5cbd8184e3bd410e9abbb8cae6223e",
+    "sha256": "cc81ab3a121c015705902d3144a012e24d3a8cfd68cb144921575e07aab5cbfc"
+  },
+  "v14.threat.group.07": {
+    "text": "Твои точки ещё могут выбраться. Где им помочь?",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.07.wav",
+    "ms": 3450,
+    "signature": "2fd3039d7072eabdc4e68cc7011dbf01cfaeee77328cfff8c611d177d4f4b068",
+    "sha256": "66780e2debbe3748f0a87a7b497da7eb92b584b513c75c7e974b84eef84a93f4"
+  },
+  "v14.threat.group.08": {
+    "text": "Я подобрался к целой группе. Сейчас твой ход.",
+    "speaker": "aidar",
+    "event": "threat.group",
+    "file": "v14.threat.group.08.wav",
+    "ms": 3375,
+    "signature": "b481685871abb519c875e6ee6f04567f6c0765b5f74a7f49fe19b8f4fcb9f510",
+    "sha256": "2fbd7257393d6e2c60157ea6b81edaa89cf6697b1142c469fbe879d854cf0486"
+  },
+  "v14.escaped.01": {
+    "text": "А я уже собирался замкнуть контур!",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.01.wav",
+    "ms": 2538,
+    "signature": "122ab281c63a23c77eb27c8b32c42224b034271ce497a604bec988ea02d7827d",
+    "sha256": "5adf7a317a1ffaae48be88ea174eea6e31eded7675fe063bf202d235c2eb4e68"
+  },
+  "v14.escaped.02": {
+    "text": "Ловко! Теперь я туда не проберусь.",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.02.wav",
+    "ms": 2662,
+    "signature": "c1661de608bc11758ae8b50f602ea1502a481ba8fdb8bd72d3b0817e18d3f69d",
+    "sha256": "5ded5d14c85cbf72f8e141cc27db7065489c58136d7a9d8c257374a4c23c72e3"
+  },
+  "v14.escaped.03": {
+    "text": "Ты заметил мой план!",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.03.wav",
+    "ms": 1562,
+    "signature": "57ab7d2adcb5581037fd95da3a856e4ae1882969d4f1d4c9ab91b7e29d38794c",
+    "sha256": "9ffdb4f9005ae3fde1bbb4eacd9ba62e65fd3d15d325c1b57e0bb67b22977e22"
+  },
+  "v14.escaped.04": {
+    "text": "Мне придётся искать другой путь.",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.04.wav",
+    "ms": 2225,
+    "signature": "9c6e17506a3630c77f232396826865118176af708cf683cda173f511d6cf251d",
+    "sha256": "11170950e4515e884b9a6b9ffb89d5929474e63416b44fef9adcee13474a2353"
+  },
+  "v14.escaped.05": {
+    "text": "Хорошая защита!",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.05.wav",
+    "ms": 1462,
+    "signature": "fab9eb7ae47c95ec3e855c7e858367eeacd23427c285956e6066b76c02fb8731",
+    "sha256": "a9f8aadbd484c54733a2961a46e9f46f843334b81f66641045a4d976b226266e"
+  },
+  "v14.escaped.06": {
+    "text": "Я почти поймал тебя. Почти!",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.06.wav",
+    "ms": 2550,
+    "signature": "664fc0c60738247c50ed1fe2996dc0c99de02df30fd9535b10ad211669fc59b8",
+    "sha256": "dd91789db77e805f0a04bc6a74cf7aeac251debe03bf93b67fece300fc913fa6"
+  },
+  "v14.escaped.07": {
+    "text": "Эх, захват сорвался!",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.07.wav",
+    "ms": 1762,
+    "signature": "c9a184f374d28b2fd717e3eaa68bbef436e80acedc1ccba34e9e315747bd4b20",
+    "sha256": "32294fadf2aee7e00a19e4cd30ae612d9494cf2d16eae6f098e982942fcb1034"
+  },
+  "v14.escaped.08": {
+    "text": "У меня был шанс, но ты вовремя помешал.",
+    "speaker": "aidar",
+    "event": "escaped",
+    "file": "v14.escaped.08.wav",
+    "ms": 2850,
+    "signature": "4737235b5add09fe0ed12505b82388793d6b95920c0386b0725ba8839bb04c52",
+    "sha256": "e8c03728893c12d79cc29db481e7547842ff811a87560575aaca24a10fc146fc"
+  },
+  "v14.lost.one.01": {
+    "text": "Одну мою точку ты поймал!",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.01.wav",
+    "ms": 2038,
+    "signature": "18cfe4dc330ab5550b3f40c855e1d872d4ac3b03d232fe1d2617f22479d31a81",
+    "sha256": "d762bac1a4a7392718c91971c55d56b0fb702bbb35f5e2676d26aec6cb1c4979"
+  },
+  "v14.lost.one.02": {
+    "text": "Хороший ход! Очко тебе.",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.02.wav",
+    "ms": 2138,
+    "signature": "5a3c9eae33ec11ac39731c53d8cee007873c8d5ba6423e90aaebb13e642b5bda",
+    "sha256": "a864e26a5d02f126b13f638b26dd53852c590e51147f3f0634623afd643be464"
+  },
+  "v14.lost.one.03": {
+    "text": "Ну вот, моя точка в окружении.",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.03.wav",
+    "ms": 2362,
+    "signature": "e70612c43650daa5916f00a99c88037844ed17db55d43e6ed290b56bf54431f2",
+    "sha256": "2513e25fad7e6ed5bedf79ee99c90eda31bd1aa1ce7bf5ce30f1756196317eb7"
+  },
+  "v14.lost.one.04": {
+    "text": "Точно в цель!",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.04.wav",
+    "ms": 1200,
+    "signature": "81f2a682c89ff184b3b7738af1a1ea48e35b33dc4c864381f71bd72c739270fa",
+    "sha256": "f06710ee76aad3df3ccd13bc73a2ca20abcc83df7ff206e0cebfff3b6d4f6d22"
+  },
+  "v14.lost.one.05": {
+    "text": "Ты замкнул контур. Ловко!",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.05.wav",
+    "ms": 2312,
+    "signature": "64484f22afc2f40ab065829da7fa3c739ddb8ba3ad94b71b07c08ab77badf3d6",
+    "sha256": "b2955c56cdab9c41c6ccd1aa4d42f8e03b51128b54870e6aab26fe6b1bfe0e6c"
+  },
+  "v14.lost.one.06": {
+    "text": "Есть захват! Теперь мне надо быть внимательнее.",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.06.wav",
+    "ms": 3312,
+    "signature": "84c67727bdfc5e545165dc9c3045660504a0cfd72414965d3413f687d7e4dc4a",
+    "sha256": "7548ee3771ec26ea033d60b5bbde76321835bd998b6fe90c6bb97fcb4076d9c5"
+  },
+  "v14.lost.one.07": {
+    "text": "Теперь у тебя на одно очко больше.",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.07.wav",
+    "ms": 2225,
+    "signature": "71cb60d3a7554bd898e458c41feb55afd7431010d4f11c5841f0f734c515be41",
+    "sha256": "8f48d7b4a65465411308594e19e42e2ef11295aa8a9ab8721ef403140e6ab3d8"
+  },
+  "v14.lost.one.08": {
+    "text": "Вот это ход! Моя точка внутри.",
+    "speaker": "aidar",
+    "event": "lost.one",
+    "file": "v14.lost.one.08.wav",
+    "ms": 2662,
+    "signature": "5dfe867b60fdebd391a251eabd0e7b70bc27d48116f610750d338e0a6fdf7ce4",
+    "sha256": "9b952892a636e7e5763e4fa3ac13d2da5465f8d7bee2a2b5c7b1b54ea18646c2"
+  },
+  "v14.lost.many.01": {
+    "text": "Ты окружил несколько моих точек!",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.01.wav",
+    "ms": 2275,
+    "signature": "6f5cc817c59e64b46d2790810e56a0608357dedf96588512e01dca23f6eafaf3",
+    "sha256": "aacff8cd83838396cbc37235c271c85530f4e0290bc626e6e4ce94d3cd5205f4"
+  },
+  "v14.lost.many.02": {
+    "text": "Целая группа в окружении!",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.02.wav",
+    "ms": 2075,
+    "signature": "b7bd6f487ae8f15da69b0c749ef5b4448573d6f62b5acd4bf3103c37a1325f90",
+    "sha256": "383c6a2d28c868f0ad783b7dfeb0d38cab386c1fbf20c39413019f528d1d2aca"
+  },
+  "v14.lost.many.03": {
+    "text": "Вот это улов!",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.03.wav",
+    "ms": 1275,
+    "signature": "8240c896b28d5321321c33d213a3fabccf983e30fa59456b36f4303afa6badb4",
+    "sha256": "478b57eaa9d638d41ea26f9e4a836a1496a87b979580cdda76c9aff13d1a0a45"
+  },
+  "v14.lost.many.04": {
+    "text": "Ты поймал сразу несколько точек за один ход.",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.04.wav",
+    "ms": 2988,
+    "signature": "c88aff14a36b31de41c1d8edd2dd984f7cbb1ca1b38507d7ea4305b4c18a11c2",
+    "sha256": "a96c43c06a4f07fbb2db81644fb0f3bd0f699a7ddb843b16089b87ab6746d354"
+  },
+  "v14.lost.many.05": {
+    "text": "Мне стоило присмотреться к этой группе.",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.05.wav",
+    "ms": 2688,
+    "signature": "e1539ca2aef003d779071f9144bf059cacd9b1dd3c3493cc9dd11ce87d7fe2fc",
+    "sha256": "8d6486265dc2f0bdc866309749ea7378931cc78300ea2778748b4b5f1087fe4d"
+  },
+  "v14.lost.many.06": {
+    "text": "Один ход, а сколько точек внутри!",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.06.wav",
+    "ms": 2488,
+    "signature": "9f75876f10eea837a13051d7a48f95ad717b985c1d854a2f8adbe692b4d39ca9",
+    "sha256": "0ae3713b5db0480cb5132111a454f8376b808bff2eb87564f21e8d865fdbb944"
+  },
+  "v14.lost.many.07": {
+    "text": "Как много точек ты сумел поймать!",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.07.wav",
+    "ms": 2388,
+    "signature": "16efdd94ee4d2e77d584d3b78749179706ad58ff79ea2f49a2ed652930344e9b",
+    "sha256": "903885a640c719aaf59b365d5fcfc48bcdefe5c05330e23de3af805d309591da"
+  },
+  "v14.lost.many.08": {
+    "text": "Отлично сыграно! Несколько очков за раз.",
+    "speaker": "aidar",
+    "event": "lost.many",
+    "file": "v14.lost.many.08.wav",
+    "ms": 3138,
+    "signature": "f4d3e51689aa8b6fa8248a86d64d5e1d9e42e633a579f6ca2376a7435985092b",
+    "sha256": "a2e758e33614214bf2c16518df32ecee0807f50e8b529c5eeb64ce1f8ad348b8"
+  },
+  "v14.fork.against.01": {
+    "text": "Какую же точку мне спасать?",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.01.wav",
+    "ms": 1975,
+    "signature": "bd7b765caf3dfedffd5ec7e6c87d1a3dd52cdb49a3512accead7649dfbf71c81",
+    "sha256": "79130ac2e988a419f4b2994bb27cf0f401e9cbd3cb186358202efe43a0273a4a"
+  },
+  "v14.fork.against.02": {
+    "text": "Ой, две угрозы сразу!",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.02.wav",
+    "ms": 1775,
+    "signature": "4ffd7188b3e1d7f5bd13f618f8416f6f5eea32ccad3769f0580d49e79f046a84",
+    "sha256": "84f1e77ad0ad8ce94d3758bb0da6b73952d2c468ceb621f49b12dba30546965f"
+  },
+  "v14.fork.against.03": {
+    "text": "Хитро! Я не успеваю закрыть оба места.",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.03.wav",
+    "ms": 3788,
+    "signature": "04b9b6460d86b6e22f09e09b2fb645772e13c0970bfb8a2deeff39418f03cf43",
+    "sha256": "1d5a3f69b02eceb002c3de485f3095dd360eccd39804700ef74373e88c818cf9"
+  },
+  "v14.fork.against.04": {
+    "text": "Одним ходом мне от всего не защититься.",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.04.wav",
+    "ms": 2675,
+    "signature": "c2b1936305c1610e95023a312e6212226a5c92b18f6d1b93f625ab6bc5bc408d",
+    "sha256": "8a545bcd30f79fd4ee286ec84fbc0a0721357eb65a80984aaac18e5d6a460192"
+  },
+  "v14.fork.against.05": {
+    "text": "Похоже, я попался на вилку!",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.05.wav",
+    "ms": 2200,
+    "signature": "f9228697e669a7f8be03289b5e85a50b65243efc31ded86f21f5e3b62dec7bbf",
+    "sha256": "ada1426f904c07389092b298d55e5eb0178d63e89733e60897f7d88376594e7b"
+  },
+  "v14.fork.against.06": {
+    "text": "Ты оставил мне трудный выбор.",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.06.wav",
+    "ms": 2012,
+    "signature": "66d1c38ee951a2b5af9135823386916fd2c7c8b028fc5ac36316e81283116d64",
+    "sha256": "e250a222e234f7e9fe18ffc390c5475623e47a7781f862dc157c72a259278922"
+  },
+  "v14.fork.against.07": {
+    "text": "Мне придётся выбирать, где защищаться.",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.07.wav",
+    "ms": 2725,
+    "signature": "6939830dcfa924f56897b2f2f3056f4f3233d6ee2c42cae2927faf90d42c448f",
+    "sha256": "e52c642599bb570288cf4d66dd1aadc6466191ec4851106ff7d12de8bbc5825a"
+  },
+  "v14.fork.against.08": {
+    "text": "Сразу две опасности! Я успею ответить только один раз.",
+    "speaker": "aidar",
+    "event": "fork.against",
+    "file": "v14.fork.against.08.wav",
+    "ms": 4700,
+    "signature": "c9ad48ca51afb1a492655d4394b0ec2984c98aa9635caf4a3ee4505b64614e4d",
+    "sha256": "6acef8363dc53279cb89a807f375b40d2ca810a82620d455391f431b537c45ed"
+  },
+  "v14.retry.01": {
+    "text": "Попробуем ещё раз?",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.01.wav",
+    "ms": 1475,
+    "signature": "198c2755815658529ecc32d7061e3be5a0025b501d60df704a3eea932cc36763",
+    "sha256": "fd5ca3f4c8fb3112e20208cf85f940146b2cbf8cb533613d469e8ef8456dfba0"
+  },
+  "v14.retry.02": {
+    "text": "Давай вернёмся в начало позиции.",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.02.wav",
+    "ms": 2138,
+    "signature": "744bc9ce08443ac9f66d5a809f7cadb85dd2c2d93f6284f752956e7314f61049",
+    "sha256": "f0aa2fbc5bd7aed3cbb7df133bfd81d3b075320694d28520570ed6e8c79aed00"
+  },
+  "v14.retry.03": {
+    "text": "Что изменится, если пойти иначе?",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.03.wav",
+    "ms": 2400,
+    "signature": "88104d83e7d49edbee2309ae341815904126c74460c2fd883807f11d5f573f11",
+    "sha256": "241e0d95f621410e5c605e95a1f08c3ad475a5b192292e1da27ae9d0a5568f44"
+  },
+  "v14.retry.04": {
+    "text": "Можно попробовать другой путь.",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.04.wav",
+    "ms": 1762,
+    "signature": "fe7a523c46e9ff51a1898adb00cd20ec6c34b0a36d46de5b1887d3f90d6a25d8",
+    "sha256": "56e19e80889d0750f02793edea8c485751164536dc8f9430579893ad22824dc5"
+  },
+  "v14.retry.05": {
+    "text": "Есть ещё один вариант. Поищем?",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.05.wav",
+    "ms": 2425,
+    "signature": "0a57fc3dc7d363babfc8f0241591539344579eb93c72f2f20e06051ba6fce707",
+    "sha256": "709a9da8dfaf4a9df990cd9e7391668d5f27ee22921c3e4d5c218420248a072b"
+  },
+  "v14.retry.06": {
+    "text": "Не спеши. Посмотри на соседние точки.",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.06.wav",
+    "ms": 2875,
+    "signature": "6d3d61a65e684aee9e00431567d8b444eda10445dc9920bd4a0f515dbde2c27a",
+    "sha256": "1b0321727f3ef4c410937b15e24bc2a05d6fd56fb9bbcd677da9a55375f1d37d"
+  },
+  "v14.retry.07": {
+    "text": "Сравним этот ход с другим?",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.07.wav",
+    "ms": 1712,
+    "signature": "c958ec5c7b8cbda7e2663b21d4ebbbd3cd16797406a2abd92e6614b07a72111b",
+    "sha256": "2707ba059b4647ca5e290bf9924b1b5737cac638278e3560378b545f5b70977e"
+  },
+  "v14.retry.08": {
+    "text": "Попробуй снова. Времени достаточно.",
+    "speaker": "xenia",
+    "event": "retry",
+    "file": "v14.retry.08.wav",
+    "ms": 2625,
+    "signature": "e9214815d6dbed44974be2059a6754bed6e9c035949de0b9e2fbd8a509f6b18b",
+    "sha256": "f101d33925ab30072f029baae39c8801a6f21f9527c655d64f2ba5d744484ca0"
+  },
+  "v14.success.01": {
+    "text": "Здорово! Задача решена!",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.01.wav",
+    "ms": 2062,
+    "signature": "f880854f2b0d0527c232ae9e6a97af47167709dbe9a38f5daad53691d8be873e",
+    "sha256": "7e7778e554867879c4d4dbb1246e3b1b56d230410d8d26c4c7fec100fc5552a7"
+  },
+  "v14.success.02": {
+    "text": "Получилось!",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.02.wav",
+    "ms": 1025,
+    "signature": "36634034c1e10650c5d2a85711a3f6419ce9f14b5251aa21c1cf130766f9ac6e",
+    "sha256": "215651e698555598a882a05e2264ab9dbae926de7ef9e9d44e02ea4cc78107e2"
+  },
+  "v14.success.03": {
+    "text": "Точно! Этот ход сработал.",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.03.wav",
+    "ms": 2112,
+    "signature": "e592ad006042a212155c10f56f1597d4eacb3e9fc3856463671bcc789ff7571a",
+    "sha256": "8d9052a41ad859905168e3d357f1a948b3073d1bb85ca94c861aa71e25a5665e"
+  },
+  "v14.success.04": {
+    "text": "Есть решение!",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.04.wav",
+    "ms": 1162,
+    "signature": "312efb8ee55b4e86619b9e5d8fb831e69497fa20f6088777c43937a794ec5832",
+    "sha256": "ba3f32b981de381cd485f22e0a9814c65029b606cdb1c1f9cf568580633b1c89"
+  },
+  "v14.success.05": {
+    "text": "Отлично! Цель достигнута.",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.05.wav",
+    "ms": 2150,
+    "signature": "fe7f0b23917dc9885dd6a947fb4afb0c119a2017fb2410c4c15775a571d8ae7c",
+    "sha256": "a6c442676d8ffdeea7a4a985f5460f04f5a481fb79b5d6b4c389ef32078e7568"
+  },
+  "v14.success.06": {
+    "text": "Сработало! Хочешь ещё одну позицию?",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.06.wav",
+    "ms": 2938,
+    "signature": "363d2cb226cd8c1113463c8cd74430783085254c088865dd0f89d56b8ac84ea1",
+    "sha256": "c8380fb9a1ece2b7ea415450383a92517bee6b53f10f8bdb876cef284f75e641"
+  },
+  "v14.success.07": {
+    "text": "Верно! Можно двигаться дальше.",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.07.wav",
+    "ms": 2325,
+    "signature": "f6c4ae41852f757ee758eef78aabbc628bd290ebce68a8baf790a483fff1f7ab",
+    "sha256": "0cbebc77d23aa254c28615f3c058600cf8bb1ce6340d530e320088b80ce9de68"
+  },
+  "v14.success.08": {
+    "text": "Прекрасный ход!",
+    "speaker": "xenia",
+    "event": "success",
+    "file": "v14.success.08.wav",
+    "ms": 1212,
+    "signature": "bdf557c90080b43c44ec8984ed3192c5534591183076bc00cbd1599675cdeaeb",
+    "sha256": "7761096f5ded718257875b266ca39b2b54ecf19ed62d9e64079824252a4fa752"
+  },
+  "v14.review.01": {
+    "text": "Давай посмотрим, как всё получилось.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.01.wav",
+    "ms": 2262,
+    "signature": "064965ecfa70b2f07806930ad93db2c82eea5cd38bd461b2b6dc5cc594f6c4a0",
+    "sha256": "dc29cb25dd15de7ccc122f078fce163d7a36f372ef1334f235de57e6e7a30be3"
+  },
+  "v14.review.02": {
+    "text": "Проследим за ходами по порядку.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.02.wav",
+    "ms": 1850,
+    "signature": "2b56be60790cb7813722f247e4281593bd1fba6d38a03af764f027b88cc687a0",
+    "sha256": "216759b9a8d84e8ad8ef692dd44018f101ee4ef3709fef65266bae63ec2e43b6"
+  },
+  "v14.review.03": {
+    "text": "Что изменилось после первого хода?",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.03.wav",
+    "ms": 2225,
+    "signature": "fa026dbc2f55188ea1d35924e2f2689a31d7a488c2d5648d08bea829d575dee3",
+    "sha256": "dcbe88106c28337961a155eba9819ace2e627af2994fc23945807b86e8d59525"
+  },
+  "v14.review.04": {
+    "text": "Смотри, как менялась позиция.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.04.wav",
+    "ms": 2162,
+    "signature": "4d21f02d279424b6d8a32a843c9a8e98e04e0311ebbd1facc5fc5013e3c94fa5",
+    "sha256": "cbc5cf5dcf3ad127ee48a26275942e8ec263a723d517bb485449ca68f1505946"
+  },
+  "v14.review.05": {
+    "text": "Давай разберём этот момент.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.05.wav",
+    "ms": 1762,
+    "signature": "4604226eead1a042e399f93cb3426f6c2d193ca8b3dc7030b0a0fef58755e7a5",
+    "sha256": "06052b884848ce0c582b467778ef252239b0ac47fb40974dfc260419287ba9c2"
+  },
+  "v14.review.06": {
+    "text": "Обрати внимание на первый ход.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.06.wav",
+    "ms": 1912,
+    "signature": "e5b8bf7ef8127e25689e401ac302d785dfcb9181a4307a5e1561469b62e53eb2",
+    "sha256": "c9b3aa64544327a388ae6b10e10faaa68a2fe81012c50eb6c9879949f2b79ae5"
+  },
+  "v14.review.07": {
+    "text": "Посмотрим на ту же позицию ещё раз.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.07.wav",
+    "ms": 2150,
+    "signature": "0d45cbc03ea1ace7d80d2668bc65ef46b7ea126e8a53b49857358beb2aab372c",
+    "sha256": "e31dddccd4a1150b3564c1d698294367bcf696ace7d6ce6e3087c65fcdca926d"
+  },
+  "v14.review.08": {
+    "text": "Сейчас покажу, что происходило на поле.",
+    "speaker": "xenia",
+    "event": "review",
+    "file": "v14.review.08.wav",
+    "ms": 2388,
+    "signature": "cf4626646a8584fcbb1458fb3be3023863c450c11f2be1b54f14b21c93d26f23",
+    "sha256": "907a6691b58b2535f350470452643274086b3404f169cb323587befdb232eab7"
+  },
+  "v14.series.01": {
+    "text": "Серия завершена! Хочешь новую?",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.01.wav",
+    "ms": 2562,
+    "signature": "3e7371946d9b0557b59aa32c6114783a3439d5b1c85361a4968b2a76e6dbb152",
+    "sha256": "636e8f34a29a94dbb2c6f958b101ac87d0b62546087283f9e621f22c5d20e57f"
+  },
+  "v14.series.02": {
+    "text": "Серия позади. Посмотрим результат?",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.02.wav",
+    "ms": 2675,
+    "signature": "ccd2b088dcfe369a57c3adda7d2ca8fd893335df274dc5336f29fd4e94343b66",
+    "sha256": "590f98bd6df38405d12895a070bd54553bab3714f33b3a5bf3e7098ffd37e765"
+  },
+  "v14.series.03": {
+    "text": "Теперь можно выбрать другую роль.",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.03.wav",
+    "ms": 1938,
+    "signature": "f7ffb5eed0a66e1f1d76a1cc4a5f24de898d06211b5e00a38c0ea970414a13df",
+    "sha256": "7c405de4901c80b588b66475cce50a13cfce87015f63c43384b205c77a746ddd"
+  },
+  "v14.series.04": {
+    "text": "Готово! Выбирай, что потренируем дальше.",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.04.wav",
+    "ms": 2925,
+    "signature": "57667dd61d9f6a3c047f2f272af766f3cdb80f9120e7141497b854567d268b27",
+    "sha256": "d382bdd0a9a193b71bb09b4a4ed0e04a3c817ae58839c7f5461d7b5fee129440"
+  },
+  "v14.series.05": {
+    "text": "Вспомни самый интересный момент серии.",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.05.wav",
+    "ms": 2438,
+    "signature": "514ba9ccabc1e3040ec98694ad67940940037a7a6944b77fc8fbc25dcb8a669e",
+    "sha256": "af18f83a077ee1edb1319512c407352d750a27de2319ed952f39d1e985fc3693"
+  },
+  "v14.series.06": {
+    "text": "Мы дошли до конца серии!",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.06.wav",
+    "ms": 1788,
+    "signature": "9c72ed318d9914af71435b5ca718b483bfc5712bd3631aed38f9d89703f93b5b",
+    "sha256": "a3b5669a25b06b0a65f6478a85bc561e24799c79d1ae9bc4c3c3a555c0984be0"
+  },
+  "v14.series.07": {
+    "text": "Все позиции этой серии позади.",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.07.wav",
+    "ms": 1988,
+    "signature": "f56c52eac1c36aca4a95ad4b43670d2465ab89eb8f534d026067bb269d30aec9",
+    "sha256": "665f62af7ca8a7bacd1f4b03705aa29176ffc4fd5e0201056356b30f0219b5de"
+  },
+  "v14.series.08": {
+    "text": "Пора подвести итог. Какой ход запомнился?",
+    "speaker": "xenia",
+    "event": "series",
+    "file": "v14.series.08.wav",
+    "ms": 2950,
+    "signature": "749868e5beb3d6b52886e071054e270adf73a49ba3a40724b5411d631effbac2",
+    "sha256": "440a2fd43ba3ab68cf2cc9f036ca6c351af9664d7b1ceb9503cd8656eaa02b6f"
+  },
+  "v14.capture.goal.01": {
+    "text": "Замкни контур вокруг цели.",
+    "speaker": "xenia",
+    "event": "capture.goal",
+    "file": "v14.capture.goal.01.wav",
+    "ms": 1812,
+    "signature": "0910830d63a4186113d6b8746dc98d6ded8530799cd45d4c736adbba51db837b",
+    "sha256": "16d55b63c7e2af6a1ba542c69e6ae7e1eb8370e3330628884e91c67a2aea5a1f"
+  },
+  "v14.capture.hint.01": {
+    "text": "Найди последний разрыв в своей цепочке.",
+    "speaker": "xenia",
+    "event": "capture.hint",
+    "file": "v14.capture.hint.01.wav",
+    "ms": 2350,
+    "signature": "e2708b5e839665eba776f4a0ecf62f7bcfffd4064e12720909ab91fba653b46f",
+    "sha256": "2be9a0194a01ee1662d8b31b1e4134acc17b933fbbb260c5297c01e07aedf1d4"
+  },
+  "v14.capture.success.01": {
+    "text": "Контур замкнулся вокруг цели.",
+    "speaker": "xenia",
+    "event": "capture.success",
+    "file": "v14.capture.success.01.wav",
+    "ms": 1950,
+    "signature": "3f75b6459adaa082c26a2fdc058276d37eb8f404cc175a5bf43ef2cebefab11e",
+    "sha256": "eb4296167a30b41c0166ba2f390a5009750c10145654e894cf65668696ac3e26"
+  },
+  "v14.capture.reverse.goal.01": {
+    "text": "Не дай роботу замкнуть контур.",
+    "speaker": "xenia",
+    "event": "capture.reverse.goal",
+    "file": "v14.capture.reverse.goal.01.wav",
+    "ms": 1912,
+    "signature": "43962e299248619bfd3f071d9d9517300ad7c973ad55945a78b6534153e7fe71",
+    "sha256": "3396120576d498981e429d2f2475a4a3aaf3e3bf97c1bb326381ab115a3a4465"
+  },
+  "v14.capture.reverse.hint.01": {
+    "text": "Где роботу не хватает одной точки?",
+    "speaker": "xenia",
+    "event": "capture.reverse.hint",
+    "file": "v14.capture.reverse.hint.01.wav",
+    "ms": 2275,
+    "signature": "c1df2b3115c920a999469cf833ebb2541e06ac871967096af268edcc7e4c2e2b",
+    "sha256": "21e3206bcb4716db2d6b2a905083b6f49ff4540465d07b5d6ff22a7b78b06d16"
+  },
+  "v14.capture.reverse.success.01": {
+    "text": "Теперь этот захват не пройдёт.",
+    "speaker": "xenia",
+    "event": "capture.reverse.success",
+    "file": "v14.capture.reverse.success.01.wav",
+    "ms": 1812,
+    "signature": "57e86375cd43c0322aa810c88fb6c8463ab011192c2573c6affd5ae13fdaab86",
+    "sha256": "a1323331886d99189670cf94d617e948e8dc3ee0330b20b2d935037c9acc2afe"
+  },
+  "v14.save.goal.01": {
+    "text": "Спаси свою группу от захвата.",
+    "speaker": "xenia",
+    "event": "save.goal",
+    "file": "v14.save.goal.01.wav",
+    "ms": 1962,
+    "signature": "d306bd38bf2c616be94d11ae66ef35667921edfbd9d2639b802bc563108ba5ca",
+    "sha256": "e2d78903022cc2412e9ec2a1561587c9a1fe53fbf565755cab26005c3f3c9483"
+  },
+  "v14.save.hint.01": {
+    "text": "Проверь, куда робот может пойти следующим ходом.",
+    "speaker": "xenia",
+    "event": "save.hint",
+    "file": "v14.save.hint.01.wav",
+    "ms": 2812,
+    "signature": "512c5ea3bcaa9fe7f1d34d7bbbecdee582f7f5be87cf9cee9c36a0b0facafe9f",
+    "sha256": "fe1c97a0872080eff5f9687c6f5027fca36014364338967ae148aaff4de2fa49"
+  },
+  "v14.save.success.01": {
+    "text": "Сразу поймать эту группу уже нельзя.",
+    "speaker": "xenia",
+    "event": "save.success",
+    "file": "v14.save.success.01.wav",
+    "ms": 2125,
+    "signature": "a9d19bbb6101b9f7945fe1ef967f80a667328c7962491ad11352707d16efbcf4",
+    "sha256": "736fa3193e7e2b32d71f2674b45eebd2712a5fdd161eff39e07bb8454bd73eb1"
+  },
+  "v14.save.reverse.goal.01": {
+    "text": "Создай угрозу захвата.",
+    "speaker": "xenia",
+    "event": "save.reverse.goal",
+    "file": "v14.save.reverse.goal.01.wav",
+    "ms": 1638,
+    "signature": "4035f7b99eb4fae7cdada80efb60bda8261ef3506288fe6b59b7dbe03548128b",
+    "sha256": "2119aa5fc36fea144c1a08faa573d42e38c59283b45197d62fd659413cfbdd79"
+  },
+  "v14.save.reverse.hint.01": {
+    "text": "Ищи группу, у которой осталось мало выходов.",
+    "speaker": "xenia",
+    "event": "save.reverse.hint",
+    "file": "v14.save.reverse.hint.01.wav",
+    "ms": 3188,
+    "signature": "e1cb4072f8a8508678fd850164ffb776e667c810d43c2efcb120436512f870e6",
+    "sha256": "daab45cec4709a592d1913107637a1142d3afa0fc1921abad3da5fc9b4cbb1b7"
+  },
+  "v14.save.reverse.success.01": {
+    "text": "Теперь роботу пора защищаться.",
+    "speaker": "xenia",
+    "event": "save.reverse.success",
+    "file": "v14.save.reverse.success.01.wav",
+    "ms": 1888,
+    "signature": "3b2617e5b66bffd4972ebeab98161837bc4c8ab8c5b67222bd761b9a7ca9b85c",
+    "sha256": "acdf1c11424efee26a578d91a00325b59bb537be36c9f43ea7afcec495c021cf"
+  },
+  "v14.bridge.goal.01": {
+    "text": "Соедини две свои группы.",
+    "speaker": "xenia",
+    "event": "bridge.goal",
+    "file": "v14.bridge.goal.01.wav",
+    "ms": 1700,
+    "signature": "b8b295bfec067c7eb8e8a4260997f05a51d56da5aa05ed3a1706fcab828228b8",
+    "sha256": "3443822da2550bc7c5998eefb4b49f4edcbb71979929caa03d20b7b05d01326a"
+  },
+  "v14.bridge.hint.01": {
+    "text": "Где новая точка будет соседней для обеих групп?",
+    "speaker": "xenia",
+    "event": "bridge.hint",
+    "file": "v14.bridge.hint.01.wav",
+    "ms": 3050,
+    "signature": "44bf05bd1bb3849c3e1b43f935003a664201e43d6ec8008f72e0f9a770be70a7",
+    "sha256": "6cf147065c9c04ed8986d14aba8873d93515264821bfadb3957a3ceb9f77cabc"
+  },
+  "v14.bridge.success.01": {
+    "text": "Теперь у тебя одна непрерывная цепочка.",
+    "speaker": "xenia",
+    "event": "bridge.success",
+    "file": "v14.bridge.success.01.wav",
+    "ms": 2288,
+    "signature": "a553c5c52a5f4d46cd98e2ceb28b00e29bf56b21c94b88bd067ee466bd691a0c",
+    "sha256": "7fd88f1a5fecf19c6fb101ad819524f5cd085657c351274690ffd422aefb2da3"
+  },
+  "v14.bridge.reverse.goal.01": {
+    "text": "Помешай роботу соединить группы.",
+    "speaker": "xenia",
+    "event": "bridge.reverse.goal",
+    "file": "v14.bridge.reverse.goal.01.wav",
+    "ms": 2075,
+    "signature": "e699b32e4583258786fede52da9b03bc16fbae5e031edc1dc15581519bafaf39",
+    "sha256": "1cb6834d9a90db2f3dd859fafd40219d399aa0803377444f583ebd9c85e1c21a"
+  },
+  "v14.bridge.reverse.hint.01": {
+    "text": "Посмотри, где мог бы появиться мостик.",
+    "speaker": "xenia",
+    "event": "bridge.reverse.hint",
+    "file": "v14.bridge.reverse.hint.01.wav",
+    "ms": 2538,
+    "signature": "84961236a097833469c49c143f5198872f6fee097429a182e9377471dcc23a1c",
+    "sha256": "4c68490e239dde4ce10249a1e882b2df2ac3be2075d1e2e4d73533f0d5e39cce"
+  },
+  "v14.bridge.reverse.success.01": {
+    "text": "Быстро соединить эти группы уже не получится.",
+    "speaker": "xenia",
+    "event": "bridge.reverse.success",
+    "file": "v14.bridge.reverse.success.01.wav",
+    "ms": 2625,
+    "signature": "0316325385875a9dc92ea3240fb259b1ab617c37fb71a8f4dd7d340b5fea8824",
+    "sha256": "a92ce97e49b10ae1faffe6be7a9c4c757d21f7884dfe35b63c63105b78afc26f"
+  },
+  "v14.fork.goal.01": {
+    "text": "Робот может поставить только одну точку за ход. Как этим воспользоваться?",
+    "speaker": "xenia",
+    "event": "fork.goal",
+    "file": "v14.fork.goal.01.wav",
+    "ms": 4225,
+    "signature": "0b6344a385256a8abbbadeb6289b6f8d49a59144c824ec0a630f03be5098c1a2",
+    "sha256": "584b08fad191fb33af5ffe8bffac577bf7b57e158b24a90381870105d06e2822"
+  },
+  "v14.fork.hint.01": {
+    "text": "Найди ход, который создаёт сразу две угрозы.",
+    "speaker": "xenia",
+    "event": "fork.hint",
+    "file": "v14.fork.hint.01.wav",
+    "ms": 2775,
+    "signature": "f50585e122d68b153f8d1e378ec09d0a6eda98b8c4a2d9025c67e70077e27402",
+    "sha256": "8af37849702e86a4410cce395dd195f1a41ca3f43bf894d8f1be48d18235d966"
+  },
+  "v14.fork.success.01": {
+    "text": "Вилка получилась! Обе угрозы сразу не закрыть.",
+    "speaker": "xenia",
+    "event": "fork.success",
+    "file": "v14.fork.success.01.wav",
+    "ms": 3212,
+    "signature": "eddbefd6fe57fd1e14cd6f5c8a602b5bcd4a8079bd6473022a70e6d2eb6da129",
+    "sha256": "3b4436206b5bb1bfeb8083a652a01c28f6457c1937818feb156c2eea24fd682f"
+  },
+  "v14.fork.reverse.goal.01": {
+    "text": "Помешай роботу поставить вилку.",
+    "speaker": "xenia",
+    "event": "fork.reverse.goal",
+    "file": "v14.fork.reverse.goal.01.wav",
+    "ms": 1962,
+    "signature": "57bd30352fd99391d3e29ce6326aa7f64ebf09ea0b5c2b99296956f6c3863a5d",
+    "sha256": "46989b22458d6b54ec01db4e92c9c8d7ac06e046b954105708061dd6268ee31f"
+  },
+  "v14.fork.reverse.hint.01": {
+    "text": "Где робот может создать сразу две угрозы?",
+    "speaker": "xenia",
+    "event": "fork.reverse.hint",
+    "file": "v14.fork.reverse.hint.01.wav",
+    "ms": 2575,
+    "signature": "31c14af5929bf0a28bf3ded680f8000e08710183dece22be232f5a908c25d26a",
+    "sha256": "60eadbf4d39e4cbe4c147d1d7100d4b696b34e7b9100c3f8efb73443510d7e02"
+  },
+  "v14.fork.reverse.success.01": {
+    "text": "Теперь у робота нет этой вилки.",
+    "speaker": "xenia",
+    "event": "fork.reverse.success",
+    "file": "v14.fork.reverse.success.01.wav",
+    "ms": 1888,
+    "signature": "cccec7c45b5faabfdfe67b3c6c96e8d6bae5fe1700938b6478628747c15d9984",
+    "sha256": "e4e61111ccae451301075bad0573b54fb0e15011f96a6f57a3e32f7ee38a1ef3"
+  },
+  "v14.antifork.goal.01": {
+    "text": "Не дай роботу сразу две возможности для захвата.",
+    "speaker": "xenia",
+    "event": "antifork.goal",
+    "file": "v14.antifork.goal.01.wav",
+    "ms": 2762,
+    "signature": "7365d61bcda0c7335815e434ecbab97d7d8a818fca115f1f447be3a83a4d61c9",
+    "sha256": "7e13c263c9792e424a09a70bd346336dccebe5eb7efbe3a43fbd7e9fc72275ee"
+  },
+  "v14.antifork.hint.01": {
+    "text": "Подумай, куда робот хочет поставить общую точку двух контуров.",
+    "speaker": "xenia",
+    "event": "antifork.hint",
+    "file": "v14.antifork.hint.01.wav",
+    "ms": 3600,
+    "signature": "cc8e897bdafdd5e29824406a09955003286c09bacb6ed656d16b1bf18e07726e",
+    "sha256": "273dbe41046e1e14d534b6fd371e02eadd96c2d4a36a96a3796f62398bb55d0a"
+  },
+  "v14.antifork.success.01": {
+    "text": "Ты вовремя помешал двойной атаке.",
+    "speaker": "xenia",
+    "event": "antifork.success",
+    "file": "v14.antifork.success.01.wav",
+    "ms": 2038,
+    "signature": "12364e419dfefeb9aab4a63b9909a18ced357fbb98615cd95fb7e23943853d3a",
+    "sha256": "4b8d7a9857d5e3288fcb81c220d89bcc8b352162606903ec50260aec742a49ab"
+  },
+  "v14.antifork.reverse.goal.01": {
+    "text": "Создай двойную угрозу сам.",
+    "speaker": "xenia",
+    "event": "antifork.reverse.goal",
+    "file": "v14.antifork.reverse.goal.01.wav",
+    "ms": 1812,
+    "signature": "ac856fe5156a58da7dc1cc48a2b75be0cff739d1e1e95a77ee3433756a5271e4",
+    "sha256": "06f5f987a7afc2bbc9c73b698498d52c3f16c702db1923abfafe582451a86f7b"
+  },
+  "v14.antifork.reverse.hint.01": {
+    "text": "Поищи два почти готовых контура.",
+    "speaker": "xenia",
+    "event": "antifork.reverse.hint",
+    "file": "v14.antifork.reverse.hint.01.wav",
+    "ms": 2075,
+    "signature": "4fbfff9a34c2feac67015202fea633d13ac8690821b73b1119661d70ab429677",
+    "sha256": "10bd36234a3d62f3561d014292440954b1f8e07dffc44c8bde5d772cb3a10a47"
+  },
+  "v14.antifork.reverse.success.01": {
+    "text": "Теперь у соперника сразу две заботы.",
+    "speaker": "xenia",
+    "event": "antifork.reverse.success",
+    "file": "v14.antifork.reverse.success.01.wav",
+    "ms": 2238,
+    "signature": "4206bf4549a2a6dfb4977e99b4d6c94871585e0595d09a2e77ae92dff4053107",
+    "sha256": "8d3d83c146b340cd8199071f906ee4cc0a55adfcc5fa8ca3b90685a956873101"
+  },
+  "v14.ladder.goal.01": {
+    "text": "Проведи погоню к своей опорной точке.",
+    "speaker": "xenia",
+    "event": "ladder.goal",
+    "file": "v14.ladder.goal.01.wav",
+    "ms": 2238,
+    "signature": "a9e79fc068ac04cb10c9c20ec984a1b3d9b7e567d9e4a4f422573415714e2927",
+    "sha256": "c2431178b36701e52854f33056d859751436779075e25e30f1a7c0d237607687"
+  },
+  "v14.ladder.hint.01": {
+    "text": "Перед следующим шагом посмотри, куда ведёт погоня.",
+    "speaker": "xenia",
+    "event": "ladder.hint",
+    "file": "v14.ladder.hint.01.wav",
+    "ms": 3050,
+    "signature": "b8b72d6a8bc2d35e53e772c1b573006e28aa9c595f597ba43adb04dc9111e8e6",
+    "sha256": "064931d1078bbdfb177058b1f29ba3214ca7d43c1e0742c72b5ace2cfa0842d3"
+  },
+  "v14.ladder.success.01": {
+    "text": "Опорная точка помогла закончить окружение.",
+    "speaker": "xenia",
+    "event": "ladder.success",
+    "file": "v14.ladder.success.01.wav",
+    "ms": 2662,
+    "signature": "c93549d6f76ff7baf37299357645f2248f3a9aa93fe082a7b889fb2a729100c2",
+    "sha256": "f1b208c05fb9f1e135a6910eeca9ab54a2da9fa86a1a4420309ed1c94e03905a"
+  },
+  "v14.ladder.reverse.goal.01": {
+    "text": "Уйди от погони.",
+    "speaker": "xenia",
+    "event": "ladder.reverse.goal",
+    "file": "v14.ladder.reverse.goal.01.wav",
+    "ms": 1212,
+    "signature": "d18a858e4757bf83d618b5506302a51535c3b7297046fbeb5ce1941b265c6423",
+    "sha256": "301e0413bd8012e130f7d702fc63b8fd31782ce3ac6726a27d999ffecca15c31"
+  },
+  "v14.ladder.reverse.hint.01": {
+    "text": "Где можно изменить направление?",
+    "speaker": "xenia",
+    "event": "ladder.reverse.hint",
+    "file": "v14.ladder.reverse.hint.01.wav",
+    "ms": 2075,
+    "signature": "0905eeb27da019e48b31ffaecffe47ee11d02a5d41606d8998649ca6f8b4ab77",
+    "sha256": "055e9086f68761cb302f3f037478bd6a4ccfd98e75baad6cef87171d4a552a2d"
+  },
+  "v14.ladder.reverse.success.01": {
+    "text": "Теперь у этой погони нет прежнего продолжения.",
+    "speaker": "xenia",
+    "event": "ladder.reverse.success",
+    "file": "v14.ladder.reverse.success.01.wav",
+    "ms": 2675,
+    "signature": "48080018ae08a34761530e535b935350f6553742d93c084df1e651b965b5eaae",
+    "sha256": "33b5786905b6d3ebe692b21d5a70ceedd02f6499ed83e3704a18cc3a84215eb9"
+  },
+  "v14.escape.goal.01": {
+    "text": "Найди выход из лесенки.",
+    "speaker": "xenia",
+    "event": "escape.goal",
+    "file": "v14.escape.goal.01.wav",
+    "ms": 1662,
+    "signature": "71259c71804da7e2a9d500b56c8390d51fbaedf28f895feca943781958c79c08",
+    "sha256": "937593dd82e6b73c9508d9b0cb7b51b2183d6bfd7771ce083da45114071eadbb"
+  },
+  "v14.escape.hint.01": {
+    "text": "Какая из твоих точек может прийти на помощь?",
+    "speaker": "xenia",
+    "event": "escape.hint",
+    "file": "v14.escape.hint.01.wav",
+    "ms": 2712,
+    "signature": "af768158092e7e99565bc4b79c636c6b1cbba825ad1be279f82e56129b325dae",
+    "sha256": "1ae2a5e86c00d751a74721168eed7d94adf5b6c1b0522530cadeaaf5050a0629"
+  },
+  "v14.escape.success.01": {
+    "text": "Погоня прервалась, группа цела.",
+    "speaker": "xenia",
+    "event": "escape.success",
+    "file": "v14.escape.success.01.wav",
+    "ms": 2075,
+    "signature": "50f92d573e6234077266b944df109d39dd9b0c0284b5ff354bb6577922b89ff8",
+    "sha256": "ce296280feaee11b86cc7a12733fd3069136ec5e4a89826cd1fb6bc3859385b6"
+  },
+  "v14.escape.reverse.goal.01": {
+    "text": "Продолжи погоню за группой.",
+    "speaker": "xenia",
+    "event": "escape.reverse.goal",
+    "file": "v14.escape.reverse.goal.01.wav",
+    "ms": 1812,
+    "signature": "e628b6276cf86d066879dd625b2b305f9a9caaf189d4652d49316c6ec5f18f9f",
+    "sha256": "2abfd99095b73141f8f8b8fb9ba543889da9c4be8698d31d73b2124a302671dd"
+  },
+  "v14.escape.reverse.hint.01": {
+    "text": "Оставь сопернику только один безопасный выход.",
+    "speaker": "xenia",
+    "event": "escape.reverse.hint",
+    "file": "v14.escape.reverse.hint.01.wav",
+    "ms": 2775,
+    "signature": "f9eebad6318e5842069d1d1bd9bc8143a4fca69ced532eaa26d85bfd94b98fd0",
+    "sha256": "32c6a0035d654e420c15d5bac196a803308e3509e1d9561b948070583f52a3d9"
+  },
+  "v14.escape.reverse.success.01": {
+    "text": "Погоня привела к захвату.",
+    "speaker": "xenia",
+    "event": "escape.reverse.success",
+    "file": "v14.escape.reverse.success.01.wav",
+    "ms": 1638,
+    "signature": "e96f761dc9a7b4239f6232e195a72bbaf0f224bb0ebcc90e7214e8507d65fb47",
+    "sha256": "8f089762422a3ee0ae0ff5aed7e5ec6d915130f9fb15f5eb719eabb5f9cc4883"
+  },
+  "v14.counter.goal.01": {
+    "text": "Ответь на угрозу своей атакой.",
+    "speaker": "xenia",
+    "event": "counter.goal",
+    "file": "v14.counter.goal.01.wav",
+    "ms": 1912,
+    "signature": "7938e3aa3b5584ace130d14f6b21ed8cb99ca25aba869c113abdf423d9d421fe",
+    "sha256": "6a44dd7c37913dbe4bfd366d0b680f33e65e97e850044dd48970b7afe6d3ceab"
+  },
+  "v14.counter.hint.01": {
+    "text": "Можно ли одним ходом изменить планы робота?",
+    "speaker": "xenia",
+    "event": "counter.hint",
+    "file": "v14.counter.hint.01.wav",
+    "ms": 2675,
+    "signature": "330ab7dfe1e23af5b2a6c6a34a5f1889f00382b4688daae2b983595122c1cdcb",
+    "sha256": "29c6cba39b3ac44e3cb52ee1fdcd9647bbce3cf923290e2c17dfe1d028c1b07e"
+  },
+  "v14.counter.success.01": {
+    "text": "Встречная атака сработала.",
+    "speaker": "xenia",
+    "event": "counter.success",
+    "file": "v14.counter.success.01.wav",
+    "ms": 1712,
+    "signature": "bb6b0ba281e80057058aa6ac8f3881ad9a5d6c81635c9defb0a4ce409d39571b",
+    "sha256": "196bbe70b7535438dd8eeb992d9999dd11ff4379a1aeb3acce8419617e778a7c"
+  },
+  "v14.counter.reverse.goal.01": {
+    "text": "Не дай встречной атаке сорвать твой план.",
+    "speaker": "xenia",
+    "event": "counter.reverse.goal",
+    "file": "v14.counter.reverse.goal.01.wav",
+    "ms": 2288,
+    "signature": "57cb995fbc5f19ff07ea462dc5b28b13bc522a10f0b57d684f291f95464ac224",
+    "sha256": "776f5c2259b97142306c3ff84d09c927ad0c734f740e890b10bfce6f166a547b"
+  },
+  "v14.counter.reverse.hint.01": {
+    "text": "Как лишить робота встречного захвата?",
+    "speaker": "xenia",
+    "event": "counter.reverse.hint",
+    "file": "v14.counter.reverse.hint.01.wav",
+    "ms": 2400,
+    "signature": "88017533fa4af6df0c6d34f30169da768c700f9e416a8901aa67cb96f0b49ff2",
+    "sha256": "3fd6e155fb9bd1fec7f1fbe0fa7153435906dcf64137950e8aaa7fd7d554386b"
+  },
+  "v14.counter.reverse.success.01": {
+    "text": "Ты учёл ответ соперника.",
+    "speaker": "xenia",
+    "event": "counter.reverse.success",
+    "file": "v14.counter.reverse.success.01.wav",
+    "ms": 1662,
+    "signature": "b77619f31df955104fd5948d02d3844298713c78bc7c717b8c6e37e901302c6f",
+    "sha256": "0241c74585b10937f494f8bfe6780e42c8f0477beec7c941ff7b40aadc2d0846"
+  },
+  "v14.sacrifice.goal.01": {
+    "text": "Попробуй отдать меньше, чем получишь.",
+    "speaker": "xenia",
+    "event": "sacrifice.goal",
+    "file": "v14.sacrifice.goal.01.wav",
+    "ms": 2288,
+    "signature": "56ac333130290c0baf0be2cd280f3a5cebeb69f52221ff964515f10ac2b5b0f0",
+    "sha256": "95dc877d2776a3cb289c62ef2cdb0df60bbf0e458f3b955f6d4ba42dd2bd57c6"
+  },
+  "v14.sacrifice.hint.01": {
+    "text": "Посчитай очки после ответа робота.",
+    "speaker": "xenia",
+    "event": "sacrifice.hint",
+    "file": "v14.sacrifice.hint.01.wav",
+    "ms": 2112,
+    "signature": "387c1c0cf4f1716fd001ec54592802cfe165f55f8fbd2745bcaad973bed20e32",
+    "sha256": "e092d781b6c36e4e0ab05c387e9dbd4f71ffb58fe3dce8697bd859c9e8d5d5cf"
+  },
+  "v14.sacrifice.success.01": {
+    "text": "Ты отдал меньше, чем получил!",
+    "speaker": "xenia",
+    "event": "sacrifice.success",
+    "file": "v14.sacrifice.success.01.wav",
+    "ms": 1975,
+    "signature": "5e8a60ba7aa2ff103316870513ec5304fc565e885e70099060d9ddb357a2d9a6",
+    "sha256": "298881e31e8ec7802e218e646ca402b67c61d3495d7d4b603a92897736d57a28"
+  },
+  "v14.sacrifice.reverse.goal.01": {
+    "text": "Реши, стоит ли брать приманку.",
+    "speaker": "xenia",
+    "event": "sacrifice.reverse.goal",
+    "file": "v14.sacrifice.reverse.goal.01.wav",
+    "ms": 2150,
+    "signature": "e0d46aa474df5a942b723e95f6b41050c8952505265fc8f55ca198a6101c4cbf",
+    "sha256": "17be91d5a136dd1c61029c9c1896a1a422fbf04beff0a8bf09eabd595fe018a5"
+  },
+  "v14.sacrifice.reverse.hint.01": {
+    "text": "Что потеряешь после захвата?",
+    "speaker": "xenia",
+    "event": "sacrifice.reverse.hint",
+    "file": "v14.sacrifice.reverse.hint.01.wav",
+    "ms": 1912,
+    "signature": "62104733017492505becd0bd5854ba133beadf71cd56401ba3724075bcb1b9a9",
+    "sha256": "38b0d5d22ccff6017beb5d5f80f4a79e15f90faeeb79ce69347937db55cc6028"
+  },
+  "v14.sacrifice.reverse.success.01": {
+    "text": "Ловушка не сработала.",
+    "speaker": "xenia",
+    "event": "sacrifice.reverse.success",
+    "file": "v14.sacrifice.reverse.success.01.wav",
+    "ms": 1500,
+    "signature": "bbe48b79b48ff01ec9dd6552a961d8d5f715e8c174caf3c785850f63b2a38d06",
+    "sha256": "36094a89841e80c8bfa41f7b6b05c887f92f76adf6d87b9a517eec873edcb1d8"
+  },
+  "v14.trade.goal.01": {
+    "text": "Выбери выгодный размен.",
+    "speaker": "xenia",
+    "event": "trade.goal",
+    "file": "v14.trade.goal.01.wav",
+    "ms": 1575,
+    "signature": "cf33be92ce36c7930a10e569984316ec40d988d4eb57a5a736d7be6392a0dcb4",
+    "sha256": "19c35a6ef773fadf8f286011a340a81b18962ac753d08edfdf672ac2d3832aa1"
+  },
+  "v14.trade.hint.01": {
+    "text": "Сравни, сколько точек получит каждая сторона.",
+    "speaker": "xenia",
+    "event": "trade.hint",
+    "file": "v14.trade.hint.01.wav",
+    "ms": 2725,
+    "signature": "f85d4f01d788c4fc6fcb407ab76f5509fc520957f1b889ac63034cb8ccf25271",
+    "sha256": "a1d5a3c32fa8247ed5e8b9d6ca19261b30c13b0bc5febe480580e2be3a469c45"
+  },
+  "v14.trade.success.01": {
+    "text": "Ты выбрал выгодное продолжение.",
+    "speaker": "xenia",
+    "event": "trade.success",
+    "file": "v14.trade.success.01.wav",
+    "ms": 1975,
+    "signature": "6ec1ed7a39f4e23babfaa6d6489bb8e12cd6ad93f835ea58144e7d64f7a76e1c",
+    "sha256": "ac23ae37dc20334b2ec648a6591204d93414c84180f52f7155b24af26ea3192c"
+  },
+  "v14.trade.reverse.goal.01": {
+    "text": "Как потерять меньше очков при обмене?",
+    "speaker": "xenia",
+    "event": "trade.reverse.goal",
+    "file": "v14.trade.reverse.goal.01.wav",
+    "ms": 2250,
+    "signature": "dd269560e8f53cf0f6eeb0d1b98dcff5275033008fcdda3068ea06309165991b",
+    "sha256": "78e3374092bfa2a41bd9c0af920c82a6b07d8d4f88ee13a81a5e4829acf1352d"
+  },
+  "v14.trade.reverse.hint.01": {
+    "text": "Какие точки ты можешь спасти?",
+    "speaker": "xenia",
+    "event": "trade.reverse.hint",
+    "file": "v14.trade.reverse.hint.01.wav",
+    "ms": 2012,
+    "signature": "a9544a8be78b56fcf084673123bdb4158d93893ebe1a1b2ba0f59e766e9a8a0c",
+    "sha256": "e64ab797110faf64b226997e7830a794593f171d0dd2873b56fc4d4edf8e166d"
+  },
+  "v14.trade.reverse.success.01": {
+    "text": "Ты нашёл способ потерять меньше.",
+    "speaker": "xenia",
+    "event": "trade.reverse.success",
+    "file": "v14.trade.reverse.success.01.wav",
+    "ms": 1962,
+    "signature": "a8cfede3da9cb8a98d45dfd9bb1d2cd4683fbb6e7ceb89ddc56610053f5a69d0",
+    "sha256": "754f4f29cd8e52797d42f867d25f3dadc3a945fbfaaba16fcc16a64fbabab2b1"
+  },
+  "v14.recapture.goal.01": {
+    "text": "Окружи контур соперника снаружи.",
+    "speaker": "xenia",
+    "event": "recapture.goal",
+    "file": "v14.recapture.goal.01.wav",
+    "ms": 2162,
+    "signature": "49e1d5f6187d808715624c3b06541cfd7331e5764eadf4fbeb476196ebe5cbf1",
+    "sha256": "94fd2efb6435d10acdcfa000ee3c4d742fd299ecf5954db453d242d8116d9557"
+  },
+  "v14.recapture.hint.01": {
+    "text": "Посмотри за границу закрашенной области.",
+    "speaker": "xenia",
+    "event": "recapture.hint",
+    "file": "v14.recapture.hint.01.wav",
+    "ms": 2475,
+    "signature": "6a591a72308ad144d1b19b5b367f3e9e3eb12ba9a883a4cd328f11402ea2eb66",
+    "sha256": "99c4744cb66b7148acf52bfb66960a7554f4ed2d42aa8b61dfcbfd1a1c11f1e9"
+  },
+  "v14.recapture.success.01": {
+    "text": "Теперь внешний контур твой.",
+    "speaker": "xenia",
+    "event": "recapture.success",
+    "file": "v14.recapture.success.01.wav",
+    "ms": 1738,
+    "signature": "a198a2465974e71c29435892e94895a28d59c4bf4b5ed37a96f57d5d02b27427",
+    "sha256": "0d51c9c52fb0861c1aaff70c29abd75cff63e418f9f6a2e23ef80fab768be201"
+  },
+  "v14.recapture.reverse.goal.01": {
+    "text": "Не дай окружить свой контур.",
+    "speaker": "xenia",
+    "event": "recapture.reverse.goal",
+    "file": "v14.recapture.reverse.goal.01.wav",
+    "ms": 1750,
+    "signature": "d3f27154683af9c4cbba6948a29bf5984cba0246d99c3fc941c3b5b2bef7dc1f",
+    "sha256": "302c817e37e855e578d0627e78806e7a004fde24e255fe4a195a09fae5c5b90d"
+  },
+  "v14.recapture.reverse.hint.01": {
+    "text": "Где робот может закончить внешнюю цепочку?",
+    "speaker": "xenia",
+    "event": "recapture.reverse.hint",
+    "file": "v14.recapture.reverse.hint.01.wav",
+    "ms": 2762,
+    "signature": "d78430a5cc47bdb925518ee8cef995d8625250823d99629594d4e79331657643",
+    "sha256": "c6b49e765d25567e9736f09ddbe5c2c981a5d322bb51da95d3f78e63129251ef"
+  },
+  "v14.recapture.reverse.success.01": {
+    "text": "Внешнее кольцо не замкнулось.",
+    "speaker": "xenia",
+    "event": "recapture.reverse.success",
+    "file": "v14.recapture.reverse.success.01.wav",
+    "ms": 1938,
+    "signature": "333f396f487d64489721a4792b5488516d99680c55ebbc5c0639219660a086e2",
+    "sha256": "3dd408e1dfed239c4fe063678a8fff37b4651ac2a443af864aad6bde3a138442"
+  },
+  "v14.fronts.goal.01": {
+    "text": "Проверь оба участка поля.",
+    "speaker": "xenia",
+    "event": "fronts.goal",
+    "file": "v14.fronts.goal.01.wav",
+    "ms": 1725,
+    "signature": "4d75c64ba98c33bc9d2f0e6e0bc534a2d913f893c41ece7c0043f196a190f7a4",
+    "sha256": "e8a2e59099379c19f634a124cdacd279e8e5e8941ff31bd5bc0b510e8e9049a2"
+  },
+  "v14.fronts.hint.01": {
+    "text": "Сравни две группы на разных краях поля.",
+    "speaker": "xenia",
+    "event": "fronts.hint",
+    "file": "v14.fronts.hint.01.wav",
+    "ms": 2388,
+    "signature": "946bec9f803b8abecef426135bf76e7a10053df8125dab14f14a2b360606361d",
+    "sha256": "1f28c384b90261934acf27e3ff406fb13a7202ac2608c3b14a6938287ee41126"
+  },
+  "v14.fronts.success.01": {
+    "text": "Ты выбрал более выгодный участок.",
+    "speaker": "xenia",
+    "event": "fronts.success",
+    "file": "v14.fronts.success.01.wav",
+    "ms": 2075,
+    "signature": "c08fef39870f2aad5fb694a821695ef7a22669debc36383090fc7608e6f4ab82",
+    "sha256": "99620f859e577d806f42581a8ecc1138fbe2c2479f8e03f535f8518d46e2e172"
+  },
+  "v14.fronts.reverse.goal.01": {
+    "text": "Найди более опасную из двух угроз.",
+    "speaker": "xenia",
+    "event": "fronts.reverse.goal",
+    "file": "v14.fronts.reverse.goal.01.wav",
+    "ms": 2225,
+    "signature": "9ea104b30e4e1837a7ed9c13fd12353432976f91350e6d6ec8e4df1c1a0b076f",
+    "sha256": "4f01533471dcdd65cee8b5abc10abfe70621c4585322b046c2b07dfb368acb16"
+  },
+  "v14.fronts.reverse.hint.01": {
+    "text": "Проверь, сколько точек можно потерять в каждом месте.",
+    "speaker": "xenia",
+    "event": "fronts.reverse.hint",
+    "file": "v14.fronts.reverse.hint.01.wav",
+    "ms": 2888,
+    "signature": "f0c469cad0a17e33f28b1155d7a69271ce780fd09dadd14867d3bdb446373e16",
+    "sha256": "06bc4fea58c964f4413459f3939d06d879fde3f46f52e73f402b7fc5314e3740"
+  },
+  "v14.fronts.reverse.success.01": {
+    "text": "Самая опасная угроза устранена.",
+    "speaker": "xenia",
+    "event": "fronts.reverse.success",
+    "file": "v14.fronts.reverse.success.01.wav",
+    "ms": 2088,
+    "signature": "dc40258f4ccf236abfc5a947c3a64e2925c19e7de9c534db4bb9211383747f57",
+    "sha256": "7ed095db135356369f7fbfa5f9a53360634f085484535078fadf7b0cb6bacd22"
+  },
+  "v14.trap.goal.01": {
+    "text": "Подготовь ловушку в несколько ходов.",
+    "speaker": "xenia",
+    "event": "trap.goal",
+    "file": "v14.trap.goal.01.wav",
+    "ms": 2125,
+    "signature": "ad88c96f13a069acab9074cb57176f4e56a59aae432fd6ad97823ba35a000639",
+    "sha256": "845551dfceaf6a8d62e93ff40b5b3c1698e3dbbf37e7548cd3ecfe2afea0528c"
+  },
+  "v14.trap.hint.01": {
+    "text": "Какой ответ робота даст тебе шанс на захват?",
+    "speaker": "xenia",
+    "event": "trap.hint",
+    "file": "v14.trap.hint.01.wav",
+    "ms": 2775,
+    "signature": "3834a8e56c617ecaad8fbeacfbf3423cbf5fdde5cc2192fee53563ce2318e849",
+    "sha256": "2a5d71d0172e35b4b27544f977591e56eb8c22ec8d259a18fadb0becf6a959eb"
+  },
+  "v14.trap.success.01": {
+    "text": "Ловушка сработала!",
+    "speaker": "xenia",
+    "event": "trap.success",
+    "file": "v14.trap.success.01.wav",
+    "ms": 1412,
+    "signature": "54e05e2eb76b6388d6047969939312bd2a69b8f516f8dc4eace7d442b29b8d0e",
+    "sha256": "f98a1c0178af2fb61b0488a5d227d073ee23addc8cf92753a95d9aa7c59609cc"
+  },
+  "v14.trap.reverse.goal.01": {
+    "text": "Распознай ловушку робота.",
+    "speaker": "xenia",
+    "event": "trap.reverse.goal",
+    "file": "v14.trap.reverse.goal.01.wav",
+    "ms": 1662,
+    "signature": "a94fd2d0b46fed01a1847918ac68d58e6fd5444013a88002b663ea668057d6dd",
+    "sha256": "f972e85906757e213ae185180794466d8d5e8863ae36ba0880b572f31d2e0032"
+  },
+  "v14.trap.reverse.hint.01": {
+    "text": "Представь, куда робот пойдёт после твоего ответа.",
+    "speaker": "xenia",
+    "event": "trap.reverse.hint",
+    "file": "v14.trap.reverse.hint.01.wav",
+    "ms": 2825,
+    "signature": "a9dfc52aef443708b9eab2debc70ee1bf876a965237c94db71673a1fe1017320",
+    "sha256": "764327555c43a0b29b45688f453ca6e9124b77c626d4030a2f421781bd83a0bf"
+  },
+  "v14.trap.reverse.success.01": {
+    "text": "Ты обошёл ловушку.",
+    "speaker": "xenia",
+    "event": "trap.reverse.success",
+    "file": "v14.trap.reverse.success.01.wav",
+    "ms": 1412,
+    "signature": "b9d3b091302c18a8f163a0155db2ae416922bc5aef59b9cab011ed1a0870dccc",
+    "sha256": "40531765c7dfe9715deb5d2a37131c3562d4b1792b7c284ec3d057e74579a9d7"
+  },
+  "v14.result.01": {
+    "text": "Партия завершена. Посмотрим на счёт?",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.01.wav",
+    "ms": 2875,
+    "signature": "78b5dc0f7f9e282f5b98301c0fb92f273e3fbab9ebe0f84d8ff2bdbf73a27ff3",
+    "sha256": "745b42201d8ea208d4a027e31ab8860c604fa44c8840d573c59028aeeee0c157"
+  },
+  "v14.result.02": {
+    "text": "Игра закончена. Хочешь сыграть ещё?",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.02.wav",
+    "ms": 2850,
+    "signature": "c5de17b8e1ec98cb2194f8fd3b7ed4102eaffa044c29546d9fcccb7ca68301b7",
+    "sha256": "5424aa9417739c2b6da7b6f6f1c059accba8c9b27a83f1ad1ecffb2b6d1a2e1f"
+  },
+  "v14.result.03": {
+    "text": "Вот и конец партии. Спасибо за игру!",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.03.wav",
+    "ms": 2962,
+    "signature": "e4171cdf2889d97e5e30199848324eb95a061b1663aba20c6e52029630378a2e",
+    "sha256": "2da101f1fab0454a2035b4bdaf713163138eee42cfcb76dbdd6d1e5afd37c754"
+  },
+  "v14.result.04": {
+    "text": "Мы закончили. Разберём интересные ходы?",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.04.wav",
+    "ms": 3112,
+    "signature": "98da3061de22667209e005a2333df784abeb334d6d4934956313e6bbd05b1ee3",
+    "sha256": "2e5f969e9f7c84d79807fb5ce4c31f6634b8f2e4e00b4555f38422d248f9b806"
+  },
+  "v14.result.05": {
+    "text": "Партия позади. Загляни в разбор.",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.05.wav",
+    "ms": 2762,
+    "signature": "962d7e7a3bba685d72f3f65111f9c759477b1f7c97c4949d555635d622bdc742",
+    "sha256": "31b8769089c27b9cf35c0d675e0c93461bd5f4c930830eba2b5f82086b9fcdaf"
+  },
+  "v14.result.06": {
+    "text": "Игра завершена. Можно посмотреть повтор.",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.06.wav",
+    "ms": 3225,
+    "signature": "e6af88fbefe5a03c9bb9d036328eda9da8dc37bdfd2e54d092c8c6f2757fb8bb",
+    "sha256": "8899901dc15f52506a0c4ac8bd9043b18d74a8c69005da99bc2d6750035f628c"
+  },
+  "v14.result.07": {
+    "text": "Подведём итог. Сравни очки.",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.07.wav",
+    "ms": 2450,
+    "signature": "9f55eb3327642afeab492ce6ca8708db7af41ef84f2655a76a83eb6eec42df41",
+    "sha256": "98561961772b2b9f08fc7673061cfba2928e19f258feb6b7944b465db94fa750"
+  },
+  "v14.result.08": {
+    "text": "Счёт на экране. Сыграем ещё раз?",
+    "speaker": "aidar",
+    "event": "result",
+    "file": "v14.result.08.wav",
+    "ms": 2800,
+    "signature": "df140cb552c4af1cfaefa6d1162dd503a4322b6e37e53733f2956b9c18092a8d",
+    "sha256": "09f0d8f631ac5cef2448f3d443914f6089af2b78749797354bf6bdf40db4bfc2"
+  },
+  "coach.capture": {
+    "text": "Давай поищем последний узел для захвата.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.capture.wav",
+    "ms": 2388,
+    "signature": "e54434fd34d8edc5e24571e6a99fb54223c6f1da3b857adca29b7006844d112e",
+    "sha256": "d868347977933478b2fbb0066d6d8bfc0e7e6b2c86987eb577fced4105974216"
+  },
+  "coach.save": {
+    "text": "Потренируемся спасать точки от окружения.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.save.wav",
+    "ms": 2488,
+    "signature": "b71739f84cb98b7be4aadc9b72c14e6dc2340e9de8fbc8f6b88e4c878130d0d1",
+    "sha256": "47fd9b57c54fae17d0f9b4a724498fcda652819ae6af029c262c1da45f0ffc59"
+  },
+  "coach.fork": {
+    "text": "Посмотрим, как устроена вилка.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.fork.wav",
+    "ms": 2050,
+    "signature": "b07134e48343276032e96cb16696d1c200c7c9536aa1518cc1f63ae8f6bcb7e8",
+    "sha256": "78b4335eeb16faeb5b3957e336d5469519e5832d59be34157e250801a7b2c320"
+  },
+  "coach.antifork": {
+    "text": "Научимся замечать двойную угрозу заранее.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.antifork.wav",
+    "ms": 2612,
+    "signature": "db2dabe559e75ef1799eb6026f4eab1f698ee538bdd0b519c2ab34b243a7205a",
+    "sha256": "c21ee6cafe05ec397d61a3d51f3781b7eb00053f9c724504c5b08a2e4a3ab2d3"
+  },
+  "coach.bridge": {
+    "text": "Проверим, где можно соединить две группы.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.bridge.wav",
+    "ms": 2538,
+    "signature": "63fdf7f4aaa876eee714812aa4c44bef9282bbbc6bb133d5459daf1ec7227e70",
+    "sha256": "9a32c774386af46d282a135ca361a9b29a4d9d2b27fe0fdd788ced91d50c1f3f"
+  },
+  "coach.ladder": {
+    "text": "Разберём погоню по ступенькам.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.ladder.wav",
+    "ms": 1812,
+    "signature": "f65c2f72687d6b8c2a4a9b379142ecf1e33d26359e0b16fb47ebf433ab158bf2",
+    "sha256": "3789454952ac73dbf3984ada407581ff4df302a12fbcb07cba0c9e7dd6099ed3"
+  },
+  "coach.escape": {
+    "text": "Поищем выход из лесенки.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.escape.wav",
+    "ms": 1812,
+    "signature": "dfffa69f197231fba6a394664ba9268a75c440b5ff219e19d868588cc6bb9361",
+    "sha256": "78e2f7d9970a2d7f32ddd3b02c4de937272206130582f6c553af81d28afbc392"
+  },
+  "coach.counter": {
+    "text": "Проверим, когда помогает встречная атака.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.counter.wav",
+    "ms": 2525,
+    "signature": "ce47251b883c1fa3240816a8b0e236823ca8e386e6682284d870290697d70960",
+    "sha256": "62f4bfafc8de4bb479a6cc962786b0c12ee921e623a5e9cdfc8113057a88340a"
+  },
+  "coach.sacrifice": {
+    "text": "Выясним, зачем иногда отдают точку.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.sacrifice.wav",
+    "ms": 2538,
+    "signature": "289d72f14904f5f651433fe2b980d1fab38eb6d64e28dbb34b411a1b6f812715",
+    "sha256": "77caf212b47b7afdd86d2285f74598041caa58e74a77bf5167a3788d5c1d1907"
+  },
+  "coach.trade": {
+    "text": "При размене важно учесть ответ соперника.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.trade.wav",
+    "ms": 2400,
+    "signature": "feec0786926d669fd7088aff97a02ffdd347fe871ffe21b296cbed377b9c76ab",
+    "sha256": "04873d486806fbd88663dbbc67dd2a21c322d26e8faeed6b6eb5ea9be23d8ba6"
+  },
+  "coach.recapture": {
+    "text": "Посмотрим, как окружить чужой контур.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.recapture.wav",
+    "ms": 2238,
+    "signature": "9cdc73a83980cbdd5cd3eaf37b0119eccfffa8f27c1c41d89b0981ea648a83af",
+    "sha256": "d78a909626e338f6c729b27a89ab9efacb6fd4c4cbad0e87bc9f645a1ebf5320"
+  },
+  "coach.fronts": {
+    "text": "Сравним угрозы в разных частях поля.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.fronts.wav",
+    "ms": 2362,
+    "signature": "992b9b54f07bdf404e50ba0a47433ad6e4ce43575f6af14d8f96dd4ff64ed19b",
+    "sha256": "e53aad357ad5ba27591355258a16e9aaf92320e4edf1f15d21ef8f781f2b2a79"
+  },
+  "coach.trap": {
+    "text": "Давай разберём ловушку по шагам.",
+    "speaker": "xenia",
+    "event": "coach",
+    "file": "coach.trap.wav",
+    "ms": 1988,
+    "signature": "1232806677f82e40038e908b6ea16f4e7854570e96da3676247256925f28356f",
+    "sha256": "53a4081e38ea108060868d41b482012dbab004de6d7aee6982f9ee1975047808"
+  },
+  "compare": {
+    "text": "Сравни оба варианта. Сколько очков останется после ответа соперника?",
+    "speaker": "xenia",
+    "event": "compare",
+    "file": "compare.wav",
+    "ms": 4425,
+    "signature": "9268b20247f0296d3ca444726ea8a2333ca411cb091de76a2a22b59583683b04",
+    "sha256": "a883473a2180950a9136928a0224885bb7c47c8d124f4fc31fcfbf3bb1014f18"
+  }
+}

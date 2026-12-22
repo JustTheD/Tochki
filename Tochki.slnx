@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Game/">
+    <Project Path="Game/Tochki.csproj" />
+  </Folder>
+  <Project Path="Checks/Checks.csproj" />
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+  <Project Path="tools/Ladder/Ladder.csproj" />
+</Solution>
+

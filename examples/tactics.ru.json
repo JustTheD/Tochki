@@ -1,0 +1,1167 @@
+{
+  "locale": "ru-RU",
+  "lines": [
+    {
+      "id": "v14.threat.single.01",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Внимание! Следующим ходом я могу захватить твою точку."
+    },
+    {
+      "id": "v14.threat.single.02",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Я почти окружил одну твою точку."
+    },
+    {
+      "id": "v14.threat.single.03",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Мне остался один ход до захвата. Помешаешь мне?"
+    },
+    {
+      "id": "v14.threat.single.04",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Посмотри, какую точку я могу поймать."
+    },
+    {
+      "id": "v14.threat.single.05",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Я вижу захват. А ты его замечаешь?"
+    },
+    {
+      "id": "v14.threat.single.06",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Осторожно! Одна твоя точка в опасности."
+    },
+    {
+      "id": "v14.threat.single.07",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "В моём контуре остался просвет. Найдёшь его?"
+    },
+    {
+      "id": "v14.threat.single.08",
+      "speaker": "robot",
+      "event": "threat.single",
+      "condition": "Новая прямая угроза одной точке, есть защита",
+      "text": "Сейчас ты ещё можешь спасти свою точку."
+    },
+    {
+      "id": "v14.threat.group.01",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Осторожно! Я могу окружить сразу несколько точек."
+    },
+    {
+      "id": "v14.threat.group.02",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Целая группа в опасности. Найдёшь выход?"
+    },
+    {
+      "id": "v14.threat.group.03",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Посмотри, какие точки я почти окружил."
+    },
+    {
+      "id": "v14.threat.group.04",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "У меня есть ход, чтобы поймать целую группу."
+    },
+    {
+      "id": "v14.threat.group.05",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Проверь, где я могу замкнуть кольцо вокруг твоих точек."
+    },
+    {
+      "id": "v14.threat.group.06",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Есть шанс спасти сразу несколько точек!"
+    },
+    {
+      "id": "v14.threat.group.07",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Твои точки ещё могут выбраться. Где им помочь?"
+    },
+    {
+      "id": "v14.threat.group.08",
+      "speaker": "robot",
+      "event": "threat.group",
+      "condition": "Новым ходом создана устранимая угроза группе",
+      "text": "Я подобрался к целой группе. Сейчас твой ход."
+    },
+    {
+      "id": "v14.escaped.01",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "А я уже собирался замкнуть контур!"
+    },
+    {
+      "id": "v14.escaped.02",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Ловко! Теперь я туда не проберусь."
+    },
+    {
+      "id": "v14.escaped.03",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Ты заметил мой план!"
+    },
+    {
+      "id": "v14.escaped.04",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Мне придётся искать другой путь."
+    },
+    {
+      "id": "v14.escaped.05",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Хорошая защита!"
+    },
+    {
+      "id": "v14.escaped.06",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Я почти поймал тебя. Почти!"
+    },
+    {
+      "id": "v14.escaped.07",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "Эх, захват сорвался!"
+    },
+    {
+      "id": "v14.escaped.08",
+      "speaker": "robot",
+      "event": "escaped",
+      "condition": "Игрок снял прямую угрозу, группа цела",
+      "text": "У меня был шанс, но ты вовремя помешал."
+    },
+    {
+      "id": "v14.lost.one.01",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Одну мою точку ты поймал!"
+    },
+    {
+      "id": "v14.lost.one.02",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Хороший ход! Очко тебе."
+    },
+    {
+      "id": "v14.lost.one.03",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Ну вот, моя точка в окружении."
+    },
+    {
+      "id": "v14.lost.one.04",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Точно в цель!"
+    },
+    {
+      "id": "v14.lost.one.05",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Ты замкнул контур. Ловко!"
+    },
+    {
+      "id": "v14.lost.one.06",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Есть захват! Теперь мне надо быть внимательнее."
+    },
+    {
+      "id": "v14.lost.one.07",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Теперь у тебя на одно очко больше."
+    },
+    {
+      "id": "v14.lost.one.08",
+      "speaker": "robot",
+      "event": "lost.one",
+      "condition": "Игрок захватил одну точку робота",
+      "text": "Вот это ход! Моя точка внутри."
+    },
+    {
+      "id": "v14.lost.many.01",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Ты окружил несколько моих точек!"
+    },
+    {
+      "id": "v14.lost.many.02",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Целая группа в окружении!"
+    },
+    {
+      "id": "v14.lost.many.03",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Вот это улов!"
+    },
+    {
+      "id": "v14.lost.many.04",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Ты поймал сразу несколько точек за один ход."
+    },
+    {
+      "id": "v14.lost.many.05",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Мне стоило присмотреться к этой группе."
+    },
+    {
+      "id": "v14.lost.many.06",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Один ход, а сколько точек внутри!"
+    },
+    {
+      "id": "v14.lost.many.07",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Как много точек ты сумел поймать!"
+    },
+    {
+      "id": "v14.lost.many.08",
+      "speaker": "robot",
+      "event": "lost.many",
+      "condition": "Игрок взял несколько точек одним ходом",
+      "text": "Отлично сыграно! Несколько очков за раз."
+    },
+    {
+      "id": "v14.fork.against.01",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Какую же точку мне спасать?"
+    },
+    {
+      "id": "v14.fork.against.02",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Ой, две угрозы сразу!"
+    },
+    {
+      "id": "v14.fork.against.03",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Хитро! Я не успеваю закрыть оба места."
+    },
+    {
+      "id": "v14.fork.against.04",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Одним ходом мне от всего не защититься."
+    },
+    {
+      "id": "v14.fork.against.05",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Похоже, я попался на вилку!"
+    },
+    {
+      "id": "v14.fork.against.06",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Ты оставил мне трудный выбор."
+    },
+    {
+      "id": "v14.fork.against.07",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Мне придётся выбирать, где защищаться."
+    },
+    {
+      "id": "v14.fork.against.08",
+      "speaker": "robot",
+      "event": "fork.against",
+      "condition": "Игрок доказанно создал неотразимую вилку",
+      "text": "Сразу две опасности! Я успею ответить только один раз."
+    },
+    {
+      "id": "v14.retry.01",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Попробуем ещё раз?"
+    },
+    {
+      "id": "v14.retry.02",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Давай вернёмся в начало позиции."
+    },
+    {
+      "id": "v14.retry.03",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Что изменится, если пойти иначе?"
+    },
+    {
+      "id": "v14.retry.04",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Можно попробовать другой путь."
+    },
+    {
+      "id": "v14.retry.05",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Есть ещё один вариант. Поищем?"
+    },
+    {
+      "id": "v14.retry.06",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Не спеши. Посмотри на соседние точки."
+    },
+    {
+      "id": "v14.retry.07",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Сравним этот ход с другим?"
+    },
+    {
+      "id": "v14.retry.08",
+      "speaker": "sonya",
+      "event": "retry",
+      "condition": "После неудачной попытки, разрешён повтор",
+      "text": "Попробуй снова. Времени достаточно."
+    },
+    {
+      "id": "v14.success.01",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Здорово! Задача решена!"
+    },
+    {
+      "id": "v14.success.02",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Получилось!"
+    },
+    {
+      "id": "v14.success.03",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Точно! Этот ход сработал."
+    },
+    {
+      "id": "v14.success.04",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Есть решение!"
+    },
+    {
+      "id": "v14.success.05",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Отлично! Цель достигнута."
+    },
+    {
+      "id": "v14.success.06",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Сработало! Хочешь ещё одну позицию?"
+    },
+    {
+      "id": "v14.success.07",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Верно! Можно двигаться дальше."
+    },
+    {
+      "id": "v14.success.08",
+      "speaker": "sonya",
+      "event": "success",
+      "condition": "Самостоятельное успешное выполнение",
+      "text": "Прекрасный ход!"
+    },
+    {
+      "id": "v14.review.01",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Давай посмотрим, как всё получилось."
+    },
+    {
+      "id": "v14.review.02",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Проследим за ходами по порядку."
+    },
+    {
+      "id": "v14.review.03",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Что изменилось после первого хода?"
+    },
+    {
+      "id": "v14.review.04",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Смотри, как менялась позиция."
+    },
+    {
+      "id": "v14.review.05",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Давай разберём этот момент."
+    },
+    {
+      "id": "v14.review.06",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Обрати внимание на первый ход."
+    },
+    {
+      "id": "v14.review.07",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Посмотрим на ту же позицию ещё раз."
+    },
+    {
+      "id": "v14.review.08",
+      "speaker": "sonya",
+      "event": "review",
+      "condition": "Запрошен разбор с доступным повтором",
+      "text": "Сейчас покажу, что происходило на поле."
+    },
+    {
+      "id": "v14.series.01",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Серия завершена! Хочешь новую?"
+    },
+    {
+      "id": "v14.series.02",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Серия позади. Посмотрим результат?"
+    },
+    {
+      "id": "v14.series.03",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Теперь можно выбрать другую роль."
+    },
+    {
+      "id": "v14.series.04",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Готово! Выбирай, что потренируем дальше."
+    },
+    {
+      "id": "v14.series.05",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Вспомни самый интересный момент серии."
+    },
+    {
+      "id": "v14.series.06",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Мы дошли до конца серии!"
+    },
+    {
+      "id": "v14.series.07",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Все позиции этой серии позади."
+    },
+    {
+      "id": "v14.series.08",
+      "speaker": "sonya",
+      "event": "series",
+      "condition": "Завершена вся серия",
+      "text": "Пора подвести итог. Какой ход запомнился?"
+    },
+    {
+      "id": "v14.capture.goal.01",
+      "speaker": "sonya",
+      "event": "capture.goal",
+      "condition": "Захват • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Замкни контур вокруг цели."
+    },
+    {
+      "id": "v14.capture.hint.01",
+      "speaker": "sonya",
+      "event": "capture.hint",
+      "condition": "Захват • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Найди последний разрыв в своей цепочке."
+    },
+    {
+      "id": "v14.capture.success.01",
+      "speaker": "sonya",
+      "event": "capture.success",
+      "condition": "Захват • success • только если подходит к позиции и фактическому исходу",
+      "text": "Контур замкнулся вокруг цели."
+    },
+    {
+      "id": "v14.capture.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "capture.reverse.goal",
+      "condition": "Захват • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Не дай роботу замкнуть контур."
+    },
+    {
+      "id": "v14.capture.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "capture.reverse.hint",
+      "condition": "Захват • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Где роботу не хватает одной точки?"
+    },
+    {
+      "id": "v14.capture.reverse.success.01",
+      "speaker": "sonya",
+      "event": "capture.reverse.success",
+      "condition": "Захват • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь этот захват не пройдёт."
+    },
+    {
+      "id": "v14.save.goal.01",
+      "speaker": "sonya",
+      "event": "save.goal",
+      "condition": "Спасение • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Спаси свою группу от захвата."
+    },
+    {
+      "id": "v14.save.hint.01",
+      "speaker": "sonya",
+      "event": "save.hint",
+      "condition": "Спасение • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Проверь, куда робот может пойти следующим ходом."
+    },
+    {
+      "id": "v14.save.success.01",
+      "speaker": "sonya",
+      "event": "save.success",
+      "condition": "Спасение • success • только если подходит к позиции и фактическому исходу",
+      "text": "Сразу поймать эту группу уже нельзя."
+    },
+    {
+      "id": "v14.save.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "save.reverse.goal",
+      "condition": "Спасение • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Создай угрозу захвата."
+    },
+    {
+      "id": "v14.save.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "save.reverse.hint",
+      "condition": "Спасение • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Ищи группу, у которой осталось мало выходов."
+    },
+    {
+      "id": "v14.save.reverse.success.01",
+      "speaker": "sonya",
+      "event": "save.reverse.success",
+      "condition": "Спасение • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь роботу пора защищаться."
+    },
+    {
+      "id": "v14.bridge.goal.01",
+      "speaker": "sonya",
+      "event": "bridge.goal",
+      "condition": "Мостик • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Соедини две свои группы."
+    },
+    {
+      "id": "v14.bridge.hint.01",
+      "speaker": "sonya",
+      "event": "bridge.hint",
+      "condition": "Мостик • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Где новая точка будет соседней для обеих групп?"
+    },
+    {
+      "id": "v14.bridge.success.01",
+      "speaker": "sonya",
+      "event": "bridge.success",
+      "condition": "Мостик • success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь у тебя одна непрерывная цепочка."
+    },
+    {
+      "id": "v14.bridge.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "bridge.reverse.goal",
+      "condition": "Мостик • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Помешай роботу соединить группы."
+    },
+    {
+      "id": "v14.bridge.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "bridge.reverse.hint",
+      "condition": "Мостик • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Посмотри, где мог бы появиться мостик."
+    },
+    {
+      "id": "v14.bridge.reverse.success.01",
+      "speaker": "sonya",
+      "event": "bridge.reverse.success",
+      "condition": "Мостик • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Быстро соединить эти группы уже не получится."
+    },
+    {
+      "id": "v14.fork.goal.01",
+      "speaker": "sonya",
+      "event": "fork.goal",
+      "condition": "Вилка • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Робот может поставить только одну точку за ход. Как этим воспользоваться?"
+    },
+    {
+      "id": "v14.fork.hint.01",
+      "speaker": "sonya",
+      "event": "fork.hint",
+      "condition": "Вилка • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Найди ход, который создаёт сразу две угрозы."
+    },
+    {
+      "id": "v14.fork.success.01",
+      "speaker": "sonya",
+      "event": "fork.success",
+      "condition": "Вилка • success • только если подходит к позиции и фактическому исходу",
+      "text": "Вилка получилась! Обе угрозы сразу не закрыть."
+    },
+    {
+      "id": "v14.fork.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "fork.reverse.goal",
+      "condition": "Вилка • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Помешай роботу поставить вилку."
+    },
+    {
+      "id": "v14.fork.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "fork.reverse.hint",
+      "condition": "Вилка • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Где робот может создать сразу две угрозы?"
+    },
+    {
+      "id": "v14.fork.reverse.success.01",
+      "speaker": "sonya",
+      "event": "fork.reverse.success",
+      "condition": "Вилка • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь у робота нет этой вилки."
+    },
+    {
+      "id": "v14.antifork.goal.01",
+      "speaker": "sonya",
+      "event": "antifork.goal",
+      "condition": "Защита от вилки • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Не дай роботу сразу две возможности для захвата."
+    },
+    {
+      "id": "v14.antifork.hint.01",
+      "speaker": "sonya",
+      "event": "antifork.hint",
+      "condition": "Защита от вилки • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Подумай, куда робот хочет поставить общую точку двух контуров."
+    },
+    {
+      "id": "v14.antifork.success.01",
+      "speaker": "sonya",
+      "event": "antifork.success",
+      "condition": "Защита от вилки • success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты вовремя помешал двойной атаке."
+    },
+    {
+      "id": "v14.antifork.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "antifork.reverse.goal",
+      "condition": "Защита от вилки • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Создай двойную угрозу сам."
+    },
+    {
+      "id": "v14.antifork.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "antifork.reverse.hint",
+      "condition": "Защита от вилки • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Поищи два почти готовых контура."
+    },
+    {
+      "id": "v14.antifork.reverse.success.01",
+      "speaker": "sonya",
+      "event": "antifork.reverse.success",
+      "condition": "Защита от вилки • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь у соперника сразу две заботы."
+    },
+    {
+      "id": "v14.ladder.goal.01",
+      "speaker": "sonya",
+      "event": "ladder.goal",
+      "condition": "Лесенка • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Проведи погоню к своей опорной точке."
+    },
+    {
+      "id": "v14.ladder.hint.01",
+      "speaker": "sonya",
+      "event": "ladder.hint",
+      "condition": "Лесенка • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Перед следующим шагом посмотри, куда ведёт погоня."
+    },
+    {
+      "id": "v14.ladder.success.01",
+      "speaker": "sonya",
+      "event": "ladder.success",
+      "condition": "Лесенка • success • только если подходит к позиции и фактическому исходу",
+      "text": "Опорная точка помогла закончить окружение."
+    },
+    {
+      "id": "v14.ladder.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "ladder.reverse.goal",
+      "condition": "Лесенка • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Уйди от погони."
+    },
+    {
+      "id": "v14.ladder.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "ladder.reverse.hint",
+      "condition": "Лесенка • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Где можно изменить направление?"
+    },
+    {
+      "id": "v14.ladder.reverse.success.01",
+      "speaker": "sonya",
+      "event": "ladder.reverse.success",
+      "condition": "Лесенка • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь у этой погони нет прежнего продолжения."
+    },
+    {
+      "id": "v14.escape.goal.01",
+      "speaker": "sonya",
+      "event": "escape.goal",
+      "condition": "Выход из лесенки • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Найди выход из лесенки."
+    },
+    {
+      "id": "v14.escape.hint.01",
+      "speaker": "sonya",
+      "event": "escape.hint",
+      "condition": "Выход из лесенки • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Какая из твоих точек может прийти на помощь?"
+    },
+    {
+      "id": "v14.escape.success.01",
+      "speaker": "sonya",
+      "event": "escape.success",
+      "condition": "Выход из лесенки • success • только если подходит к позиции и фактическому исходу",
+      "text": "Погоня прервалась, группа цела."
+    },
+    {
+      "id": "v14.escape.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "escape.reverse.goal",
+      "condition": "Выход из лесенки • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Продолжи погоню за группой."
+    },
+    {
+      "id": "v14.escape.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "escape.reverse.hint",
+      "condition": "Выход из лесенки • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Оставь сопернику только один безопасный выход."
+    },
+    {
+      "id": "v14.escape.reverse.success.01",
+      "speaker": "sonya",
+      "event": "escape.reverse.success",
+      "condition": "Выход из лесенки • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Погоня привела к захвату."
+    },
+    {
+      "id": "v14.counter.goal.01",
+      "speaker": "sonya",
+      "event": "counter.goal",
+      "condition": "Контратака • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Ответь на угрозу своей атакой."
+    },
+    {
+      "id": "v14.counter.hint.01",
+      "speaker": "sonya",
+      "event": "counter.hint",
+      "condition": "Контратака • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Можно ли одним ходом изменить планы робота?"
+    },
+    {
+      "id": "v14.counter.success.01",
+      "speaker": "sonya",
+      "event": "counter.success",
+      "condition": "Контратака • success • только если подходит к позиции и фактическому исходу",
+      "text": "Встречная атака сработала."
+    },
+    {
+      "id": "v14.counter.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "counter.reverse.goal",
+      "condition": "Контратака • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Не дай встречной атаке сорвать твой план."
+    },
+    {
+      "id": "v14.counter.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "counter.reverse.hint",
+      "condition": "Контратака • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Как лишить робота встречного захвата?"
+    },
+    {
+      "id": "v14.counter.reverse.success.01",
+      "speaker": "sonya",
+      "event": "counter.reverse.success",
+      "condition": "Контратака • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты учёл ответ соперника."
+    },
+    {
+      "id": "v14.sacrifice.goal.01",
+      "speaker": "sonya",
+      "event": "sacrifice.goal",
+      "condition": "Жертва • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Попробуй отдать меньше, чем получишь."
+    },
+    {
+      "id": "v14.sacrifice.hint.01",
+      "speaker": "sonya",
+      "event": "sacrifice.hint",
+      "condition": "Жертва • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Посчитай очки после ответа робота."
+    },
+    {
+      "id": "v14.sacrifice.success.01",
+      "speaker": "sonya",
+      "event": "sacrifice.success",
+      "condition": "Жертва • success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты отдал меньше, чем получил!"
+    },
+    {
+      "id": "v14.sacrifice.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "sacrifice.reverse.goal",
+      "condition": "Жертва • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Реши, стоит ли брать приманку."
+    },
+    {
+      "id": "v14.sacrifice.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "sacrifice.reverse.hint",
+      "condition": "Жертва • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Что потеряешь после захвата?"
+    },
+    {
+      "id": "v14.sacrifice.reverse.success.01",
+      "speaker": "sonya",
+      "event": "sacrifice.reverse.success",
+      "condition": "Жертва • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Ловушка не сработала."
+    },
+    {
+      "id": "v14.trade.goal.01",
+      "speaker": "sonya",
+      "event": "trade.goal",
+      "condition": "Размен • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Выбери выгодный размен."
+    },
+    {
+      "id": "v14.trade.hint.01",
+      "speaker": "sonya",
+      "event": "trade.hint",
+      "condition": "Размен • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Сравни, сколько точек получит каждая сторона."
+    },
+    {
+      "id": "v14.trade.success.01",
+      "speaker": "sonya",
+      "event": "trade.success",
+      "condition": "Размен • success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты выбрал выгодное продолжение."
+    },
+    {
+      "id": "v14.trade.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "trade.reverse.goal",
+      "condition": "Размен • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Как потерять меньше очков при обмене?"
+    },
+    {
+      "id": "v14.trade.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "trade.reverse.hint",
+      "condition": "Размен • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Какие точки ты можешь спасти?"
+    },
+    {
+      "id": "v14.trade.reverse.success.01",
+      "speaker": "sonya",
+      "event": "trade.reverse.success",
+      "condition": "Размен • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты нашёл способ потерять меньше."
+    },
+    {
+      "id": "v14.recapture.goal.01",
+      "speaker": "sonya",
+      "event": "recapture.goal",
+      "condition": "Контрокружение • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Окружи контур соперника снаружи."
+    },
+    {
+      "id": "v14.recapture.hint.01",
+      "speaker": "sonya",
+      "event": "recapture.hint",
+      "condition": "Контрокружение • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Посмотри за границу закрашенной области."
+    },
+    {
+      "id": "v14.recapture.success.01",
+      "speaker": "sonya",
+      "event": "recapture.success",
+      "condition": "Контрокружение • success • только если подходит к позиции и фактическому исходу",
+      "text": "Теперь внешний контур твой."
+    },
+    {
+      "id": "v14.recapture.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "recapture.reverse.goal",
+      "condition": "Контрокружение • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Не дай окружить свой контур."
+    },
+    {
+      "id": "v14.recapture.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "recapture.reverse.hint",
+      "condition": "Контрокружение • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Где робот может закончить внешнюю цепочку?"
+    },
+    {
+      "id": "v14.recapture.reverse.success.01",
+      "speaker": "sonya",
+      "event": "recapture.reverse.success",
+      "condition": "Контрокружение • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Внешнее кольцо не замкнулось."
+    },
+    {
+      "id": "v14.fronts.goal.01",
+      "speaker": "sonya",
+      "event": "fronts.goal",
+      "condition": "Два фронта • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Проверь оба участка поля."
+    },
+    {
+      "id": "v14.fronts.hint.01",
+      "speaker": "sonya",
+      "event": "fronts.hint",
+      "condition": "Два фронта • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Сравни две группы на разных краях поля."
+    },
+    {
+      "id": "v14.fronts.success.01",
+      "speaker": "sonya",
+      "event": "fronts.success",
+      "condition": "Два фронта • success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты выбрал более выгодный участок."
+    },
+    {
+      "id": "v14.fronts.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "fronts.reverse.goal",
+      "condition": "Два фронта • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Найди более опасную из двух угроз."
+    },
+    {
+      "id": "v14.fronts.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "fronts.reverse.hint",
+      "condition": "Два фронта • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Проверь, сколько точек можно потерять в каждом месте."
+    },
+    {
+      "id": "v14.fronts.reverse.success.01",
+      "speaker": "sonya",
+      "event": "fronts.reverse.success",
+      "condition": "Два фронта • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Самая опасная угроза устранена."
+    },
+    {
+      "id": "v14.trap.goal.01",
+      "speaker": "sonya",
+      "event": "trap.goal",
+      "condition": "Ловушка • goal • только если подходит к позиции и фактическому исходу",
+      "text": "Подготовь ловушку в несколько ходов."
+    },
+    {
+      "id": "v14.trap.hint.01",
+      "speaker": "sonya",
+      "event": "trap.hint",
+      "condition": "Ловушка • hint • только если подходит к позиции и фактическому исходу",
+      "text": "Какой ответ робота даст тебе шанс на захват?"
+    },
+    {
+      "id": "v14.trap.success.01",
+      "speaker": "sonya",
+      "event": "trap.success",
+      "condition": "Ловушка • success • только если подходит к позиции и фактическому исходу",
+      "text": "Ловушка сработала!"
+    },
+    {
+      "id": "v14.trap.reverse.goal.01",
+      "speaker": "sonya",
+      "event": "trap.reverse.goal",
+      "condition": "Ловушка • reverse.goal • только если подходит к позиции и фактическому исходу",
+      "text": "Распознай ловушку робота."
+    },
+    {
+      "id": "v14.trap.reverse.hint.01",
+      "speaker": "sonya",
+      "event": "trap.reverse.hint",
+      "condition": "Ловушка • reverse.hint • только если подходит к позиции и фактическому исходу",
+      "text": "Представь, куда робот пойдёт после твоего ответа."
+    },
+    {
+      "id": "v14.trap.reverse.success.01",
+      "speaker": "sonya",
+      "event": "trap.reverse.success",
+      "condition": "Ловушка • reverse.success • только если подходит к позиции и фактическому исходу",
+      "text": "Ты обошёл ловушку."
+    },
+    {
+      "id": "v14.result.01",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Партия завершена. Посмотрим на счёт?"
+    },
+    {
+      "id": "v14.result.02",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Игра закончена. Хочешь сыграть ещё?"
+    },
+    {
+      "id": "v14.result.03",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Вот и конец партии. Спасибо за игру!"
+    },
+    {
+      "id": "v14.result.04",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Мы закончили. Разберём интересные ходы?"
+    },
+    {
+      "id": "v14.result.05",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Партия позади. Загляни в разбор."
+    },
+    {
+      "id": "v14.result.06",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Игра завершена. Можно посмотреть повтор."
+    },
+    {
+      "id": "v14.result.07",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Подведём итог. Сравни очки."
+    },
+    {
+      "id": "v14.result.08",
+      "event": "result",
+      "speaker": "robot",
+      "condition": "Завершён матч с роботом",
+      "text": "Счёт на экране. Сыграем ещё раз?"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id":"trade.one-vs-two", "cells":[12,8],"start":"red",
+  "moves":[[1,1],[3,4],[2,4],[7,4],[3,3],[8,3],[4,4],[9,3],[8,4],[10,4],[9,4],[9,5]],
+  "turn":"red","score":[0,0],"horizonPlies":2,
+  "cases":[
+    {"label":"А","move":[3,5],"exampleReply":[8,5],"expectedScore":[1,2],"worstDelta":-1},
+    {"label":"Б","move":[8,5],"exampleReply":[3,5],"expectedScore":[0,0],"worstDelta":0}
+  ]
+}

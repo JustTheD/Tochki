@@ -1,0 +1,8278 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": "move",
+   "chapter": 1,
+   "name": "Ход",
+   "kind": "move",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ]
+   ],
+   "blue": [],
+   "turn": 2,
+   "cells": [
+    6,
+    6
+   ],
+   "sample": [
+    2,
+    3
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "move.ask",
+   "hint": "move.hint",
+   "show": "move.explain",
+   "error": "err.move",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ]
+  },
+  {
+   "id": "loop",
+   "chapter": 1,
+   "name": "Контур",
+   "kind": "take",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    6,
+    6
+   ],
+   "sample": [
+    3,
+    4
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "loop.ask",
+   "hint": "loop.hint",
+   "show": "loop.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ]
+  },
+  {
+   "id": "save",
+   "chapter": 1,
+   "name": "Спасение",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     8,
+     6
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    12,
+    8
+   ],
+   "sample": [
+    6,
+    5
+   ],
+   "target": [
+    6,
+    4
+   ],
+   "reply": null,
+   "ask": "save.ask",
+   "hint": "save.hint",
+   "show": "save.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ]
+  },
+  {
+   "id": "trap",
+   "chapter": 1,
+   "name": "Ловушка",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    8,
+    6
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "trap.ask",
+   "hint": "trap.hint",
+   "show": "trap.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ]
+  },
+  {
+   "id": "check",
+   "chapter": 1,
+   "name": "Проверка",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    8,
+    6
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "check.ask",
+   "hint": "check.hint",
+   "show": "check.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ]
+  },
+  {
+   "id": "school06",
+   "chapter": 2,
+   "name": "Уголок",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     2
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    1,
+    2
+   ],
+   "target": [
+    2,
+    2
+   ],
+   "reply": null,
+   "ask": "school06.ask",
+   "hint": "school06.hint",
+   "show": "school06.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school06",
+    "chapter": 2,
+    "name": "Уголок",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      8,
+      1
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      2
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     9,
+     2
+    ],
+    "target": [
+     8,
+     2
+    ],
+    "reply": null,
+    "ask": "school06.ask",
+    "hint": "school06.hint.mirror",
+    "show": "school06.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school07",
+   "chapter": 2,
+   "name": "Соседи",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    3
+   ],
+   "target": [
+    4,
+    3
+   ],
+   "reply": null,
+   "ask": "school07.ask",
+   "hint": "school07.hint",
+   "show": "school07.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school07",
+    "chapter": 2,
+    "name": "Соседи",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     3
+    ],
+    "target": [
+     6,
+     3
+    ],
+    "reply": null,
+    "ask": "school07.ask",
+    "hint": "school07.hint",
+    "show": "school07.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school08",
+   "chapter": 2,
+   "name": "Просвет",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    3
+   ],
+   "target": [
+    5,
+    4
+   ],
+   "reply": null,
+   "ask": "school08.ask",
+   "hint": "school08.hint",
+   "show": "school08.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school08",
+    "chapter": 2,
+    "name": "Просвет",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     3
+    ],
+    "target": [
+     5,
+     4
+    ],
+    "reply": null,
+    "ask": "school08.ask",
+    "hint": "school08.hint",
+    "show": "school08.explain",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school09",
+   "chapter": 2,
+   "name": "У края",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    1,
+    4
+   ],
+   "target": [
+    1,
+    6
+   ],
+   "reply": null,
+   "ask": "school09.ask",
+   "hint": "school09.hint",
+   "show": "school09.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school09",
+    "chapter": 2,
+    "name": "У края",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      10,
+      5
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     9,
+     4
+    ],
+    "target": [
+     9,
+     6
+    ],
+    "reply": null,
+    "ask": "school09.ask.mirror",
+    "hint": "school09.hint",
+    "show": "school09.explain",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school10",
+   "chapter": 2,
+   "name": "Троица",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "blue": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    5
+   ],
+   "target": [
+    4,
+    4
+   ],
+   "reply": null,
+   "ask": "school10.ask",
+   "hint": "school10.hint",
+   "show": "school10.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school10",
+    "chapter": 2,
+    "name": "Троица",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "blue": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     5
+    ],
+    "target": [
+     6,
+     4
+    ],
+    "reply": null,
+    "ask": "school10.ask",
+    "hint": "school10.hint",
+    "show": "school10.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school11",
+   "chapter": 2,
+   "name": "Отвлечение",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    2
+   ],
+   "target": [
+    7,
+    2
+   ],
+   "reply": null,
+   "ask": "school11.ask",
+   "hint": "school11.hint",
+   "show": "school11.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school11",
+    "chapter": 2,
+    "name": "Отвлечение",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     2
+    ],
+    "target": [
+     3,
+     2
+    ],
+    "reply": null,
+    "ask": "school11.ask",
+    "hint": "school11.hint.mirror",
+    "show": "school11.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school12",
+   "chapter": 3,
+   "name": "Диагональ",
+   "kind": "take",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": [
+    3,
+    3
+   ],
+   "reply": null,
+   "ask": "school12.ask",
+   "hint": "school12.hint",
+   "show": "school12.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school12",
+    "chapter": 3,
+    "name": "Диагональ",
+    "kind": "take",
+    "count": 1,
+    "red": [
+     [
+      7,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      5
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": [
+     7,
+     3
+    ],
+    "reply": null,
+    "ask": "school12.ask",
+    "hint": "school12.hint.mirror",
+    "show": "school12.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school13",
+   "chapter": 3,
+   "name": "Мостик",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": [
+    4,
+    4
+   ],
+   "reply": null,
+   "ask": "school13.ask",
+   "hint": "school13.hint",
+   "show": "school13.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school13",
+    "chapter": 3,
+    "name": "Мостик",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": [
+     6,
+     4
+    ],
+    "reply": null,
+    "ask": "school13.ask",
+    "hint": "school13.hint",
+    "show": "school13.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school14",
+   "chapter": 3,
+   "name": "Поворот",
+   "kind": "take",
+   "count": 3,
+   "red": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    5
+   ],
+   "target": [
+    3,
+    5
+   ],
+   "reply": null,
+   "ask": "school14.ask",
+   "hint": "school14.hint",
+   "show": "school14.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school14",
+    "chapter": 3,
+    "name": "Поворот",
+    "kind": "take",
+    "count": 3,
+    "red": [
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     5
+    ],
+    "target": [
+     7,
+     5
+    ],
+    "reply": null,
+    "ask": "school14.ask",
+    "hint": "school14.hint",
+    "show": "school14.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school15",
+   "chapter": 3,
+   "name": "Коридор",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     2,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": [
+    2,
+    4
+   ],
+   "reply": null,
+   "ask": "school15.ask",
+   "hint": "school15.hint",
+   "show": "school15.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school15",
+    "chapter": 3,
+    "name": "Коридор",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      8,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": [
+     8,
+     4
+    ],
+    "reply": null,
+    "ask": "school15.ask",
+    "hint": "school15.hint",
+    "show": "school15.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school16",
+   "chapter": 3,
+   "name": "Крест",
+   "kind": "take",
+   "count": 5,
+   "red": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    5
+   ],
+   "target": [
+    5,
+    3
+   ],
+   "reply": null,
+   "ask": "school16.ask",
+   "hint": "school16.hint",
+   "show": "school16.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school16",
+    "chapter": 3,
+    "name": "Крест",
+    "kind": "take",
+    "count": 5,
+    "red": [
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     5
+    ],
+    "target": [
+     5,
+     3
+    ],
+    "reply": null,
+    "ask": "school16.ask",
+    "hint": "school16.hint.mirror",
+    "show": "school16.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school17",
+   "chapter": 3,
+   "name": "Две петли",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    3,
+    4
+   ],
+   "reply": null,
+   "ask": "school17.ask",
+   "hint": "school17.hint",
+   "show": "school17.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school17",
+    "chapter": 3,
+    "name": "Две петли",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     7,
+     4
+    ],
+    "reply": null,
+    "ask": "school17.ask",
+    "hint": "school17.hint",
+    "show": "school17.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school18",
+   "chapter": 4,
+   "name": "Развилка",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": [
+    3,
+    3
+   ],
+   "reply": null,
+   "ask": "school18.ask",
+   "hint": "school18.hint",
+   "show": "school18.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school18",
+    "chapter": 4,
+    "name": "Развилка",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": [
+     7,
+     3
+    ],
+    "reply": null,
+    "ask": "school18.ask",
+    "hint": "school18.hint",
+    "show": "school18.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school19",
+   "chapter": 4,
+   "name": "Пара и цель",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    2,
+    4
+   ],
+   "reply": null,
+   "ask": "school19.ask",
+   "hint": "school19.hint",
+   "show": "school19.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school19",
+    "chapter": 4,
+    "name": "Пара и цель",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     8,
+     4
+    ],
+    "reply": null,
+    "ask": "school19.ask",
+    "hint": "school19.hint.mirror",
+    "show": "school19.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school20",
+   "chapter": 4,
+   "name": "Столбики",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    3,
+    4
+   ],
+   "target": [
+    3,
+    2
+   ],
+   "reply": null,
+   "ask": "school20.ask",
+   "hint": "school20.hint",
+   "show": "school20.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school20",
+    "chapter": 4,
+    "name": "Столбики",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     7,
+     4
+    ],
+    "target": [
+     7,
+     2
+    ],
+    "reply": null,
+    "ask": "school20.ask",
+    "hint": "school20.hint",
+    "show": "school20.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school21",
+   "chapter": 4,
+   "name": "Наискосок",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    5
+   ],
+   "target": [
+    4,
+    4
+   ],
+   "reply": null,
+   "ask": "school21.ask",
+   "hint": "school21.hint",
+   "show": "school21.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school21",
+    "chapter": 4,
+    "name": "Наискосок",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     5
+    ],
+    "target": [
+     6,
+     4
+    ],
+    "reply": null,
+    "ask": "school21.ask",
+    "hint": "school21.hint",
+    "show": "school21.explain.mirror",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school22",
+   "chapter": 4,
+   "name": "Дальний край",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    2,
+    3
+   ],
+   "target": [
+    1,
+    3
+   ],
+   "reply": null,
+   "ask": "school22.ask",
+   "hint": "school22.hint",
+   "show": "school22.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school22",
+    "chapter": 4,
+    "name": "Дальний край",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      9,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     8,
+     3
+    ],
+    "target": [
+     9,
+     3
+    ],
+    "reply": null,
+    "ask": "school22.ask",
+    "hint": "school22.hint",
+    "show": "school22.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school23",
+   "chapter": 4,
+   "name": "С изгибом",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    2,
+    3
+   ],
+   "reply": null,
+   "ask": "school23.ask",
+   "hint": "school23.hint",
+   "show": "school23.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school23",
+    "chapter": 4,
+    "name": "С изгибом",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      4
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     8,
+     3
+    ],
+    "reply": null,
+    "ask": "school23.ask",
+    "hint": "school23.hint",
+    "show": "school23.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school24",
+   "chapter": 4,
+   "name": "Ложный след",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    4
+   ],
+   "target": [
+    5,
+    3
+   ],
+   "reply": null,
+   "ask": "school24.ask",
+   "hint": "school24.hint",
+   "show": "school24.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school24",
+    "chapter": 4,
+    "name": "Ложный след",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     4
+    ],
+    "target": [
+     5,
+     3
+    ],
+    "reply": null,
+    "ask": "school24.ask",
+    "hint": "school24.hint.mirror",
+    "show": "school24.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school25",
+   "chapter": 4,
+   "name": "Два крыла",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    3
+   ],
+   "target": [
+    2,
+    3
+   ],
+   "reply": null,
+   "ask": "school25.ask",
+   "hint": "school25.hint",
+   "show": "school25.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school25",
+    "chapter": 4,
+    "name": "Два крыла",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     3
+    ],
+    "target": [
+     8,
+     3
+    ],
+    "reply": null,
+    "ask": "school25.ask",
+    "hint": "school25.hint",
+    "show": "school25.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school26",
+   "chapter": 5,
+   "name": "Ступень",
+   "kind": "take",
+   "count": 4,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    5
+   ],
+   "target": [
+    3,
+    4
+   ],
+   "reply": null,
+   "ask": "school26.ask",
+   "hint": "school26.hint",
+   "show": "school26.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school26",
+    "chapter": 5,
+    "name": "Ступень",
+    "kind": "take",
+    "count": 4,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     5
+    ],
+    "target": [
+     7,
+     4
+    ],
+    "reply": null,
+    "ask": "school26.ask",
+    "hint": "school26.hint",
+    "show": "school26.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      2,
+      4
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      4,
+      4
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      4,
+      3
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      4,
+      5
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      4,
+      6
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      5,
+      5
+     ],
+     "voice": "ladder.run"
+    }
+   ]
+  },
+  {
+   "id": "school27",
+   "chapter": 5,
+   "name": "Подъём",
+   "kind": "take",
+   "count": 5,
+   "red": [
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": [
+    2,
+    6
+   ],
+   "reply": null,
+   "ask": "school27.ask",
+   "hint": "school27.hint",
+   "show": "school27.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school27",
+    "chapter": 5,
+    "name": "Подъём",
+    "kind": "take",
+    "count": 5,
+    "red": [
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      6
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": [
+     8,
+     6
+    ],
+    "reply": null,
+    "ask": "school27.ask",
+    "hint": "school27.hint",
+    "show": "school27.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      1,
+      6
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      3,
+      5
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      3,
+      4
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      4,
+      5
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      5,
+      5
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      4,
+      4
+     ],
+     "voice": "ladder.run"
+    }
+   ]
+  },
+  {
+   "id": "school28",
+   "chapter": 5,
+   "name": "Выход",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    6
+   ],
+   "target": [
+    2,
+    3
+   ],
+   "reply": null,
+   "ask": "school28.ask",
+   "hint": "school28.hint",
+   "show": "school28.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school28",
+    "chapter": 5,
+    "name": "Выход",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     6
+    ],
+    "target": [
+     8,
+     3
+    ],
+    "reply": null,
+    "ask": "school28.ask",
+    "hint": "school28.hint",
+    "show": "school28.explain",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      3,
+      4
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      3,
+      5
+     ],
+     "voice": "ladder.chase"
+    },
+    {
+     "at": [
+      4,
+      4
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      5,
+      4
+     ],
+     "voice": "ladder.chase"
+    },
+    {
+     "at": [
+      4,
+      5
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      5,
+      5
+     ],
+     "voice": "ladder.chase"
+    }
+   ]
+  },
+  {
+   "id": "school29",
+   "chapter": 5,
+   "name": "Площадка",
+   "kind": "take",
+   "count": 6,
+   "red": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    3
+   ],
+   "target": [
+    2,
+    5
+   ],
+   "reply": null,
+   "ask": "school29.ask",
+   "hint": "school29.hint",
+   "show": "school29.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school29",
+    "chapter": 5,
+    "name": "Площадка",
+    "kind": "take",
+    "count": 6,
+    "red": [
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      5
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     3
+    ],
+    "target": [
+     8,
+     5
+    ],
+    "reply": null,
+    "ask": "school29.ask",
+    "hint": "school29.hint",
+    "show": "school29.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      1,
+      5
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      5,
+      4
+     ],
+     "voice": "ladder.run"
+    }
+   ]
+  },
+  {
+   "id": "school30",
+   "chapter": 5,
+   "name": "Пустой шаг",
+   "kind": "take",
+   "count": 3,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    5
+   ],
+   "target": [
+    2,
+    3
+   ],
+   "reply": null,
+   "ask": "school30.ask",
+   "hint": "school30.hint",
+   "show": "school30.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school30",
+    "chapter": 5,
+    "name": "Пустой шаг",
+    "kind": "take",
+    "count": 3,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     5
+    ],
+    "target": [
+     8,
+     3
+    ],
+    "reply": null,
+    "ask": "school30.ask",
+    "hint": "school30.hint.mirror",
+    "show": "school30.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [],
+   "intro": "ladder.gap"
+  },
+  {
+   "id": "school31",
+   "chapter": 5,
+   "name": "Погоня",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    0,
+    2
+   ],
+   "target": [
+    1,
+    2
+   ],
+   "reply": null,
+   "ask": "school31.ask",
+   "hint": "school31.hint",
+   "show": "school31.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school31",
+    "chapter": 5,
+    "name": "Погоня",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      2
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     10,
+     2
+    ],
+    "target": [
+     9,
+     2
+    ],
+    "reply": null,
+    "ask": "school31.ask",
+    "hint": "school31.hint",
+    "show": "school31.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      2,
+      3
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      1,
+      3
+     ],
+     "voice": "ladder.chase"
+    },
+    {
+     "at": [
+      2,
+      2
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      2,
+      1
+     ],
+     "voice": "ladder.chase"
+    },
+    {
+     "at": [
+      1,
+      2
+     ],
+     "voice": "ladder.escape"
+    },
+    {
+     "at": [
+      1,
+      1
+     ],
+     "voice": "ladder.chase"
+    }
+   ]
+  },
+  {
+   "id": "school32",
+   "chapter": 5,
+   "name": "Зигзаг",
+   "kind": "take",
+   "count": 7,
+   "red": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    5,
+    2
+   ],
+   "target": [
+    2,
+    4
+   ],
+   "reply": null,
+   "ask": "school32.ask",
+   "hint": "school32.hint",
+   "show": "school32.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school32",
+    "chapter": 5,
+    "name": "Зигзаг",
+    "kind": "take",
+    "count": 7,
+    "red": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     5,
+     2
+    ],
+    "target": [
+     8,
+     4
+    ],
+    "reply": null,
+    "ask": "school32.ask",
+    "hint": "school32.hint.mirror",
+    "show": "school32.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      1,
+      4
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      5,
+      3
+     ],
+     "voice": "ladder.run"
+    }
+   ]
+  },
+  {
+   "id": "school33",
+   "chapter": 5,
+   "name": "Марш",
+   "kind": "take",
+   "count": 9,
+   "red": [
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    2
+   ],
+   "target": [
+    1,
+    6
+   ],
+   "reply": null,
+   "ask": "school33.ask",
+   "hint": "school33.hint",
+   "show": "school33.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school33",
+    "chapter": 5,
+    "name": "Марш",
+    "kind": "take",
+    "count": 9,
+    "red": [
+     [
+      9,
+      6
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      10,
+      6
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     2
+    ],
+    "target": [
+     9,
+     6
+    ],
+    "reply": null,
+    "ask": "school33.ask",
+    "hint": "school33.hint.mirror",
+    "show": "school33.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   },
+   "sequence": [
+    {
+     "at": [
+      0,
+      6
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      4,
+      3
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      4,
+      2
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      5,
+      3
+     ],
+     "voice": "ladder.run"
+    },
+    {
+     "at": [
+      6,
+      3
+     ],
+     "voice": "ladder.push"
+    },
+    {
+     "at": [
+      5,
+      2
+     ],
+     "voice": "ladder.run"
+    }
+   ]
+  },
+  {
+   "id": "school34",
+   "chapter": 6,
+   "name": "В домик",
+   "kind": "take",
+   "count": 1,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school34.ask",
+   "hint": "school34.hint",
+   "show": "school34.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school34",
+    "chapter": 6,
+    "name": "В домик",
+    "kind": "take",
+    "count": 1,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school34.ask",
+    "hint": "school34.hint",
+    "show": "school34.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school35",
+   "chapter": 6,
+   "name": "Обмен",
+   "kind": "take",
+   "count": 1,
+   "red": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    7,
+    6
+   ],
+   "target": null,
+   "reply": [
+    3,
+    3
+   ],
+   "ask": "school35.ask",
+   "hint": "school35.hint",
+   "show": "school35.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school35",
+    "chapter": 6,
+    "name": "Обмен",
+    "kind": "take",
+    "count": 1,
+    "red": [
+     [
+      8,
+      2
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     3,
+     6
+    ],
+    "target": null,
+    "reply": [
+     7,
+     3
+    ],
+    "ask": "school35.ask",
+    "hint": "school35.hint.mirror",
+    "show": "school35.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school36",
+   "chapter": 6,
+   "name": "Два за одну",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    8,
+    4
+   ],
+   "target": null,
+   "reply": [
+    3,
+    4
+   ],
+   "ask": "school36.ask",
+   "hint": "school36.hint",
+   "show": "school36.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school36",
+    "chapter": 6,
+    "name": "Два за одну",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     2,
+     4
+    ],
+    "target": null,
+    "reply": [
+     7,
+     4
+    ],
+    "ask": "school36.ask",
+    "hint": "school36.hint.mirror",
+    "show": "school36.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school37",
+   "chapter": 6,
+   "name": "Перехват",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    3,
+    5
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school37.ask",
+   "hint": "school37.hint",
+   "show": "school37.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school37",
+    "chapter": 6,
+    "name": "Перехват",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     7,
+     5
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school37.ask",
+    "hint": "school37.hint.mirror",
+    "show": "school37.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school38",
+   "chapter": 6,
+   "name": "Приманка",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    7,
+    5
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school38.ask",
+   "hint": "school38.hint",
+   "show": "school38.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school38",
+    "chapter": 6,
+    "name": "Приманка",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     3,
+     5
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school38.ask",
+    "hint": "school38.hint.mirror",
+    "show": "school38.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school39",
+   "chapter": 6,
+   "name": "Прорыв",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "blue": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school39.ask",
+   "hint": "school39.hint",
+   "show": "school39.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school39",
+    "chapter": 6,
+    "name": "Прорыв",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "blue": [
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school39.ask",
+    "hint": "school39.hint",
+    "show": "school39.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school40",
+   "chapter": 7,
+   "name": "Цена площади",
+   "kind": "take",
+   "count": 2,
+   "red": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    2,
+    4
+   ],
+   "reply": null,
+   "ask": "school40.ask",
+   "hint": "school40.hint",
+   "show": "school40.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school40",
+    "chapter": 7,
+    "name": "Цена площади",
+    "kind": "take",
+    "count": 2,
+    "red": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     8,
+     4
+    ],
+    "reply": null,
+    "ask": "school40.ask",
+    "hint": "school40.hint",
+    "show": "school40.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school41",
+   "chapter": 7,
+   "name": "Приоритет",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    8,
+    5
+   ],
+   "target": [
+    7,
+    3
+   ],
+   "reply": null,
+   "ask": "school41.ask",
+   "hint": "school41.hint",
+   "show": "school41.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school41",
+    "chapter": 7,
+    "name": "Приоритет",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     2,
+     5
+    ],
+    "target": [
+     3,
+     3
+    ],
+    "reply": null,
+    "ask": "school41.ask",
+    "hint": "school41.hint.mirror",
+    "show": "school41.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school42",
+   "chapter": 7,
+   "name": "Пустоты",
+   "kind": "take",
+   "count": 3,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    7
+   ],
+   "target": [
+    3,
+    3
+   ],
+   "reply": null,
+   "ask": "school42.ask",
+   "hint": "school42.hint",
+   "show": "school42.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school42",
+    "chapter": 7,
+    "name": "Пустоты",
+    "kind": "take",
+    "count": 3,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      6
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     7
+    ],
+    "target": [
+     7,
+     3
+    ],
+    "reply": null,
+    "ask": "school42.ask",
+    "hint": "school42.hint.mirror",
+    "show": "school42.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school43",
+   "chapter": 7,
+   "name": "Два фронта",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    2,
+    4
+   ],
+   "reply": null,
+   "ask": "school43.ask",
+   "hint": "school43.hint",
+   "show": "school43.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school43",
+    "chapter": 7,
+    "name": "Два фронта",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     8,
+     4
+    ],
+    "reply": null,
+    "ask": "school43.ask",
+    "hint": "school43.hint",
+    "show": "school43.explain",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school44",
+   "chapter": 7,
+   "name": "Центр",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    7,
+    4
+   ],
+   "target": [
+    4,
+    4
+   ],
+   "reply": null,
+   "ask": "school44.ask",
+   "hint": "school44.hint",
+   "show": "school44.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school44",
+    "chapter": 7,
+    "name": "Центр",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      1
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      1
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     3,
+     4
+    ],
+    "target": [
+     6,
+     4
+    ],
+    "reply": null,
+    "ask": "school44.ask",
+    "hint": "school44.hint.mirror",
+    "show": "school44.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school45",
+   "chapter": 7,
+   "name": "Большой дом",
+   "kind": "take",
+   "count": 1,
+   "red": [
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    7,
+    3
+   ],
+   "target": [
+    5,
+    4
+   ],
+   "reply": null,
+   "ask": "school45.ask",
+   "hint": "school45.hint",
+   "show": "school45.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school45",
+    "chapter": 7,
+    "name": "Большой дом",
+    "kind": "take",
+    "count": 1,
+    "red": [
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     3,
+     3
+    ],
+    "target": [
+     5,
+     4
+    ],
+    "reply": null,
+    "ask": "school45.ask",
+    "hint": "school45.hint.mirror",
+    "show": "school45.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school46",
+   "chapter": 7,
+   "name": "Три луча",
+   "kind": "take",
+   "count": 3,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school46.ask",
+   "hint": "school46.hint",
+   "show": "school46.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school46",
+    "chapter": 7,
+    "name": "Три луча",
+    "kind": "take",
+    "count": 3,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school46.ask",
+    "hint": "school46.hint",
+    "show": "school46.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school47",
+   "chapter": 7,
+   "name": "Длинная дуга",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    2
+   ],
+   "target": [
+    2,
+    3
+   ],
+   "reply": null,
+   "ask": "school47.ask",
+   "hint": "school47.hint",
+   "show": "school47.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school47",
+    "chapter": 7,
+    "name": "Длинная дуга",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     2
+    ],
+    "target": [
+     8,
+     3
+    ],
+    "reply": null,
+    "ask": "school47.ask",
+    "hint": "school47.hint.mirror",
+    "show": "school47.explain",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school48",
+   "chapter": 8,
+   "name": "Раунд 1",
+   "kind": "take",
+   "count": 3,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     6
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    6,
+    3
+   ],
+   "target": [
+    3,
+    3
+   ],
+   "reply": null,
+   "ask": "school48.ask",
+   "hint": "school48.hint",
+   "show": "school48.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school48",
+    "chapter": 8,
+    "name": "Раунд 1",
+    "kind": "take",
+    "count": 3,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     4,
+     3
+    ],
+    "target": [
+     7,
+     3
+    ],
+    "reply": null,
+    "ask": "school48.ask",
+    "hint": "school48.hint",
+    "show": "school48.explain.mirror",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school49",
+   "chapter": 8,
+   "name": "Раунд 2",
+   "kind": "save",
+   "count": 1,
+   "red": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     7
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    7,
+    4
+   ],
+   "target": [
+    4,
+    3
+   ],
+   "reply": null,
+   "ask": "school49.ask",
+   "hint": "school49.hint",
+   "show": "school49.explain",
+   "error": "err.save",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school49",
+    "chapter": 8,
+    "name": "Раунд 2",
+    "kind": "save",
+    "count": 1,
+    "red": [
+     [
+      9,
+      2
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     3,
+     4
+    ],
+    "target": [
+     6,
+     3
+    ],
+    "reply": null,
+    "ask": "school49.ask",
+    "hint": "school49.hint.mirror",
+    "show": "school49.explain.mirror",
+    "error": "err.save",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school50",
+   "chapter": 8,
+   "name": "Раунд 3",
+   "kind": "fork",
+   "count": 1,
+   "red": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": [
+    3,
+    3
+   ],
+   "reply": null,
+   "ask": "school50.ask",
+   "hint": "school50.hint",
+   "show": "school50.explain",
+   "error": "err.fork",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school50",
+    "chapter": 8,
+    "name": "Раунд 3",
+    "kind": "fork",
+    "count": 1,
+    "red": [
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": [
+     7,
+     3
+    ],
+    "reply": null,
+    "ask": "school50.ask",
+    "hint": "school50.hint",
+    "show": "school50.explain.mirror",
+    "error": "err.fork",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school51",
+   "chapter": 8,
+   "name": "Полуфинал",
+   "kind": "take",
+   "count": 5,
+   "red": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    3
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school51.ask",
+   "hint": "school51.hint",
+   "show": "school51.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school51",
+    "chapter": 8,
+    "name": "Полуфинал",
+    "kind": "take",
+    "count": 5,
+    "red": [
+     [
+      8,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     3
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school51.ask",
+    "hint": "school51.hint",
+    "show": "school51.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "school52",
+   "chapter": 8,
+   "name": "Финал",
+   "kind": "take",
+   "count": 4,
+   "red": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "blue": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "turn": 2,
+   "cells": [
+    10,
+    8
+   ],
+   "sample": [
+    4,
+    4
+   ],
+   "target": null,
+   "reply": null,
+   "ask": "school52.ask",
+   "hint": "school52.hint",
+   "show": "school52.explain",
+   "error": "err.take",
+   "steps": [
+    "show",
+    "guided",
+    "solo"
+   ],
+   "solo": {
+    "id": "school52",
+    "chapter": 8,
+    "name": "Финал",
+    "kind": "take",
+    "count": 4,
+    "red": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "blue": [
+     [
+      8,
+      4
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "turn": 2,
+    "cells": [
+     10,
+     8
+    ],
+    "sample": [
+     6,
+     4
+    ],
+    "target": null,
+    "reply": null,
+    "ask": "school52.ask",
+    "hint": "school52.hint.mirror",
+    "show": "school52.explain",
+    "error": "err.take",
+    "steps": [
+     "show",
+     "guided",
+     "solo"
+    ]
+   }
+  }
+ ]
+}
