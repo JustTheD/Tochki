@@ -347,8 +347,8 @@ static class External
             if(upgrade>0){
                 string version=FileVersionInfo.GetVersionInfo(exe).FileVersion!;
                 Console.WriteLine("Version "+version);
-                if (upgrade == 2 ? !version.StartsWith("1.7.0") :
-                    !(version.StartsWith("1.4.0") || version.StartsWith("1.6.0"))) throw new Exception(version);
+                if (upgrade == 2 ? !version.StartsWith("1.7.1.") :
+                    !(version.StartsWith("1.4.0") || version.StartsWith("1.6.0") || version.StartsWith("1.7.0."))) throw new Exception(version);
                 Launch();
                 if(upgrade==1)Create("Огонёк");else Click("Огонёк");
                 Click("Продолжить  →");Click("Тренировка");

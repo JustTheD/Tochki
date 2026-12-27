@@ -82,7 +82,23 @@ public sealed class Board(int w, int h)
                 if (Active(p) == 3 - c) taken++;
             }
         }
-        return taken == 0 ? null : new(c, path.ToArray(), inside.ToArray(), taken);
+        if (taken == 0) return null;
+
+        // Грань справа по ходу обхода. У каждой диагонали есть ровно один
+        // внешний угол. Добавляем полклетки без новых внутренних узлов.
+        // Не меняем граф Faces: у соседних областей могут быть общие вершины.
+        List<P> outline = new(path.Count);
+        for (int i = 0; i < path.Count; i++)
+        {
+            var a = path[i];
+            var b = path[(i + 1) % path.Count];
+            outline.Add(a);
+            int dx = b.X - a.X, dy = b.Y - a.Y;
+            if (dx == 0 || dy == 0) continue;
+            P corner = dx == dy ? new(b.X, a.Y) : new(a.X, b.Y);
+            if (Active(corner) == c && border.Add(corner)) outline.Add(corner);
+        }
+        return new(c, outline.ToArray(), inside.ToArray(), taken);
     }
     public bool Play(P p)
     {

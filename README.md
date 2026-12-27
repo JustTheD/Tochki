@@ -2,7 +2,7 @@
 
 # Точки
 
-[![Версия](https://img.shields.io/badge/1.7.0-предварительная-915500)](https://github.com/JustTheD/Tochki/releases/tag/v1.7.0)
+[![Версия](https://img.shields.io/badge/1.7.1-предварительная-915500)](https://github.com/JustTheD/Tochki/releases/tag/v1.7.1)
 ![Система](https://img.shields.io/badge/Windows_11-x64-215FD0)
 [![Код MIT](https://img.shields.io/badge/код-MIT-008272)](LICENSE)
 [![Проверка Windows](https://github.com/JustTheD/Tochki/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/JustTheD/Tochki/actions/workflows/windows.yml)
@@ -13,9 +13,9 @@
 
 ## Скачать игру
 
-### [Скачать «Точки» для Windows x64 · ZIP](https://github.com/JustTheD/Tochki/releases/download/v1.7.0/Tochki-win-x64.zip)
+### [Скачать «Точки» для Windows x64 · ZIP](https://github.com/JustTheD/Tochki/releases/download/v1.7.1/Tochki-win-x64.zip)
 
-Бесплатно, без установки и регистрации. Распакуйте архив целиком и откройте **Tochki.exe**. [Что проверено и какие есть ограничения](https://github.com/JustTheD/Tochki/releases/tag/v1.7.0) · [SHA-256](https://github.com/JustTheD/Tochki/releases/download/v1.7.0/SHA256SUMS.txt)
+Бесплатно, без установки и регистрации. Распакуйте архив целиком и откройте **Tochki.exe**. [Что проверено и какие есть ограничения](https://github.com/JustTheD/Tochki/releases/tag/v1.7.1) · [SHA-256](https://github.com/JustTheD/Tochki/releases/download/v1.7.1/SHA256SUMS.txt)
 
 ![Искра сравняла счёт четвёртым окружением. Ход синих](docs/images/Match.png)
 
@@ -51,7 +51,7 @@
 
 ## Обучение и тренировки
 
-**[Что нового в 1.7.0](CHANGELOG.md)** — шесть аватарок, пошаговые комбинации и исправление ответов соперника в школе.
+**[Что нового в 1.7.1](CHANGELOG.md)** — обводка по внешним углам и новый значок игры.
 
 **С чего начать?** Выберите один профиль и откройте «Ход». За 52 урока в восьми главах вы пройдёте путь от первого ромба до контратак. В «Задачках» постепенно открываются 99 учебных позиций. Соня объясняет ходы, робот реагирует на игру. В комплекте 432 реплики и восемь эффектов. Есть субтитры и раздельные настройки звука.
 

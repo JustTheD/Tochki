@@ -63,7 +63,34 @@ public class Rules
     {
         var a = Set(2, [mid, new(5, 3)], [loop[0], loop[1], end, new(5, 2), new(5, 4), new(6, 3)]);
         a.Play(new(4, 3)); Assert.Equal((2, 2), (a.Zones.Count, a.Score(2)));
-        a = Set(2, [mid], [.. loop, new(2, 2), new(4, 2)]); a.Play(end); Assert.Equal(4, a.Zones.Single().Path.Length);
+        a = Set(2, [mid], [.. loop, new(2, 2), new(4, 2)]); a.Play(end); Assert.Equal(new[] { end, loop[0], new(2, 2), loop[1], new(4, 2), loop[2] }, Assert.Single(a.Zones).Path);
+    }
+    [Theory]
+    [InlineData(1, false)]
+    [InlineData(2, true)]
+    public void FullCorners(int side, bool house)
+    {
+        Board a = new(16, 12) { Turn = house ? 3 - side : side };
+        P last = new(16, 4), target = new(15, 6);
+        var rim = a.LegalMoves().Where(p => p.X is 0 or 16 || p.Y is 0 or 12).ToArray();
+        foreach (var p in rim) a.Stones[p] = side;
+        if (!house) { a.Stones.Remove(last); a.Stones[target] = 3 - side; }
+        Assert.True(a.Play(house ? target : last));
+        var z = Assert.Single(a.Zones);
+        Assert.Equal(rim.Length, z.Path.Length);
+        Assert.True(rim.ToHashSet().SetEquals(z.Path));
+        Assert.Equal(15 * 11, z.Inside.Length);
+        Assert.Equal(1, a.Score(side));
+        Assert.All(rim, p => Assert.Equal(side, a.Active(p)));
+    }
+    [Fact]
+    public void MissingOrInactiveCorners()
+    {
+        var a = Set(2, [mid, new(4, 2)], [.. loop, new(2, 2)]);
+        a.Off[new(2, 2)] = 1;
+        a.Play(end);
+        Assert.Equal(4, Assert.Single(a.Zones).Path.Length);
+        Assert.Equal(1, a.Score(2));
     }
     [Fact]
     public void A06()
