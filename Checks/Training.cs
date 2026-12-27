@@ -44,6 +44,22 @@ partial class Run
             await Until(() => panel.IsEnabled, "toggle");
         }
         await Enter("Звезда");
+        await Press("Поле · 16 × 12");
+        await Press("Лист А4"); await Press("Отмена");
+        await Press("Поле · 16 × 12"); await Press("Свой размер");
+        var fields = Find<TextBox>().Where(t=>t.IsVisible).ToArray();
+        fields[0].Text="3"; fields[1].Text="201";
+        Check(Button("Выбрать")==null && Button("Начать тренировку")==null,"invalid size or modal");
+        fields[0].Text="37"; fields[1].Text="25";
+        await Shot("TrainingSize"); await Press("Выбрать");
+        await Press("Начать тренировку");
+        await Until(()=>Find<Paper>().Length==1,"custom training");
+        Check(BoardView.B.W==37 && BoardView.B.H==25,"custom size");
+        await Press("Завершить партию"); await Press("Завершить");
+        await Shot("Draw"); await Press("Реванш");
+        await Until(()=>Find<Paper>().Length==1,"rematch");
+        Check(BoardView.B.W==37 && BoardView.B.H==25,"rematch size");
+        await Press("В меню"); await Press("Тренировка");
         Check(Has("3 · Следопыт") && Warn().IsChecked == false, "initial");
         var first = Button(Rival.All[0].Title)!;
         first.Focus();
@@ -58,9 +74,11 @@ partial class Run
         }
         await Press("8 · Средний"); await Toggle(); window.Close();
         await Enter("Кедр"); Check(Has("3 · Следопыт"), "independent");
+        Check(Button("Поле · 16 × 12")!=null,"separate board settings");
         await Press("8 · Средний"); Check(Warn().IsChecked == false, "independent warnings");
         await Press("1 · Начальный"); await Toggle(); window.Close();
         await Enter("Звезда"); Check(Has("8 · Средний") && Warn().IsChecked == true, "restart");
+        Check(Button("Поле · 37 × 25")!=null && db.Load().W==59,"size restart / family isolation");
         await Press("В меню");
         foreach (int n in new[] { 1, 8, 10 })
         {
@@ -77,6 +95,28 @@ partial class Run
         }
         window.Close();
         await Enter("Кедр"); Check(Has("1 · Начальный") && Warn().IsChecked == false, "second restart");
+        string current = "Поле · 16 × 12";
+        foreach (var (name,w,h) in new[] {
+            ("Среднее",32,24), ("Лист А4",59,42), ("Большое",80,60),
+            ("Свой размер",4,4), ("Свой размер",200,200), ("Учебное",16,12) })
+        {
+            await Press(current); await Press(name);
+            if(name=="Свой размер")
+            {
+                var inputs=Find<TextBox>().Where(t=>t.IsVisible).ToArray();
+                inputs[0].Text=w.ToString(); inputs[1].Text=h.ToString();
+            }
+            await Press("Выбрать");
+            current=$"Поле · {w} × {h}";
+            Check(Button(current)!=null,"size label");
+            await Press("Начать тренировку");
+            await Until(()=>Find<Paper>().Length==1,"training board");
+            Check(BoardView.B.W==w && BoardView.B.H==h,name);
+            await Move(new(1,1));
+            await Until(()=>BoardView.B.Moves.Count==2,"reply "+name);
+            await Press("В меню"); await Press("Тренировка");
+        }
+        Check(db.Load().W==59 && db.Load().H==42,"family dimensions");
         window.Close();
         Console.WriteLine("Training profiles, warnings, legacy 0/1/2, A4, 200 OK");
     }

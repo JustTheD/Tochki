@@ -18,6 +18,8 @@ public record Player(string Id, string Name, int Face)
     public Dictionary<string, int> Stars { get; init; } = [];
     public HashSet<string> Events { get; init; } = [];
     public int Style { get; set; }
+    public int TrainingWidth { get; set; } = 16;
+    public int TrainingHeight { get; set; } = 12;
     public int? TrainingId { get; set; }
     public Dictionary<int,bool> Warnings { get; init; } = [];
     public bool Warn(Rival rival) => Warnings.GetValueOrDefault(rival.Id, rival.Number == 1);

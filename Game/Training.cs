@@ -10,7 +10,7 @@ public partial class Shell
         Label("Выбери соперника", 84, 105, 800, 88, 42);
         Tabs(0);
         Btn("Звук",620,122,122,56,()=>AudioPanel(Training));
-        Label("16 × 12",1160,533,150,44,21,Muted,true);
+
         var buttons = new List<Button>();
         Card(84, 510, 1272, 218);
         Face(1, 108, 519, 196);
@@ -70,8 +70,9 @@ public partial class Shell
         }
         var active = F.Games.FirstOrDefault(g => !g.Done && g.Red.Id == player && g.Opponent() != null);
         if (active != null)
-            Btn("Продолжить • " + active.BlueLabel(), 495, 777, 430, 60, () => Open(active.Id), size: 17);
-        MainBtn("Начать тренировку", 941, 777, 415, () => StartGame(16, 12, selected.Id, rival: selected));
+            Btn("Продолжить • " + active.BlueLabel(), 472, 777, 336, 60, () => Open(active.Id), size: 17);
+        Btn($"Поле · {Me.TrainingWidth} × {Me.TrainingHeight}", 820, 777, 238, 60, TrainingSize, size: 21);
+        MainBtn("Начать тренировку", 1070, 777, 286, () => StartGame(Me.TrainingWidth, Me.TrainingHeight, selected.Id, rival: selected));
         void Refresh()
         {
             foreach (var level in Rival.All)

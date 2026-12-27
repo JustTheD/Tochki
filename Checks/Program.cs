@@ -352,7 +352,7 @@ partial class Run
             var app = new Application { ShutdownMode = ShutdownMode.OnExplicitShutdown };
             app.Startup += async (_, _) =>
             {
-                try { Console.WriteLine($"WPF PID {Environment.ProcessId}"); if(args.Contains("gallery"))await Gallery();else if(args.Contains("coach"))await CoachWindow();else if(args.Contains("drills"))await Drills();else if(args.Contains("training")) await Training(); else if(args.Contains("practice")) await Practice(); else await Exercise(); app.Shutdown(0); }
+                try { Console.WriteLine($"WPF PID {Environment.ProcessId}"); if(args.Contains("gallery"))await Gallery();else if(args.Contains("dialogs"))await Dialogs();else if(args.Contains("coach"))await CoachWindow();else if(args.Contains("drills"))await Drills();else if(args.Contains("training")) await Training(); else if(args.Contains("practice")) await Practice(); else await Exercise(); app.Shutdown(0); }
                 catch (Exception e) { Console.WriteLine(e); app.Shutdown(1); }
             };
             return app.Run();

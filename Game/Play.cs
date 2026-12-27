@@ -8,7 +8,7 @@ public partial class Shell
         Label("Размер поля", 60, 113, 655, 72, 41);
         Label("Пример позиции", 740, 120, 223, 60, 20, Muted, true);
         Label("Выбери поле", 993, 117, 395, 67, 29);
-        (int w, int h, string name)[] sizes = [(16, 12, "Учебное"), (32, 24, "Среднее"), (59, 42, "Лист А4"), (80, 60, "Большое"), (F.W, F.H, "Свой размер")];
+        var sizes = FieldSizes(F.W, F.H);
         int pick = Array.FindIndex(sizes, s => s.w == F.W && s.h == F.H);
         int w = F.W, h = F.H;
         var left = Put(new Canvas(), 54, 200, 900, 660);
@@ -17,7 +17,6 @@ public partial class Shell
         var cross = Label("×", 1156, 640, 62, 54, 30, Muted, true);
         var tip = Label("", 992, 698, 390, 88, 19, Muted, false, null, true);
         var start = MainBtn("Начать партию", 989, 801, 395, () => StartGame(w, h, -1));
-        Button? resume = null;
         Button[] rows = new Button[5];
         void Preview()
         {
@@ -37,7 +36,7 @@ public partial class Shell
         }
         void Choose(int n)
         {
-            pick = n; if (resume != null) resume.Visibility = n == 4 ? Visibility.Hidden : Visibility.Visible;
+            pick = n;
             for (int i = 0; i < 5; i++)
             {
                 rows[i].Content = (i == n ? "◉   " : "○   ") + sizes[i].name + (i == 4 ? "" : $"       {sizes[i].w} × {sizes[i].h}");
@@ -54,7 +53,7 @@ public partial class Shell
         }
         tx.TextChanged += (_, _) => Preview(); ty.TextChanged += (_, _) => Preview(); Choose(pick);
         var active = F.Games.FirstOrDefault(g => !g.Done && g.Bot < 0 && Pick.Contains(g.Red.Id) && Pick.Contains(g.Blue.Id));
-        if (active != null) { resume = Btn("Продолжить • ход " + (active.Moves.Count + 1), 990, 640, 392, 55, () => Open(active.Id)); Choose(pick); }
+        if (active != null) Btn("Продолжить • ход " + (active.Moves.Count + 1), 370, 122, 355, 55, () => Open(active.Id));
     }
     async void StartGame(int w, int h, int bot, string? red = null, string? blue = null, Rival? rival = null,string? theme=null,bool? strategy=null)
     {
@@ -123,6 +122,7 @@ public partial class Shell
             {
                 danger=null;Pencil(b,next,b.Turn==2&&rival!=null,ct);
                 b = next; m = F.Game(id); view.Show(b); Sound.Stop();entered=false;busy=false; Draw();
+                if (m.Done) ResultDialog(m, Rematch, () => Replay(id, b.Moves.Count));
             }
             else if (m.Bot >= 0 && b.Turn == 2)
             {
@@ -131,6 +131,7 @@ public partial class Shell
             }
             busy = false;
         }
+        void Rematch() => StartGame(m.W, m.H, m.Bot, m.Red.Id, m.Blue.Id, rival, m.Theme, m.Strategic);
         void Draw()
         {
             right.Children.Clear();
@@ -154,13 +155,17 @@ public partial class Shell
                 last = (z.Side == 1 ? "Красные" : "Синие") + " • захват +" + z.Taken;
             var info = Label(last, 23, 493, 356, 68, 20, Muted, false, right, true);
             Btn(m.Done ? "Разбор партии" : "История ходов", 0, 602, 400, 64, () => Replay(id, b.Moves.Count), Pale, Blue, 23, right);
-            if (m.Done) MainBtn("Реванш", 0, 692, 400, () => StartGame(m.W, m.H, m.Bot, m.Red.Id, m.Blue.Id, rival,m.Theme,m.Strategic), right);
+            if (m.Done) MainBtn("Реванш", 0, 692, 400, Rematch, right);
             else Btn("Завершить партию", 0, 690, 400, 62, async () =>
             {
                 if (bot || busy || view.Animating) return;
                 foreach (var s in m.Bot < 0 ? new[] { m.Red, m.Blue } : new[] { m.Red })
-                    if (MessageBox.Show(s.Name + ", завершить партию?", s == m.Red ? "Красные" : "Синие", MessageBoxButton.YesNo) != MessageBoxResult.Yes) return;
-                if (await Save(f => f.Commit(f.Game(id), b, true))) { m = F.Game(id); Draw(); }
+                    if (!await ConfirmEnd(m, s) || ct.IsCancellationRequested) return;
+                if (await Save(f => f.Commit(f.Game(id), b, true)))
+                {
+                    m = F.Game(id); Draw();
+                    ResultDialog(m, Rematch, () => Replay(id, b.Moves.Count));
+                }
             }, "#EDF4FA", Blue, 22, right);
             if(m.Done&&rival!=null){
                 SayEvent("result",info,true);

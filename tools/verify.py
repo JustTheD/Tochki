@@ -38,7 +38,7 @@ with tempfile.TemporaryDirectory(prefix='Проверка содержимого
 if '--quick' in sys.argv: sys.exit(0)
 run('dotnet','run','--project','Checks','-c','Release','--no-restore')
 run('dotnet','run','--project','Checks','-c','Release','--no-build','--','external')
-for scenario in ('practice','training','portable'):
+for scenario in ('practice','training','dialogs','portable'):
     run('dotnet','run','--project','Checks','-c','Release','--no-build','--',scenario)
 if len(sys.argv)>1:
     run('dotnet','run','--project','Checks','-c','Release','--no-build','--','compat',str(Path(sys.argv[1]).resolve()))

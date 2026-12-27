@@ -105,7 +105,7 @@ public partial class Shell
         Label("Звук и движение", 284, 188, 810, 68, 38);
         Label("Общая громкость речи", 284, 286, 400, 58, 27);
         var slider = Put(new Slider { Minimum = 0, Maximum = 1, Value = F.Volume, LargeChange = .1, TickFrequency = .1 }, 680, 300, 430, 54);
-        var calm = Put(new CheckBox { Content = "Сократить анимацию захвата", IsChecked = F.Calm, FontSize = 24, Foreground = C(Ink) }, 284, 388, 790, 68);
+        var calm = Put(new CheckBox { Content = "Сократить анимацию захвата и победы", IsChecked = F.Calm, FontSize = 24, Foreground = C(Ink) }, 284, 388, 790, 68);
         Label("Точки   •   Для личной некоммерческой игры\nSilero Models, snakers4, v5_6_ru • Соня — xenia, робот — aidar.\nУсловия использования в файле Silero-LICENSE.txt", 284, 460, 872, 138, 22, Muted, false, null, true);
         Btn("Послушать", 284, 645, 320, 62, () => Sound.Play("hello", slider.Value));
         MainBtn("Сохранить", 700, 645, 410, async () => { var v = slider.Value; var c = calm.IsChecked == true; if (await Save(f => { f.Volume = v; f.Calm = c; })) Profiles(); });

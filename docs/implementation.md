@@ -22,15 +22,15 @@
 |---|---|---|---|
 | Геометрия | Обход граней, расширение диагоналей через активные внешние углы, домики и перезахват | Core/Board.cs | Tests/Rules.cs |
 | Ходы | Один движок для реальной и пробной позиции, копирование и повтор | Core/Board.cs, Core/Family.cs | A06, A07 |
-| Сеанс | Асинхронная загрузка, сохранение, навигация, отмена задач | Game/App.cs | Checks/Program.cs |
+| Сеанс | Загрузка, сохранение, отмена задач, сообщения об ошибках | Game/App.cs, Game/Dialogs.cs | Checks/Program.cs, Checks/Dialogs.cs |
 | Профили | Выбор и смена одного из 14 портретов, имя, настройки, звёзды и рамки | Game/Menu.cs | A07, B03 |
 | Поле | Рисование, привязка, масштабирование, мини-карта и анимация | Game/Paper.cs | Checks/Program.cs, Camera |
-| Матч | Выбор сетки, совмещение ввода со счётом, бот, завершение и реванш | Game/Play.cs | Checks/External.cs |
+| Матч | Подтверждение игроков, итог при сохранении или заполнении поля, кубок с учётом Calm, разбор и реванш | Game/Play.cs, Game/Dialogs.cs | Checks/Dialogs.cs, Checks/External.cs |
 | Школа | После показа игрок проходит все пары ходов с подсветкой, затем самостоятельно на отражённом поле. В «Задачках» тот же путь. Ошибку можно исправить на месте, красные отвечают и на вилку, и при размене | Core/School.cs, Game/LessonView.cs | Checks/Program.cs, PlayRoute и ContinueFork |
 | Задачки | Текущий и пройденные уроки с вариантами, личные моменты, сначала нерешённые, переход к следующей и повтор | Core/Practice.cs, Game/History.cs, Game/LessonView.cs | Checks/Practice.cs, REG-01–10 |
 | Контент | Генерация позиций, отражений и реплик | tools/course.py, assets/course.json, examples/voice.ru.json | Tests/SchoolTests.cs |
 | Тактика | Проверка цели, перебор ответов на вилку и эталонные алгоритмы | Core/School.cs | B01, C01, C02 |
-| Тренировка | Десять уровней, стиль и предупреждения по профилю и уровню, продолжение и реванш | Core/Rival.cs, Game/Training.cs, Game/Play.cs | Tests/TrainingTests.cs, Checks/Training.cs |
+| Тренировка | Десять уровней, стиль и предупреждения по профилю и уровню. Размер по игроку (16 × 12, общие пресеты, 4–200), продолжение и реванш сохраняют поле матча | Core/Family.cs, Game/Training.cs, Game/TrainingSize.cs | Tests/TrainingTests.cs, Checks/Training.cs |
 | Стратегия | Уровни 8–10, углубление с отсечениями, разница очков, отмена и резерв | Core/Strategy.cs, Game/Training.cs | Tests/StrategyTests.cs, tools/Ladder/Arena.cs |
 | Навыки | Первые решения, повтор, отдельные игровые события, совет и серия из трёх задач | Core/Coach.cs, Game/Skills.cs | Tests/CoachTests.cs, Checks/Coach.cs |
 | Приёмы | Две цели, показ, отработка с ответами Rival, нумерованный повтор, серии и ошибки профиля | Core/Drills.cs, Game/Catalog.cs, Game/Episode.cs | Tests/DrillTests.cs, Checks/Drills.cs |

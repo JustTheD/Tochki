@@ -35,15 +35,16 @@ public partial class Shell : Window
     public static void Main()
     {
         Application app = new();
-        app.DispatcherUnhandledException += (_, e) => { MessageBox.Show(e.Exception.Message, "Точки • Ошибка"); e.Handled = true; };
-        app.Run(new Shell());
+        var shell = new Shell();
+        app.DispatcherUnhandledException += (sender, e) => { e.Handled = true; _ = shell.Notice("Ошибка игры", e.Exception.Message); };
+        app.Run(shell);
     }
     readonly LibraryViewModel vm = new();
     Family F => vm.Data;
     Player Me => vm.Me;
     List<string> Pick => vm.Selected;
     Voice Sound => vm.Sound;
-    Canvas screen = new();
+    readonly Canvas screen = new(), host = new() { Width = 1440, Height = 900 };
     CancellationTokenSource life = new();
     bool saving;
     const string Ink = "#203654", Blue = "#215FD0", Muted = "#577394", Pale = "#E7F0FD", White = "#FFFFFF", Gold = "#C37600", Green = "#078871", Red = "#D43030";
@@ -59,7 +60,8 @@ public partial class Shell : Window
         WindowStartupLocation = WindowStartupLocation.CenterScreen; Background = C("#EDF4FA");
         FontFamily = new FontFamily("Segoe UI"); UseLayoutRounding = true;
         TextOptions.SetTextFormattingMode(this, TextFormattingMode.Ideal);
-        Content = new Viewbox { Child = screen, Stretch = Stretch.Uniform };
+        Content = new Viewbox { Child = host, Stretch = Stretch.Uniform };
+        host.Children.Add(screen);
         screen.Width = 1440; screen.Height = 900; screen.Background = Background;
         Loaded += async (_, _) => await Init();
         Closing += (_, e) => { if (saving) { e.Cancel = true; return; } life.Cancel(); vm.Sound?.Stop(); StopEffects(); };
@@ -84,9 +86,9 @@ public partial class Shell : Window
             try { await vm.Load(path); break; }
             catch (Exception e)
             {
-                if (MessageBox.Show("Не удалось открыть данные в папке " + path + "\n" + e.Message + "\nВыбрать другую папку данных на этот запуск?", Title, MessageBoxButton.YesNo) != MessageBoxResult.Yes) { Close(); return; }
+                if (!await Notice("Не удалось открыть данные", path + "\n" + e.Message + "\nВыбрать другую папку на этот запуск?", "Выбрать папку")) { Close(); return; }
                 var dialog = new Microsoft.Win32.OpenFolderDialog();
-                if (dialog.ShowDialog() != true) { Close(); return; }
+                if (dialog.ShowDialog(this) != true) { Close(); return; }
                 path = dialog.FolderName;
             }
         }
@@ -95,10 +97,13 @@ public partial class Shell : Window
     async Task<bool> Save(Action<Family> edit)
     {
         if (saving) return false;
-        saving = true; screen.IsEnabled = false;
+        saving = true; host.IsEnabled = false;
+        string error;
         try { await vm.Update(edit); return true; }
-        catch (Exception e) { MessageBox.Show("Изменения не сохранены. Повторите действие.\n" + e.Message, Title); return false; }
-        finally { saving = false; screen.IsEnabled = true; }
+        catch (Exception e) { error = e.Message; }
+        finally { saving = false; host.IsEnabled = true; }
+        await Notice("Изменения не сохранены", error);
+        return false;
     }
     T Put<T>(T el, double x, double y, double w, double h, Canvas? parent = null) where T : FrameworkElement
     {
@@ -170,10 +175,10 @@ public partial class Shell : Window
         }
         if (style > 0) Label(new[] { "", "★", "◆", "✦", "✿", "♛", "🏆" }[style], x + size * .7, y, size * .33, size * .36, size * .27, Gold, true, parent);
     }
-    TextBox Input(string title, string text, double x, double y, double w, int max = 18)
+    TextBox Input(string title, string text, double x, double y, double w, int max = 18, Canvas? parent = null)
     {
-        Box(x, y, w, 58, White, 15, "#CBDBED");
-        var t = Put(new TextBox { Text = text, MaxLength = max, VerticalContentAlignment = VerticalAlignment.Center, BorderThickness = new(0), Foreground = C(Ink), FontSize = 25, FontWeight = FontWeights.SemiBold }, x + 12, y + 6, w - 24, 46);
+        Box(x, y, w, 58, White, 15, "#CBDBED", parent);
+        var t = Put(new TextBox { Text = text, MaxLength = max, VerticalContentAlignment = VerticalAlignment.Center, BorderThickness = new(0), Foreground = C(Ink), FontSize = 25, FontWeight = FontWeights.SemiBold }, x + 12, y + 6, w - 24, 46, parent);
         AutomationProperties.SetName(t, title); return t;
     }
     void Page(string title, Action? back = null, string caption = "В меню", bool user = false)

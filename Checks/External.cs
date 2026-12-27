@@ -68,7 +68,7 @@ static class External
         void Confirm(string title, bool yes = true)
         {
             Get(title);
-            Click(yes ? "Да" : "Нет");
+            Click(yes ? "Завершить" : "Играть дальше");
         }
         void PlayAt(int dx, int dy)
         {
@@ -112,7 +112,7 @@ static class External
             PlayAt(2, 0); Get("Ход 7");
             PlayAt(1, -1); Get("Ход 9");
             Click("Завершить партию"); Confirm("Красные");
-            Get("Победа • Луч"); Click("Разбор партии"); Get("★ 7", true);
+            Get("Победитель"); Get("Луч"); Click("Разбор партии"); Get("★ 7", true);
             Click("В меню"); Click("Мои награды"); Get("Первый захват", false, true);
             Click("В меню"); Click("Разбор партий"); Click("Луч  1 : 0  1 · Начальный"); Get("★ 7", true);
             Click("В меню"); Click("Задачки"); Get("Решено 1 из 2");
@@ -141,6 +141,12 @@ static class External
                     Click("Продолжить • "+level.Title); Get(title); Get("Ход 3"); Click("В меню");
                 }
             }
+            Click("Тренировка"); Click("Поле · 16 × 12"); Click("Большое"); Click("Выбрать");
+            Get("Поле · 80 × 60"); Click("Начать тренировку"); Get("80 × 60",true);
+            Click("Завершить партию"); Confirm("Красные"); Get("Ничья"); Click("Реванш"); Get("Ход 1");
+            var saved = new Store(Path.Combine(folder,"data")).Load();
+            if(saved.Games.Take(2).Any(g=>g.W!=80 || g.H!=60)) throw new Exception("size lost");
+            Console.WriteLine("EXE 80x60 training and rematch OK");
         }
         void Alerts(){
             var store=new Store(Path.Combine(folder,"data"));
@@ -347,8 +353,8 @@ static class External
             if(upgrade>0){
                 string version=FileVersionInfo.GetVersionInfo(exe).FileVersion!;
                 Console.WriteLine("Version "+version);
-                if (upgrade == 2 ? !version.StartsWith("1.7.1.") :
-                    !(version.StartsWith("1.4.0") || version.StartsWith("1.6.0") || version.StartsWith("1.7.0."))) throw new Exception(version);
+                if (upgrade == 2 ? !version.StartsWith("1.8.0.") :
+                    !(version.StartsWith("1.4.0") || version.StartsWith("1.6.0") || version.StartsWith("1.7.0.") || version.StartsWith("1.7.1."))) throw new Exception(version);
                 Launch();
                 if(upgrade==1)Create("Огонёк");else Click("Огонёк");
                 Click("Продолжить  →");Click("Тренировка");
@@ -396,7 +402,7 @@ static class External
                 }
             });
             Launch(); Click("Искра"); Click("Кристалл"); Click("Играть вдвоём  →"); Click("Продолжить • ход 10");
-            Click("Завершить партию"); Confirm("Красные"); Confirm("Синие"); Get("Победа • Искра"); Click("Разбор партии");
+            Click("Завершить партию"); Confirm("Красные"); Confirm("Синие"); Get("Победитель"); Get("Искра"); Click("Разбор партии");
             Click("Захват 7", true); Click("Показать решение"); Click("Сравнить с партией"); Get("Ход 7 из 9", true); Click("»"); Get("Ход 9 из 9", true); End();
             var after = store.Load();
             if (after.Games[0].Id != f.Games[0].Id || !after.Games[0].Moves.SequenceEqual(f.Games[0].Moves) || after.Tasks.Count != 3 || after.Games[0].R != 1 || !after.Games[0].Done) throw new Exception("review mutated game");
@@ -404,7 +410,7 @@ static class External
             Console.WriteLine("Win, replay, review, personal task after restart OK");
             var bytes = File.ReadAllBytes(db);
             File.SetAttributes(db, FileAttributes.ReadOnly);
-            Launch(); Get("Не удалось открыть данные", true); Click("Нет"); process.WaitForExit(3000);
+            Launch(); Get("Не удалось открыть данные", true); Click("Закрыть игру"); if (!process.WaitForExit(3000)) throw new Exception("Close failed");
             File.SetAttributes(db, FileAttributes.Normal);
             if (!File.ReadAllBytes(db).SequenceEqual(bytes)) throw new Exception("read-only DB changed");
             Console.WriteLine("Read-only database preserved OK");
