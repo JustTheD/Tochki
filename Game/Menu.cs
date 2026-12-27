@@ -63,19 +63,23 @@ public partial class Shell
         var error = Label("", 1030, 653, 310, 40, 18, Red);
         input.TextChanged += (_, _) => error.Text = "";
         var preview = Put(new Canvas(), 1020, 236, 326, 306);
-        Border[] frames = new Border[8];
+        var frames = new Dictionary<int, Border>();
         void Select(int i)
         {
             choice = i; preview.Children.Clear(); Face(i, 13, 0, 300, preview, player?.Style ?? 0);
-            for (int j = 0; j < 8; j++) frames[j].BorderBrush = j == i ? C(Blue) : Brushes.Transparent;
+            foreach (var (id, frame) in frames)
+                frame.BorderBrush = id == i ? C(Blue) : Brushes.Transparent;
         }
-        for (int i = 0; i < 8; i++)
+        int slot = 0;
+        for (int i = 0; i < names.Length; i++)
         {
-            int k = i, x = 74 + i % 4 * 224, y = 212 + i / 4 * 304;
-            Card(x, y, 204, 280); frames[i] = Box(x, y, 204, 280, White, 26, Blue);
-            Face(i, x + 14, y + 26, 176);
-            Label(names[i], x, y + 204, 204, 66, 21, Ink, true);
-            Tap(names[i], x, y, 204, 280, () => Select(k));
+            if (i == 8) continue; // Соня остаётся учителем. Номера старых портретов хранятся в партиях.
+            int k = i, x = 70 + slot % 5 * 182 + (slot >= 10 ? 91 : 0), y = 200 + slot / 5 * 211;
+            slot++;
+            Card(x, y, 170, 194); frames[i] = Box(x, y, 170, 194, White, 26, Blue);
+            Face(i, x + 14, y + 8, 142);
+            Label(names[i], x + 2, y + 150, 166, 40, i < 8 ? 20 : 15, Ink, true);
+            Tap(names[i], x, y, 170, 194, () => Select(k));
         }
         Select(choice);
         MainBtn(player == null ? "Создать профиль" : "Сохранить", 1030, 699, 306, async () =>

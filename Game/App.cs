@@ -48,8 +48,9 @@ public partial class Shell : Window
     bool saving;
     const string Ink = "#203654", Blue = "#215FD0", Muted = "#577394", Pale = "#E7F0FD", White = "#FFFFFF", Gold = "#C37600", Green = "#078871", Red = "#D43030";
     static Brush C(string s) => Paper.Paint(s);
-    static string[] faces = ["builder", "robot", "fox", "pilot", "knight", "scout", "dragon", "guardian", "sonya"];
-    static string[] names = ["Строитель", "Робот", "Лиса", "Пилот", "Рыцарь", "Следопыт", "Дракоша", "Страж"];
+    static string[] faces = ["builder", "robot", "fox", "pilot", "knight", "scout", "dragon", "guardian", "sonya", "rider1", "rider2", "rider3", "rider4", "rider5", "rider6"];
+    static string[] names = ["Строитель", "Робот", "Лиса", "Пилот", "Рыцарь", "Следопыт", "Дракоша", "Страж", "",
+        "Королевский страж", "Огненная атака", "Ожившая фигурка", "Кубический рыцарь", "Покоритель миров", "Повелитель лавы"];
     static string[] tones = ["#FFECE4", "#DDF1FF", "#E0F5EF", "#F2EBFF", "#E3F0FF", "#FCEFDA", "#F1E9FF", "#E5FAEF", "#FFFDF6"];
     BitmapImage[] portraits = [];
     public Shell()
@@ -153,8 +154,20 @@ public partial class Shell : Window
     }
     void Face(int index, double x, double y, double size, Canvas? parent = null, int style = 0)
     {
-        if (index != 8) Box(x + size * .04, y + size * .07, size * .92, size * .92, tones[index], size, style == 0 ? null : style % 2 == 1 ? "#F2A625" : Green, parent);
-        Put(new Image { Source = portraits[index], Stretch = Stretch.Uniform, IsHitTestVisible = false }, x, y, size, size, parent);
+        if (index >= 9)
+        {
+            Box(x, y, size, size, White, size, style == 0 ? null : style % 2 == 1 ? "#F2A625" : Green, parent);
+            double inset = style == 0 ? 0 : 4;
+            double width = size - 2 * inset;
+            var center = new Point(width / 2, width / 2);
+            Put(new Image { Source = portraits[index], Stretch = Stretch.Uniform, IsHitTestVisible = false,
+                Clip = new EllipseGeometry(center, center.X, center.Y) }, x + inset, y + inset, width, width, parent);
+        }
+        else
+        {
+            if (index != 8) Box(x + size * .04, y + size * .07, size * .92, size * .92, tones[index], size, style == 0 ? null : style % 2 == 1 ? "#F2A625" : Green, parent);
+            Put(new Image { Source = portraits[index], Stretch = Stretch.Uniform, IsHitTestVisible = false }, x, y, size, size, parent);
+        }
         if (style > 0) Label(new[] { "", "★", "◆", "✦", "✿", "♛", "🏆" }[style], x + size * .7, y, size * .33, size * .36, size * .27, Gold, true, parent);
     }
     TextBox Input(string title, string text, double x, double y, double w, int max = 18)

@@ -3850,5 +3850,41 @@
     "ms": 4425,
     "signature": "9268b20247f0296d3ca444726ea8a2333ca411cb091de76a2a22b59583683b04",
     "sha256": "a883473a2180950a9136928a0224885bb7c47c8d124f4fc31fcfbf3bb1014f18"
+  },
+  "ladder.attack": {
+    "text": "Закрой один выход, чтобы красным пришлось продолжить цепочку.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.attack.wav",
+    "ms": 3500,
+    "signature": "00c21e496d4c4d12afb3f8a5ee4a3c505970e1ad8b550a6f7d18cf07c206e976",
+    "sha256": "fdfd74a18f20a6866aeed542a06aec21434d73e2eb15ce3836af55ddb497b4f2"
+  },
+  "ladder.defend": {
+    "text": "Красные грозят захватом. Выведи синие точки через разрыв.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.defend.wav",
+    "ms": 3788,
+    "signature": "47f7d1aeedf7f88b0fae5cad452a575d650a98955bb8055b6e83653d419ed313",
+    "sha256": "ad46f3a5cc1cab7fc936c9a5b0e085c83b85267f647364f42b9abb93ee36f888"
+  },
+  "ladder.miss": {
+    "text": "У красных осталось слишком много выходов. Попробуй закрыть один из них.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.miss.wav",
+    "ms": 4200,
+    "signature": "35338ad910a77f32906c6d0c1615a95924680056192a1fb40bbfb407c32bd52b",
+    "sha256": "8df2c36c730979ed620a67843ed39b7bdb6be41be0d25ebf08ef994fb52e7ed0"
+  },
+  "ladder.blocked": {
+    "text": "Красные всё ещё могут замкнуть контур. Найди разрыв и займи его первым.",
+    "speaker": "xenia",
+    "event": "school",
+    "file": "ladder.blocked.wav",
+    "ms": 4612,
+    "signature": "59258f604e3a509d1b7ae9f3652aca617bd8f2f4f0e425c00d482469c22d007d",
+    "sha256": "6f2898e3b135ec0172a535ee21f41ef37953abcce924a99a603a02f639b38390"
   }
 }

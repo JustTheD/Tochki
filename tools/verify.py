@@ -23,7 +23,7 @@ with tempfile.TemporaryDirectory(prefix='Проверка содержимого
         z.extractall(tmp)
     for name in ['Tochki.exe','e_sqlite3.dll','coreclr.dll','PresentationFramework.dll','Запуск.txt','Silero-LICENSE.txt','THIRD_PARTY_NOTICES.md','LICENSE','licenses/Microsoft.Data.Sqlite.txt']:
         assert (tmp/name).is_file()
-    assert len(list(tmp.glob('characters/*.png')))==9 and len(list(tmp.glob('effects/*.wav')))==8
+    assert len(list(tmp.glob('characters/*.png')))==15 and len(list(tmp.glob('effects/*.wav')))==8
     for f in (root/'assets').rglob('*'):
         if f.is_file():assert (tmp/f.relative_to(root/'assets')).read_bytes()==f.read_bytes()
     assert [p.name for p in tmp.rglob('*.exe')]==['Tochki.exe']

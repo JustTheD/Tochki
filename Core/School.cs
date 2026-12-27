@@ -19,6 +19,31 @@ public record Lesson(string Id, string Name, int Chapter, string Kind, int Count
         return b;
     }
     public static P Point(int[] p) => new(p[0], p[1]);
+    public int Pairs => (Sequence?.Length ?? 0) / 2;
+    public P NextStep(Board board) => Sequence!.Where((_, i) => i % 2 == 0)
+        .Select(s => Point(s.At)).First(board.Legal);
+
+    // Сохраняем рисунок урока и ответы красных. Другой порядок допустим,
+    // если до самого конца остаётся рабочее продолжение.
+    public Attempt TryStep(Board board, int pair, P move, CancellationToken ct = default)
+    {
+        var after = board.Copy();
+        if (!after.Play(move) || after.Zones.Count != 0 ||
+            !Sequence!.Where((_, i) => i % 2 == 0).Any(s => Point(s.At) == move))
+            return new(false, after);
+        var reply = Point(Sequence![pair * 2 + 1].At);
+        if (Kind == "save" ? Tactics.Win(after, 1, ct) != null : Tactics.Win(after, 2, ct) == null)
+            return new(false, after);
+        var next = after.Copy();
+        if (!next.Play(reply) || next.Zones.Count != 0) return new(false, after);
+        if (pair + 1 < Pairs)
+        {
+            if ((Tactics.Win(next, Kind == "save" ? 1 : 2, ct) != null) != (Kind == "save"))
+                return new(false, after);
+            if (!TryStep(next, pair + 1, NextStep(next), ct).Success) return new(false, after);
+        }
+        return new(true, after, reply);
+    }
     public Board Start()
     {
         Board b = new(Cells[0], Cells[1]) { Turn = Turn };

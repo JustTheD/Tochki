@@ -3363,6 +3363,50 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       8,
+       4
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       6,
+       4
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       6,
+       3
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       6,
+       5
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       6,
+       6
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       5,
+       5
+      ],
+      "voice": "ladder.run"
+     }
     ]
    },
    "sequence": [
@@ -3579,6 +3623,50 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       9,
+       6
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       7,
+       5
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       7,
+       4
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       6,
+       5
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       5,
+       5
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       6,
+       4
+      ],
+      "voice": "ladder.run"
+     }
     ]
    },
    "sequence": [
@@ -3795,6 +3883,50 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       7,
+       4
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       7,
+       5
+      ],
+      "voice": "ladder.chase"
+     },
+     {
+      "at": [
+       6,
+       4
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       5,
+       4
+      ],
+      "voice": "ladder.chase"
+     },
+     {
+      "at": [
+       6,
+       5
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       5,
+       5
+      ],
+      "voice": "ladder.chase"
+     }
     ]
    },
    "sequence": [
@@ -4043,6 +4175,22 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       9,
+       5
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       5,
+       4
+      ],
+      "voice": "ladder.run"
+     }
     ]
    },
    "sequence": [
@@ -4215,7 +4363,8 @@
      "show",
      "guided",
      "solo"
-    ]
+    ],
+    "sequence": []
    },
    "sequence": [],
    "intro": "ladder.gap"
@@ -4421,6 +4570,50 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       8,
+       3
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       9,
+       3
+      ],
+      "voice": "ladder.chase"
+     },
+     {
+      "at": [
+       8,
+       2
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       8,
+       1
+      ],
+      "voice": "ladder.chase"
+     },
+     {
+      "at": [
+       9,
+       2
+      ],
+      "voice": "ladder.escape"
+     },
+     {
+      "at": [
+       9,
+       1
+      ],
+      "voice": "ladder.chase"
+     }
     ]
    },
    "sequence": [
@@ -4677,6 +4870,22 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       9,
+       4
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       5,
+       3
+      ],
+      "voice": "ladder.run"
+     }
     ]
    },
    "sequence": [
@@ -4929,6 +5138,50 @@
      "show",
      "guided",
      "solo"
+    ],
+    "sequence": [
+     {
+      "at": [
+       10,
+       6
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       6,
+       3
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       6,
+       2
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       5,
+       3
+      ],
+      "voice": "ladder.run"
+     },
+     {
+      "at": [
+       4,
+       3
+      ],
+      "voice": "ladder.push"
+     },
+     {
+      "at": [
+       5,
+       2
+      ],
+      "voice": "ladder.run"
+     }
     ]
    },
    "sequence": [

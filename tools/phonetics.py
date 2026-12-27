@@ -57,7 +57,7 @@ def extend(lines):
         lines[key]=dict(id=key,text=text,event="coach")
     lines["compare"]=dict(id="compare",text="Сравни оба варианта. Сколько очков останется после ответа соперника?",event="compare")
     for row in lines.values(): mark(row)
-    assert len(lines)==428
+    assert len(lines)==432
     seen=set()
     for r in lines.values():
         key=re.sub('[^а-яё]','',r['text'].lower())

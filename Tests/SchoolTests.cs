@@ -5,6 +5,35 @@ public class SchoolTests
     public static string Assets => Environment.GetEnvironmentVariable("TOCHKI_ASSETS") ?? Path.GetFullPath("../../../../assets");
     public static Lesson[] All => Course.Load(Path.Combine(Assets, "course.json"));
     [Fact]
+    public void IndependentLaddersStartBeforeFirstMove()
+    {
+        var routes = All.Where(l => l.Sequence is { Length: > 0 }).ToList();
+        Assert.Equal(7, routes.Count);
+        foreach (var lesson in routes)
+        {
+            var solo = lesson.Solo!;
+            var start = solo.BeforeDemo();
+            Assert.Equal(lesson.BeforeDemo().Stones.Count, start.Stones.Count);
+            Assert.Equal(lesson.Sequence!.Select(s => new P(start.W - s.At[0], s.At[1])),
+                solo.Sequence!.Select(s => Lesson.Point(s.At)));
+            foreach (var route in new[] { lesson, solo })
+            {
+                var board = route.BeforeDemo();
+                for (int i = 0; i < route.Pairs; i++)
+                {
+                    Assert.False(route.TryStep(board, i, Lesson.Point(route.Sample)).Success);
+                    var step = route.TryStep(board, i, route.NextStep(board));
+                    Assert.True(step.Success, route.Id + " step " + i);
+                    Assert.Equal(i * 2, board.Moves.Count);
+                    board = step.After;
+                    Assert.True(board.Play(step.Reply!.Value));
+                }
+                Assert.Equal(route.Start().Stones, board.Stones);
+                Assert.True(Tactics.Try(board, Lesson.Point(route.Sample), route.Kind, route.Count).Success);
+            }
+        }
+    }
+    [Fact]
     public void B01()
     {
         var m = All[0].Start();

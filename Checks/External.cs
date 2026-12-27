@@ -347,7 +347,8 @@ static class External
             if(upgrade>0){
                 string version=FileVersionInfo.GetVersionInfo(exe).FileVersion!;
                 Console.WriteLine("Version "+version);
-                if(!version.StartsWith(upgrade==2?"1.6.0":"1.4.0"))throw new Exception(version);
+                if (upgrade == 2 ? !version.StartsWith("1.7.0") :
+                    !(version.StartsWith("1.4.0") || version.StartsWith("1.6.0"))) throw new Exception(version);
                 Launch();
                 if(upgrade==1)Create("Огонёк");else Click("Огонёк");
                 Click("Продолжить  →");Click("Тренировка");
@@ -367,7 +368,15 @@ static class External
             if(drills){Drills();return;}
             if (source != null) { Compatibility(source); return; }
             if (regression) { Progress(); return; }
-            Launch(); Create("Искра"); Click("Новый игрок"); Click("Лиса"); Create("Кристалл");
+            Launch(); Create("Искра");
+            Click("Изменить профили"); Click("Искра"); Click("Повелитель лавы"); Click("Сохранить");
+            Get("Изменить профили"); End();
+            Launch(); Click("Изменить профили"); Click("Искра"); Click("Сохранить");
+            Get("Изменить профили");
+            if (new Store(Path.Combine(folder, "data")).Load().People.Single().Face != 14)
+                throw new Exception("Rider lost on restart");
+            Console.WriteLine("A07 portable rider restart OK");
+            Click("Искра"); Click("Новый игрок"); Click("Лиса"); Create("Кристалл");
             Click("Играть вдвоём  →"); Click("Учебное"); Click("Начать партию");
             Click("Игровое поле"); Get("Ход 2"); End();
             Console.WriteLine("External start, first move, abrupt exit OK");

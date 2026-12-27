@@ -77,8 +77,9 @@ partial class Run
         {
             if (count != 0) await Press("Следующая задача");
             Check(Has(lesson.Name), "REG-02 " + lesson.Name);
+            await PlayRoute(lesson, false);
             await Move(Lesson.Point(lesson.Sample));
-            if (lesson.Kind == "fork") await ContinueFork();
+            if (lesson.Kind == "fork") await ContinueFork(lesson);
             await Until(() => Button("Следующая задача") != null, "REG-02 " + lesson.Id);
             Check(Has("Решено"), "REG-01");
             if (++count == 1) await Shot("Tasks-Result");

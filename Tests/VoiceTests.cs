@@ -58,7 +58,7 @@ public class VoiceTests
     [Fact] public void V01(){
         using var doc=JsonDocument.Parse(File.ReadAllText(Path.Combine(SchoolTests.Assets,"voice/index.json")));
         var all=doc.RootElement.EnumerateObject().ToDictionary(x=>x.Name,x=>x.Value);
-        Assert.Equal(428,all.Count);
+        Assert.Equal(432,all.Count);
         foreach(var id in Topic.All.Select(t=>"coach."+t.Id).Append("compare"))
             Assert.Equal("xenia",all[id].GetProperty("speaker").GetString());
         foreach(var t in Topic.All)

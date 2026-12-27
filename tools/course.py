@@ -136,6 +136,10 @@ say('ladder.run','Красные продлевают цепочку. Посмо
 say('ladder.escape','Я вывожу синие точки через единственный разрыв в стенке.')
 say('ladder.chase','Красные снова преградили путь. Ищи, где теперь можно выйти.')
 say('ladder.gap','Смотри на пустые ступеньки между красными. Внутри контура могут остаться и свободные места.')
+say('ladder.attack','Закрой один выход, чтобы красным пришлось продолжить цепочку.')
+say('ladder.defend','Красные грозят захватом. Выведи синие точки через разрыв.')
+say('ladder.miss','У красных осталось слишком много выходов. Попробуй закрыть один из них.')
+say('ladder.blocked','Красные всё ещё могут замкнуть контур. Найди разрыв и займи его первым.')
 say('review.actual','Вот как было в партии. Проследи за точкой в кольце.')
 say('review.loss','Теперь соперник замыкает контур. Найди ход, который помешает ему это сделать.')
 say('review.choice','В партии был другой ход. Можно ли было сразу поймать соперника?')
@@ -147,6 +151,8 @@ for i,path in enumerate(['24 44 43 45 46 55','16 35 34 45 55 44','34 35 44 54 45
     lesson=lessons[i-1]
     ids=['ladder.push','ladder.run'] if lesson['kind']=='take' else ['ladder.escape','ladder.chase']
     lesson['sequence']=[dict(at=q,voice=ids[j%2]) for j,q in enumerate(points(path))]
+    lesson['solo']['sequence']=[dict(at=(lesson['cells'][0]-x,y),voice=s['voice'])
+                                for s in lesson['sequence'] for x,y in [s['at']]]
 lessons[29]['intro']='ladder.gap'
 for i,q in [(35,[3,3]),(36,[3,4])]:
     lessons[i-1]['reply']=q

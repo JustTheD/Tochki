@@ -72,6 +72,28 @@ partial class Run
         using var f = File.Create(Path.Combine(root, "screens", name + ".png")); png.Save(f);
     }
     static Paper BoardView => Find<Paper>().Single();
+    static async Task PlayRoute(Lesson lesson, bool guided)
+    {
+        if (lesson.Pairs == 0) return;
+        var steps = lesson.Sequence!;
+        for (int i = 0; i < steps.Length; i += 2)
+        {
+            var p = Lesson.Point(steps[i].At);
+            Check(BoardView.B.Moves.Count == i && BoardView.Mark == (guided ? p : (P?)null), lesson.Name + " start");
+            if (guided && lesson.Id == "school26" && i == 2)
+            {
+                await Move(new(0, 0)); await Press("Попробовать ещё");
+                Check(BoardView.B.Moves.Count == i, "retry step");
+                await Press("С начала"); await Press("Показать этот ход");
+                await Until(() => BoardView.Click != null && BoardView.B.Moves.Count == i, "replay");
+            }
+            if (lesson.Id == "school26" && i == 2) await Shot(guided ? "Ladder-Guided" : "Ladder-Solo");
+            await Move(p);
+            await Until(() => BoardView.Click != null && BoardView.B.Moves.Count == i + 2, lesson.Name);
+            Check(BoardView.B.Moves.Last() == Lesson.Point(steps[i+1].At), "red reply");
+        }
+        Check(BoardView.B.Stones.Count == lesson.Start().Stones.Count, "final step");
+    }
     static async Task Move(P p)
     {
         await Until(() => Find<Paper>().Length == 1 && BoardView.Click != null && !BoardView.Animating && panel.IsEnabled, "Ход " + p);
@@ -95,7 +117,7 @@ partial class Run
     {
         Voice voice = new(file("voice"));
         var ids = lessons.SelectMany(l => l.Solo == null ? new[] { l } : new[] { l, l.Solo }).SelectMany(l => new[] { l.Ask, l.Hint, l.Show, l.Error })
-            .Concat("fork.next fork.fail fork.win trap.show review.take review.save review.hint review.close review.block review.miss review.no hello try ok award.cup bot.warn err.house".Split());
+            .Concat("ladder.attack ladder.defend ladder.miss ladder.blocked fork.next fork.fail fork.win trap.show review.take review.save review.hint review.close review.block review.miss review.no hello try ok award.cup bot.warn err.house".Split());
         foreach (var id in ids.Concat(lessons.SelectMany(l => (l.Sequence ?? []).Select(s => s.Voice))).Concat("trade ladder.gap review.good review.actual review.choice review.loss review.protect review.hint.save review.hint.take".Split())) Check(voice.Index.ContainsKey(id), id);
         foreach (var clip in voice.Index.Values)
         {
@@ -130,7 +152,20 @@ partial class Run
             await Press("Новый игрок"); await Press(face); Find<TextBox>().Single().Text = name; await Press("Создать профиль");
         }
         await Until(() => Button("Лиса") != null && Button("Играть вдвоём  →") != null, "profiles");
-        await Press("Изменить профили"); await Press("Комета"); await Press("Робот"); await Press("Сохранить");
+        string[] riders = ["Королевский страж", "Огненная атака", "Ожившая фигурка", "Кубический рыцарь", "Покоритель миров", "Повелитель лавы"];
+        var original = new Store(file("data")).Load().People;
+        for (int i = 0; i < riders.Length; i++)
+        {
+            await Press("Изменить профили"); await Press("Комета"); await Press(riders[i]);
+            if (i == 3) await Shot("Riders");
+            await Press("Сохранить");
+            await Until(() => Button("Играть вдвоём  →") != null, "saved rider");
+            var people = new Store(file("data")).Load().People;
+            Check(people[0].Id == original[0].Id && people[0].Face == 9 + i &&
+                people[1].Face == original[1].Face && people[2].Face == original[2].Face, riders[i]);
+        }
+        Console.WriteLine("A07 six riders OK");
+        await Press("Изменить профили"); await Press("Комета"); await Press("Кубический рыцарь"); await Press("Сохранить");
         await Until(() => Button("Играть вдвоём  →") != null, "save");
         await Shot("01-Profiles");
         await Press("Играть вдвоём  →"); await Shot("06-Board");
@@ -169,9 +204,19 @@ partial class Run
             foreach (var step in l.Sequence ?? []) await Press("Дальше по шагам");
             if (l.Intro != null) await Press("Посмотреть ход");
             if (l.Reply != null) await Press("Ответ соперника");
-            await Press("Повторить ход");
+            await Press(l.Pairs > 0 ? "Сыграть по шагам" : "Повторить ход");
+            await PlayRoute(l, true);
             await Move(Lesson.Point(l.Sample));
-            if (l.Kind == "fork") await ContinueFork();
+            if (l.Id == "school21")
+            {
+                await Until(() => BoardView.Click != null && BoardView.B.Moves.Count == 2, l.Name);
+                await Shot("Lesson21-Fork");
+                var reply = BoardView.B.Moves.Last();
+                await Move(new(0, 0));
+                await Press("Попробовать ещё");
+                Check(BoardView.B.Moves.Count == 2 && BoardView.B.Moves.Last() == reply, "Повтор после вилки");
+            }
+            if (l.Kind == "fork") await ContinueFork(l);
             await Press("Самостоятельно");
             if (l.Id == "save")
             {
@@ -181,8 +226,9 @@ partial class Run
             }
             if (l.Id == "loop") await Press("Дай подсказку");
             var solo = l.Solo ?? l;
+            await PlayRoute(solo, false);
             await Move(Lesson.Point(solo.Sample));
-            if (l.Kind == "fork") await ContinueFork();
+            if (solo.Kind == "fork") await ContinueFork(solo);
             await Until(() => Button("Пройти ещё раз") != null, "finish " + l.Name);
             await Press("В меню");
             if (l.Id == "move")
@@ -203,6 +249,7 @@ partial class Run
             if (l.Chapter < 8 && course.Last(x => x.Chapter == l.Chapter) == l) await Press("›");
         }
         await Press("Мои награды"); await Shot("07-Awards");
+        Check(Find<TextBlock>().Any(t => t.Text == "🏆"), "Rider cup missing");
         await Press("В меню");
         await Series(course);
         foreach (var level in Rival.All)
@@ -246,10 +293,16 @@ partial class Run
         window.Close();
         Console.WriteLine("B04 full UI review PASS");
     }
-    static async Task ContinueFork()
+    static async Task ContinueFork(Lesson lesson)
     {
-        await Press("Посмотреть ответ");
-        var q = Tactics.Win(BoardView.B, 2); Check(q != null, "fork"); await Move(q!.Value);
+        await Until(() => BoardView.B.Moves.Count == 2 && BoardView.Click != null,
+            lesson.Name + " — после ответа соперника поле должно принимать ход без подсказки");
+        var b = BoardView.B;
+        Check(b.Turn == lesson.Turn && Button("Посмотреть ответ") == null, lesson.Id);
+        var q = Tactics.Win(b, b.Turn);
+        Check(q != null, "Нет продолжения " + lesson.Id);
+        await Move(q!.Value);
+        await Until(() => BoardView.B.Score(b.Turn) > b.Score(b.Turn), "Захват " + lesson.Id);
     }
     static void Camera(Paper view)
     {

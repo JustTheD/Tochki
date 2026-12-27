@@ -23,7 +23,7 @@ public partial class Shell
         string kind = lesson?.Kind ?? task!.Kind;
         int goal = lesson?.Count ?? 1;
         P sample = lesson != null ? Lesson.Point(lesson.Sample) : task!.Solution;
-        P? target = lesson?.Target is { } pair ? Lesson.Point(pair) : task?.Target;
+        P? target = lesson?.Target is { } coords ? Lesson.Point(coords) : task?.Target;
         string ask = lesson?.Ask ?? "review." + kind;
         string explain = lesson?.Show ?? (kind == "take" ? "review.close" : "review.block");
         Page(task != null ? "Разбор • ход " + (task.Index + 1) : practice ? "Задачки • глава " + lesson!.Chapter : "Школа точек / Урок " + num, Menu, "В меню", true);
@@ -54,6 +54,10 @@ public partial class Shell
         Button? actualButton = null;
         int stage = practice ? 2 : 0, errors = 0, hints = 0; bool helped = false;
         Board active = initial; P answer = sample; bool follow = false;
+        Lesson? route = lesson;
+        int pair = 0;
+        bool Building() => pair < (route?.Pairs ?? 0);
+        string StepPrompt() => kind == "save" ? "ladder.defend" : "ladder.attack";
         void Say(string key, Action? finished = null)
         {
             pause.Content = "Ⅱ"; caption.Text = Sound.Index.TryGetValue(key, out var clip) ? clip.Text : "Реплика недоступна";
@@ -100,7 +104,7 @@ public partial class Shell
                 if (ct.IsCancellationRequested) return;
                 var result = Tactics.Try(initial, sample, kind, goal);
                 view.Mark = null; view.Show(result.After);
-                Primary("Повторить ход", () => { stage = 1; Reset(); });
+                Primary(lesson!.Pairs > 0 ? "Сыграть по шагам" : "Повторить ход", () => { stage = 1; Reset(); });
                 Secondary("Показать ещё раз", () => { view.Show(initial, false); Introduction(); });
                 if (trade != null)
                 {
@@ -116,15 +120,22 @@ public partial class Shell
         }
         void Reset()
         {
-            active = initial; answer = sample; follow = false; hints = 0;
+            pair = 0;
+            active = Building() ? route!.BeforeDemo() : initial;
+            answer = Building() ? route!.NextStep(active) : sample; follow = false; hints = 0;
             view.Show(active, false); Prompt();
         }
         void Prompt()
         {
-            Clear(); view.Mark = stage == 1 ? answer : follow ? null : target;
+            Clear(); view.Mark = stage == 1 ? answer : follow || Building() ? null : target;
             note.Text = (stage == 1 ? "Повтори ход Сони" : "Твой ход") + (active.Turn == 1 ? "  •  красные" : "  •  синие");
             if (task != null) note.Text += "  •  " + F.Game(task.MatchId).Side(initial.Turn).Name;
-            Say(follow ? "fork.next" : ask);
+            if (route is { Pairs: > 0 })
+            {
+                note.Text = $"{(stage == 1 ? "Ходи по кольцу" : "Ты играешь за синих")}   •   Ход {pair + 1} из {route.Pairs + 1}";
+                actualButton = Btn("С начала", 56, 850, 185, 45, Reset, White, Blue, 19);
+            }
+            Say(Building() ? StepPrompt() : follow ? "fork.next" : ask);
             view.Click = p => TryMove(p);
             if (task != null)
             {
@@ -147,13 +158,17 @@ public partial class Shell
             Primary("Дай подсказку", () =>
             {
                 if (stage == 2) helped = true;
-                if (++hints > 1 || follow)
+                if (Building())
+                {
+                    view.Mark = answer; view.InvalidateVisual(); Say(route!.Sequence![pair * 2].Voice);
+                }
+                else if (++hints > 1 || follow)
                 {
                     view.Mark = answer; view.InvalidateVisual(); Say(follow ? "fork.next" : explain);
                 }
                 else { Say((stage == 2 && !practice ? lesson?.Solo?.Hint : null) ?? lesson?.Hint ?? "review.hint." + kind); view.Mark = target; view.InvalidateVisual(); }
             });
-            Secondary("Показать решение", () =>
+            Secondary(Building() ? "Показать этот ход" : "Показать решение", () =>
             {
                 if (stage == 2) helped = true;
                 TryMove(answer, true);
@@ -163,7 +178,8 @@ public partial class Shell
         {
             Clear(); Sound.Stop(); note.Text = "Проверяем ход…";
             Attempt result;
-            try { result = await Task.Run(() => Tactics.Try(active, p, follow ? "take" : kind, follow ? 1 : goal, ct), ct); }
+            try { result = await Task.Run(() => Building() ? route!.TryStep(active, pair, p, ct) :
+                Tactics.Try(active, p, follow ? "take" : kind, follow ? 1 : goal, ct), ct); }
             catch (OperationCanceledException) { return; }
             if (ct.IsCancellationRequested) return;
             view.Show(result.After); note.Text = "Красные  " + result.After.Score(1) + "    •    Синие  " + result.After.Score(2);
@@ -176,10 +192,11 @@ public partial class Shell
                     Secondary("Вернуть и подсказать", () =>
                     {
                         if (stage == 2) helped = true;
-                        view.Show(active, false); Prompt(); view.Mark = answer; view.InvalidateVisual(); Say(follow ? "fork.next" : explain);
+                        view.Show(active, false); Prompt(); view.Mark = answer; view.InvalidateVisual(); Say(Building() ? StepPrompt() : follow ? "fork.next" : explain);
                     });
                 }
-                Say(result.After.Active(p) == 0 ? "err.house" : follow ? "fork.fail" : lesson?.Error ?? (kind == "take" ? "review.no" : "review.miss"));
+                Say(result.After.Active(p) == 0 ? "err.house" : Building() ? (kind == "save" ? "ladder.blocked" : "ladder.miss") :
+                    follow ? "fork.fail" : lesson?.Error ?? (kind == "take" ? "review.no" : "review.miss"));
                 if (result.Reply is P q)
                 {
                     view.Mark = q; view.InvalidateVisual();
@@ -194,10 +211,35 @@ public partial class Shell
                 else Retry();
                 return;
             }
+            if (Building())
+            {
+                note.Text = "Ход красных";
+                if (!F.Calm) await Task.Delay(420);
+                if (ct.IsCancellationRequested) return;
+                active = result.After.Copy(); active.Play(result.Reply!.Value);
+                pair++; hints = 0;
+                answer = Building() ? route!.NextStep(active) : sample;
+                view.Show(active); Prompt();
+                return;
+            }
             if (!follow && kind == "fork")
             {
                 active = result.After.Copy(); active.Play(result.Reply!.Value); answer = result.Next!.Value; follow = true;
-                Say("trap.show"); Primary("Посмотреть ответ", () => { view.Show(active); Prompt(); }); return;
+                view.Show(active);
+                Prompt();
+                return;
+            }
+            if (route?.Reply is { } counter && result.After.Legal(Lesson.Point(counter)))
+            {
+                var response = result.After.Copy();
+                if (response.Play(Lesson.Point(counter)) && response.Score(1) > result.After.Score(1))
+                {
+                    note.Text = "Ход красных";
+                    if (!F.Calm) await Task.Delay(420);
+                    if (ct.IsCancellationRequested) return;
+                    view.Show(response);
+                    note.Text = $"Размен   •   Красные  {response.Score(1)}   •   Синие  {response.Score(2)}";
+                }
             }
             if (stage == 1)
             {
@@ -206,6 +248,7 @@ public partial class Shell
                     stage = 2;
                     if (lesson?.Solo is { } solo)
                     {
+                        route = solo;
                         initial = solo.Start(); sample = Lesson.Point(solo.Sample);
                         target = solo.Target == null ? null : Lesson.Point(solo.Target);
                         ask = solo.Ask; explain = solo.Show;
